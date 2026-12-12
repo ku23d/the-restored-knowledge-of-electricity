@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAAGqElEQVR42u1YS2gTWxg+c2amTYr4QhTa1EU3BUGhG7GLguADHxtjqRhNXFQ3urAIEnURWoNYKC5cVcSANjWoRdBSilDqAykVFLqoWkkxKdUQNCS1aGoymfO4i18Oc2cmD72XezfzLYY8zvnP//r+/z+DkAMHDhw4cODAgQMHDhw4+H8gIYQkSaq8iHNeXZBFSLldFVZW1eQPFPsFWZYVRfndA6zAGP/7EVi1apWqqpxzq36MMV3Xf/78abSEUmoVJISAIyml379/NzlekiTG2Nq1ayVJguMopfX19ZqmwWKXy+V2u201MTlekiRd1/P5vIIQikajO3fuZIxZ3cMYKxQKX79+jcfjz549e/To0dLSEsaYMWZ0KmMsFot1dHQwxkDRZDLZ3t6u67rQVZZlQkgoFDp37hxjDL66XK7FxUWv17uyskIp7enpuXDhAqVUluUKBoCqExMTR48eRQihp0+f8tqQSqW6urpMmQCfX7x4YVyZTCZVVRWOB4XC4bBJYDqd3rp1K0Korq4OIXT58mVeM548eYIQwgghQgjnHJ5WWui6TimllBJCmpqaRkZGdu/eDS40LhNCKKWcc13XReZgjCml/f39oVAIlsG/CwsLHR0db9++lWUZQir2Ci3hXBNKpRIhBIRg4SQBxtjy8vK3b9+Wl5cppaqqyrIMJIY9V65cgcSwprgR4kdK6bVr1y5evEgIURQFZCYSiV27diUSCfilnBA414S6ujpFURoaGhBCijW3FhYW2tvbCSGyLG/YsKGzs7O3txdKkKIoCKG2trbNmzcvLi6ayGAtl6D99evXe3p6QHt4xuPxvXv3fvr0CZhQjqYIoVOnTiWTSduDcrncr08TExPG6MfjcVMRiEajIscYY5zzHTt2QEUSHAAiCSEfP36EtB4cHBRZAc937955PB6xHQCu6e3thWVwCue8paWlSl229ZyqqpC7EKw3b96YukbVDgKZevPmzdOnTxt9Pzs7u2fPnlQqVa4cm7BmzRpVVevr61ULwH7F1gBgFeQAIWTdunVGvQuFwufPnyHlKpx99+7d48ePG7WfmZnZv39/JpOpUXuE0I8fP0Q9sIVi67xCoSC+btq06dixY5xzjDEhRFXVly9fptPpcgSAjGptbW1tbWWMKYoCz9evXx84cCCXy9WivcjhWCy2srJSgR6KddvGjRvD4TAQuqmpad++fY2NjWAAxjifzweDwVpmCpAAkZycnPT5fDVqb8T27dvL/bV69WpzBECt9evXh0Ih68yk6/rc3NyZM2dmZ2cr1x/T2CNJUiQSyWazMDX81qhTKpVMfBMRAEcotiWsWCwKMsiyDBtGR0f9fr+mabV4EWoIxhgay507d4rF4ujoqKqqlXPaBChl9tmvKGVJ7Ha7jZkAbevQoUNjY2M+n29pacnayGybgJivXC7Xw4cPu7q6Hj9+DJyu0YAbN25kMhnjcSIC6XTa3Aeg+uZyuXA43NfXF4lEvnz5Imo/FPixsTFTCTf1AVicSCQmJydF7aeUMsYIIZ2dncJ5Vnda+0Bzc3N1K02N7MOHD+KvxsbGmZkZoT1kZCAQMNpg28jev3/f0NAwPj4udoENlNIjR45YbShnQFtbm5gdTIA4YNvccrvdsC2dTvv9fqAE51yWZc55X19f1and5XJpmub1esfHxyHvMcaw5f79+z6fDyryP7nK/JoDbPkHQ5+u66qqzs3NDQ0NwUQJxaelpSUQCFgHUiMopYqilEolr9cruAux4pzHYjG/36/rujWXTMhms2L8tMKexCY9JEkaGBg4ceKEy+UCF3LOg8FgNBrVNK1CEID9kPcjIyOHDx8Gj4ANw8PDsiwPDQ3ZclqIvXTpkonEgsfFYnFwcNCGA/Pz8+IuIiJ169YtwUiY6k6ePAn5ZssBIQQqKcb4wYMHgg9ABs55d3c3CIHFggM13mmam5sxuIr+HdbGMTAwAD0I6gwh5Pz58zDKg53lhIig+Xy+e/fuQS4xxuC2HYlEuru7CSHlhGh2KBaLmqZlMplfp0xNTZmuecYIiCDcvn3b5ICzZ8+KXvPq1asKQsQFZXh42OrIYDAIR1y9erX2KyWl1OPxKAih6enpUqkEvsQYp1Ip2+7d39/v8XiMHWrLli0w4YGQQqFQTogoWYFAIJvNbtu2Dfo0qHLw4MGpqanp6en5+fnnz59XvdSDtHw+D+XxP3yLVp7xf/y+SLLdbDuoiZuuaeApp0E5IeB428XWI6oOvM7LVQcOHDhw4MCBAwcOHDhw8If4C3CIfpi6sTJRAAAAAElFTkSuQmCC">
+    <title>RKE — The Restored Knowledge of Electricity</title><!-- v7 -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background: #000000;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #111111 0%, #0a0a0a 100%);
+            padding: 20px 0;
+            border-bottom: 2px solid #ffffff;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: 800;
+            color: #ffffff;
+            text-decoration: none;
+            letter-spacing: 2px;
+        }
+
+        .logo span {
+            color: #ffffff;
+            font-size: 14px;
+            display: block;
+            font-weight: 400;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-left: 30px;
+            transition: color 0.3s;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #ffffff;
+        }
+
+        /* Hero */
+        .hero {
+            position: relative;
+            background: #000000;
+            background-size: cover;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        /* Анимированная сетка */
+        .hero::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-image:
+                linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+            background-size: 40px 40px;
+            animation: gridMove 20s linear infinite;
+        }
+
+        @keyframes gridMove {
+            0% { background-position: 0 0; }
+            100% { background-position: 40px 40px; }
+        }
+
+        /* Свечение за заголовком */
+        .hero::after {
+            content: "";
+            position: absolute;
+            top: 50%; left: 50%;
+            width: 600px; height: 600px;
+            transform: translate(-50%, -50%);
+            background: radial-gradient(circle, rgba(255,255,255,0.08) 0%, transparent 70%);
+            animation: glowPulse 4s ease-in-out infinite;
+            pointer-events: none;
+        }
+
+        @keyframes glowPulse {
+            0%, 100% { opacity: 0.5; transform: translate(-50%, -50%) scale(1); }
+            50% { opacity: 1; transform: translate(-50%, -50%) scale(1.15); }
+        }
+
+        /* Плавающие частицы */
+        .particle {
+            position: absolute;
+            background: #ffffff;
+            border-radius: 50%;
+            opacity: 0;
+            animation: floatUp linear infinite;
+        }
+
+        @keyframes floatUp {
+            0% { opacity: 0; transform: translateY(0) scale(0); }
+            10% { opacity: 0.6; transform: translateY(-30px) scale(1); }
+            90% { opacity: 0.3; }
+            100% { opacity: 0; transform: translateY(-500px) scale(0.5); }
+        }
+
+        /* Сканирующая линия */
+        .scanline {
+            position: absolute;
+            left: 0; right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.5), transparent);
+            animation: scan 6s linear infinite;
+            pointer-events: none;
+        }
+
+        @keyframes scan {
+            0% { top: 0; opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { top: 100%; opacity: 0; }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            color: #fff;
+            animation: fadeInDown 1s ease-out;
+        }
+
+        .hero h1 span {
+            color: #ffffff;
+            text-shadow: 0 0 20px rgba(255,255,255,0.6);
+            animation: flicker 3s linear infinite;
+        }
+
+        /* Лёгкое мерцание акцента */
+        @keyframes flicker {
+            0%, 100% { text-shadow: 0 0 20px rgba(255,255,255,0.6); }
+            50% { text-shadow: 0 0 35px rgba(255,255,255,0.9), 0 0 60px rgba(255,255,255,0.4); }
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: #999999;
+            max-width: 600px;
+            margin: 0 auto 30px;
+            animation: fadeInUp 1s ease-out 0.3s both;
+        }
+
+        .hero .btn {
+            animation: fadeInUp 1s ease-out 0.6s both;
+        }
+
+        .hero .btn-outline {
+            animation: fadeInUp 1s ease-out 0.8s both;
+        }
+
+        @keyframes fadeInDown {
+            0% { opacity: 0; transform: translateY(-30px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            0% { opacity: 0; transform: translateY(30px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background: #ffffff;
+            color: #000000;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 16px;
+            transition: all 0.3s;
+            margin: 0 10px;
+        }
+
+        .btn:hover {
+            background: #000000;
+            color: #ffffff;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(255,255,255,0.2);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid #ffffff;
+            color: #ffffff;
+        }
+
+        .btn-outline:hover {
+            background: #ffffff;
+            color: #000000;
+        }
+
+        /* Sections */
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #777777;
+            margin-bottom: 50px;
+            font-size: 17px;
+        }
+
+        /* Cards */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: #0a0a0a;
+            border: 1px solid #1a1a1a;
+            border-radius: 12px;
+            padding: 30px;
+            transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+                        border-color 0.55s ease,
+                        box-shadow 0.55s ease;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            border-color: #ffffff;
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        .card-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .badge-free {
+            background: #2d5a3d;
+            color: #7ddba3;
+        }
+
+        .badge-paid {
+            background: #5a3d2d;
+            color: #ffaa7d;
+        }
+
+        .card-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #ffffff, #cccccc);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            font-size: 22px;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+
+        .card p {
+            color: #777777;
+            font-size: 15px;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        .card-price {
+            font-size: 28px;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 15px;
+        }
+
+        .card-price span {
+            font-size: 14px;
+            color: #555555;
+            font-weight: 400;
+        }
+
+        .card-features {
+            list-style: none;
+            margin-bottom: 25px;
+        }
+
+        .card-features li {
+            padding: 8px 0;
+            color: #999999;
+            font-size: 14px;
+            border-bottom: 1px solid #151515;
+        }
+
+        .card-features li:before {
+            content: "✓ ";
+            color: #ffffff;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+
+        .card-btn {
+            display: block;
+            text-align: center;
+            padding: 12px;
+            background: #ffffff;
+            color: #000000;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: all 0.3s;
+            margin-top: auto;
+        }
+
+        .old-price {
+            font-size: 16px;
+            color: #666666;
+            text-decoration: line-through;
+            font-weight: 400;
+            margin-right: 8px;
+        }
+
+        .card-btn:hover {
+            background: #000000;
+            color: #ffffff;
+        }
+
+        .card-btn.primary {
+            background: #ffffff;
+            color: #000000;
+        }
+
+        .card-btn.primary:hover {
+            background: #000000;
+            color: #ffffff;
+        }
+
+        /* ===== Свечение Verified ===== */
+        .verified-card {
+            border: 2px solid #ffffff !important;
+            box-shadow: 0 0 60px rgba(255, 255, 255, 0.18), 0 12px 40px rgba(0, 0, 0, 0.6);
+        }
+
+        .verified-icon {
+            animation: iconPulse 3.5s ease-in-out infinite;
+        }
+
+        @keyframes iconPulse {
+            0%, 100% { box-shadow: 0 0 20px rgba(255, 255, 255, 0.35); }
+            50% { box-shadow: 0 0 45px rgba(255, 255, 255, 0.65); }
+        }
+
+        .logo-xmas {
+            font-size: 0.55em;
+            vertical-align: middle;
+            margin-left: 4px;
+        }
+
+        .glow-text {
+            color: #ffffff;
+            font-weight: 700;
+            animation: textGlow 3s ease-in-out infinite;
+        }
+
+        @keyframes textGlow {
+            0%, 100% { text-shadow: 0 0 6px rgba(255, 255, 255, 0.7), 0 0 14px rgba(255, 255, 255, 0.3); }
+            50% { text-shadow: 0 0 10px rgba(255, 255, 255, 1), 0 0 28px rgba(255, 255, 255, 0.6); }
+        }
+
+        /* Bundles */
+        .bundle-section {
+            background: #050505;
+        }
+
+        .bundle-card {
+            background: linear-gradient(145deg, #0a0a0a, #111111);
+            border: 2px solid #1a1a1a;
+        }
+
+        .bundle-card.featured {
+            border-color: #ffffff;
+            position: relative;
+        }
+
+        .bundle-card.featured:before {
+            content: "ПОПУЛЯРНЫЙ";
+            position: absolute;
+            top: 15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #ffffff;
+            color: #000000;
+            padding: 4px 20px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        /* Free guides */
+        .guide-card {
+            display: flex;
+            gap: 20px;
+            background: #0a0a0a;
+            border: 1px solid #1a1a1a;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 20px;
+            transition: all 0.3s;
+        }
+
+        .guide-card:hover {
+            border-color: #ffffff;
+        }
+
+        .guide-number {
+            width: 60px;
+            height: 60px;
+            background: #1a1a1a;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: 700;
+            color: #ffffff;
+            flex-shrink: 0;
+        }
+
+        .guide-content h3 {
+            color: #fff;
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+
+        .guide-content p {
+            color: #777777;
+            font-size: 15px;
+        }
+
+        .guide-tag {
+            display: inline-block;
+            padding: 4px 12px;
+            background: #1a1a1a;
+            border-radius: 4px;
+            font-size: 12px;
+            color: #999999;
+            margin-top: 10px;
+            margin-right: 8px;
+        }
+
+        /* CTA */
+        .cta-section {
+            background: linear-gradient(135deg, #ffffff 0%, #cccccc 100%);
+            text-align: center;
+            padding: 80px 0;
+        }
+
+        .cta-section h2 {
+            color: #000000;
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .cta-section p {
+            color: rgba(0,0,0,0.7);
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .btn-white {
+            background: #000000;
+            color: #ffffff;
+        }
+
+        .btn-white:hover {
+            background: #333333;
+            color: #ffffff;
+        }
+
+        .btn-dark-outline {
+            background: transparent;
+            border: 2px solid #000000;
+            color: #000000;
+        }
+
+        .btn-dark-outline:hover {
+            background: #000000;
+            color: #ffffff;
+        }
+
+        /* Footer */
+        footer {
+            background: #000000;
+            padding: 40px 0;
+            border-top: 1px solid #1a1a2e;
+            text-align: center;
+            color: #555555;
+            font-size: 14px;
+        }
+
+        .footer-links {
+            margin-top: 20px;
+        }
+
+        .footer-links a {
+            color: #777777;
+            text-decoration: none;
+            margin: 0 15px;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: #ffffff;
+        }
+
+        /* Плавное появление при прокрутке */
+        .reveal {
+            opacity: 0;
+            transform: translateY(60px);
+            transition: opacity 1.2s cubic-bezier(0.22, 1, 0.36, 1), transform 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+            pointer-events: none;   /* hover игнорируется, пока блок появляется */
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+            pointer-events: none;   /* включается только после завершения появления */
+        }
+
+        /* Hover-эффект карточек после появления */
+        .card.reveal.visible:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 24px 48px rgba(0,0,0,0.5);
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 32px; }
+            .section-title { font-size: 28px; }
+            .header-content { flex-direction: column; gap: 15px; }
+            nav a { margin: 0 10px; }
+            .guide-card { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="header-content">
+            <a href="#" class="logo">
+                RKE<span class="logo-xmas">🎄</span>
+                <span>The Restored Knowledge of Electricity</span>
+            </a>
+            <nav>
+                <a href="#guides">Гайды</a>
+                <a href="#bundles">Комплекты</a>
+                <a href="#extra">Доп. наборы</a>
+                <a href="#verified" style="color: #fff; font-weight: 600;">✓ Verified</a>
+                <a href="#contact">Контакты</a>
+            </nav>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <h1>Профессиональная <span>электрика</span> в Rust 🎅</h1>
+            <p>От примитивной автоплавки до сложных систем защиты. Проверенные схемы, пошаговые инструкции, обновления под патчи.</p>
+            <a href="#guides" class="btn">Смотреть бесплатно</a>
+            <a href="#bundles" class="btn btn-outline">Все комплекты</a>
+        </div>
+        <div class="scanline"></div>
+        <div id="particles"></div>
+    </div>
+</section>
+
+
+
+<section id="guides">
+    <div class="container">
+        <h2 class="section-title">Бесплатные гайды</h2>
+        <p class="section-subtitle">Начни с базы — проверь качество перед покупкой</p>
+
+        <div class="cards-grid">
+            <div class="card">
+                <span class="card-badge badge-free">Бесплатно</span>
+                <div class="card-icon">⚡</div>
+                <h3>Автоплавка (примитивная)</h3>
+                <p>Азы автоплавки и автоматизации печек, простые схемы</p>
+                <a href="#" class="card-btn discord-link">Получить</a>
+            </div>
+
+            <div class="card">
+                <span class="card-badge badge-free">Бесплатно</span>
+                <div class="card-icon">🔥</div>
+                <h3>Автоплавка (автоматизированная)</h3>
+                <p>Более углубленная автоплавка с полностью автоматизированной индустриальной продукции, включая «Условия» в электросхемах</p>
+                <a href="#" class="card-btn discord-link">Получить</a>
+            </div>
+
+            <div class="card">
+                <span class="card-badge badge-free">Бесплатно</span>
+                <div class="card-icon">🎯</div>
+                <h3>Турели (база)</h3>
+                <p>Азы подключения автоматических турелей</p>
+                <a href="#" class="card-btn discord-link">Получить</a>
+            </div>
+
+            <div class="card">
+                <span class="card-badge badge-free">Бесплатно</span>
+                <div class="card-icon">🌙</div>
+                <h3>Ночная защита от рейда</h3>
+                <p>Простые схемы оповещения</p>
+                <a href="#" class="card-btn discord-link">Получить</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="bundles" class="bundle-section">
+    <div class="container">
+        <h2 class="section-title">Комплекты</h2>
+        <p class="section-subtitle">Полные наборы знаний для каждого уровня</p>
+
+        <div class="cards-grid">
+            <div class="card bundle-card">
+                <span class="card-badge badge-free">Бесплатно</span>
+                <div class="card-icon">📦</div>
+                <h3>Основное</h3>
+                <p>Базовый набор для старта в электрике Rust</p>
+                <div class="card-price">0 ₽</div>
+                <ul class="card-features">
+                    <li>5 бесплатных гайдов</li>
+                    <li>Базовые схемы</li>
+                    <li>Обновления под патчи</li>
+                </ul>
+                <a href="#" class="card-btn discord-link">Получить</a>
+            </div>
+
+            <div class="card bundle-card">
+                <span class="card-badge badge-paid">Платный</span>
+                <div class="card-icon">⚡</div>
+                <h3>Начинающий электрик</h3>
+                <p>Первые шаги к автоматизации базы</p>
+                <div class="card-price"><span class="old-price">124 ₽</span>99 ₽</div>
+                <ul class="card-features">
+                    <li>Всё из "Основное"</li>
+                    <li>+ 10 простых схем</li>
+                    <li>+ Расчёт энергии</li>
+                    <li>+ Видео-разборы</li>
+                </ul>
+                <a href="#payment" class="card-btn primary">Купить</a>
+            </div>
+
+            <div class="card bundle-card featured">
+                <span class="card-badge badge-paid">Платный</span>
+                <div class="card-icon">🔋</div>
+                <h3>Электрик</h3>
+                <p>Полный контроль над электрикой базы</p>
+                <div class="card-price"><span class="old-price">249 ₽</span>199 ₽</div>
+                <ul class="card-features">
+                    <li>Всё из "Начинающий"</li>
+                    <li>+ 25 сложных схем</li>
+                    <li>+ Автоматизация ферм</li>
+                    <li>+ Системы оповещения</li>
+                    <li>Приоритетная поддержка</li>
+                </ul>
+                <a href="#payment" class="card-btn primary">Купить</a>
+            </div>
+
+            <div class="card bundle-card">
+                <span class="card-badge badge-paid">Платный</span>
+                <div class="card-icon">🏆</div>
+                <h3>Мастер</h3>
+                <p>Максимум возможностей, все секреты</p>
+                <div class="card-price"><span class="old-price">559 ₽</span>449 ₽</div>
+                <ul class="card-features">
+                    <li>Всё из "Электрик"</li>
+                    <li>+ Все будущие обновления</li>
+                    <li>+ Индивидуальные консультации</li>
+                    <li>+ Закрытый Discord-канал</li>
+                    <li>+ Ранний доступ к новым схемам</li>
+                </ul>
+                <a href="#payment" class="card-btn primary">Купить</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="extra">
+    <div class="container">
+        <h2 class="section-title">Дополнительные наборы</h2>
+        <p class="section-subtitle">Специализация под конкретные задачи</p>
+
+        <div class="cards-grid">
+            <div class="card">
+                <span class="card-badge badge-free">Бесплатно</span>
+                <div class="card-icon">🛡️</div>
+                <h3>Защита базы (примитивное)</h3>
+                <p>Включает в себя набор «Ночная защита от рейда» + автоматизация условий (примитивно)</p>
+                <a href="#" class="card-btn discord-link">Получить</a>
+            </div>
+
+            <div class="card">
+                <span class="card-badge badge-paid">Платный</span>
+                <div class="card-icon">⚔️</div>
+                <h3>Защита базы (мастер)</h3>
+                <p>Электрические схемы с «Условиями», производительная часть</p>
+                <div class="card-price"><span class="old-price">174 ₽</span>139 ₽</div>
+                <a href="#payment" class="card-btn primary">Купить</a>
+            </div>
+
+            <div class="card">
+                <span class="card-badge badge-paid">Только с Мастером</span>
+                <div class="card-icon">🔒</div>
+                <h3>Турели (полностью)</h3>
+                <p>Полный разбор турелей + условия + счётчик <span class="glow-text">(для verified)</span></p>
+                
+                <a href="#payment" class="card-btn primary">Получить доступ</a>
+            </div>
+
+            <div class="card">
+                <span class="card-badge badge-paid">Платный</span>
+                <div class="card-icon">🏭</div>
+                <h3>Индустриал (основа)</h3>
+                <p>Базовые промышленные схемы и автоматизация</p>
+                <div class="card-price"><span class="old-price">124 ₽</span>99 ₽</div>
+                <a href="#payment" class="card-btn primary">Купить</a>
+            </div>
+
+            <div class="card">
+                <span class="card-badge badge-paid">Только с Мастером</span>
+                <div class="card-icon">⚡</div>
+                <h3>Индустриал + Электрика</h3>
+                <p>Связка промышленности с электрическими системами</p>
+                <div class="card-price"><span class="old-price">49 ₽</span>39 ₽ <span>+ Мастер</span></div>
+                <a href="#payment" class="card-btn primary">Получить доступ</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="verified" style="background: #050505; padding: 80px 0;">
+    <div class="container">
+        <h2 class="section-title" style="color: #ffffff;">✓ Verified</h2>
+        <p class="section-subtitle">Эксклюзивный доступ к сложным схемам и личной связи</p>
+
+        <div style="max-width: 600px; margin: 0 auto;">
+            <div class="card verified-card" style="text-align: center;">
+                <div class="verified-icon" style="margin: 0 auto 20px; background: linear-gradient(135deg, #ffffff, #cccccc); color: #000; font-size: 32px; width: 70px; height: 70px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">✓</div>
+                <h3 style="font-size: 28px; margin-bottom: 10px;">Verified подписка</h3>
+                <p style="color: #999; margin-bottom: 20px;">Максимум возможностей и прямой контакт</p>
+
+                <div class="card-price" style="font-size: 42px; margin-bottom: 25px;"><span class="old-price" style="font-size: 20px;">749 ₽</span>599 ₽<span style="display: block; font-size: 14px; color: #666; margin-top: 5px;">единоразово</span></div>
+
+                <ul class="card-features" style="text-align: left; max-width: 400px; margin: 0 auto 30px;">
+                    <li>Доступ к "Счётчику" и его применениям</li>
+                    <li>Все наборы, требующие "Мастер"</li>
+                    <li>Личные сообщения со мной</li>
+                    <li>Мой личный Discord</li>
+                    <li>Приоритетная поддержка</li>
+                    <li>Новые функции — скоро</li>
+                </ul>
+
+                <a href="#payment" class="card-btn primary" style="max-width: 300px; margin: 0 auto;">Оформить Verified</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section id="payment" style="background: #0a0a0a; padding: 60px 0; border-top: 1px solid #1a1a1a;">
+    <div class="container" style="text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 15px; color: #fff;">Как оплатить</h2>
+        <p style="color: #888; margin-bottom: 30px; max-width: 500px; margin-left: auto; margin-right: auto;">Оплата через СБП — быстро и безопасно. После оплаты отправь чек в Discord — выдам доступ.</p>
+
+        <a href="#" id="sbp-btn" class="btn" style="font-size: 18px; padding: 18px 50px;">Оплатить через СБП</a>
+
+        <div style="max-width: 420px; margin: 35px auto 0; text-align: left; background: #111; border: 1px solid #1a1a1a; border-radius: 12px; padding: 25px 30px;">
+            <div style="font-size: 14px; color: #666; margin-bottom: 15px; text-transform: uppercase; letter-spacing: 1px; text-align: center;">Инструкция</div>
+            <div style="color: #aaa; font-size: 15px; line-height: 2;">
+                <div><span style="color: #fff; font-weight: 700;">1.</span> Нажми «Оплатить через СБП» — откроется приложение твоего банка</div>
+                <div><span style="color: #fff; font-weight: 700;">2.</span> Введи сумму по цене товара (например, 199 ₽ за «Электрик»)</div>
+                <div><span style="color: #fff; font-weight: 700;">3.</span> В комментарии напиши, что покупаешь (например: «Мастер»)</div>
+                <div><span style="color: #fff; font-weight: 700;">4.</span> Сделай скриншот чека и отправь в Discord</div>
+                <div><span style="color: #fff; font-weight: 700;">5.</span> Получи доступ в течение пары часов</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta-section" id="contact">
+    <div class="container">
+        <h2>Готов улучшить свою базу?</h2>
+        <p>Выбери свой путь: от бесплатных гайдов до Verified с личным контактом</p>
+        <a href="#" class="btn btn-white discord-link">Написать в Discord</a>
+        <a href="#verified" class="btn btn-dark-outline" style="margin-top: 10px;">✓ Стать Verified</a>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>© 2024 RKE — The Restored Knowledge of Electricity</p>
+        <div class="footer-links">
+            <a href="#">Discord</a>
+            <a href="#">Boosty</a>
+            <a href="#">Обновления</a>
+            <a href="#">Поддержка</a>
+        </div>
+    </div>
+</footer>
+
+<script>
+    // ====== СНЕЖИНКИ ======
+    (function() {
+        var canvas = document.createElement('canvas');
+        canvas.style.cssText = 'position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:90;';
+        document.body.appendChild(canvas);
+        var ctx = canvas.getContext('2d');
+        var W, H, flakes = [];
+
+        function resize() {
+            W = canvas.width = window.innerWidth;
+            H = canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resize);
+        resize();
+
+        function makeFlake(anywhere) {
+            var x = Math.random() * W;
+            var y = anywhere ? Math.random() * H : -10;
+            return {
+                x: x, y: y, px: x, py: y,
+                r: 1.2 + Math.random() * 3,
+                speed: 0.12 + Math.random() * 0.4,
+                sway: 20 + Math.random() * 45,
+                swaySpeed: 0.5 + Math.random() * 1.2,
+                phase: Math.random() * Math.PI * 2,
+                alpha: 0.35 + Math.random() * 0.55
+            };
+        }
+
+        function init() {
+            flakes = [];
+            var count = Math.min(50, Math.floor(W / 24));
+            for (var i = 0; i < count; i++) flakes.push(makeFlake(true));
+        }
+        init();
+        window.addEventListener('resize', init);
+
+        var t = 0;
+        function tick() {
+            ctx.fillStyle = '#ffffff';
+            for (var i = 0; i < flakes.length; i++) {
+                var f = flakes[i];
+                // стираем только старое место снежинки (быстро), а весь экран — нет
+                ctx.clearRect(f.px - f.r - 3, f.py - f.r - 3, f.r * 2 + 6, f.r * 2 + 6);
+                f.y += f.speed;
+                if (f.y > H + 10) { flakes[i] = makeFlake(false); continue; }
+                var x = f.x + Math.sin(t * f.swaySpeed + f.phase) * f.sway;
+                ctx.globalAlpha = f.alpha;
+                ctx.beginPath();
+                ctx.arc(x, f.y, f.r, 0, Math.PI * 2);
+                ctx.fill();
+                f.px = x; f.py = f.y;
+            }
+            ctx.globalAlpha = 1;
+            t += 0.012;
+            requestAnimationFrame(tick);
+        }
+        tick();
+    })();
+
+    // ====== НАСТРОЙКИ САЙТА ======
+    // Вставь сюда ссылку-приглашение на Discord (когда создашь сервер):
+    const DISCORD_LINK = "";
+    // Ссылка на оплату через СБП:
+    const SBP_LINK = "https://c2c.cbrpay.ru/BS1I006K6573N2T69P48LFTQI8GL409A";
+    // ==============================
+
+    // Кнопка оплаты через СБП
+    document.getElementById('sbp-btn').addEventListener('click', function(e) {
+        e.preventDefault();
+        window.open(SBP_LINK, '_blank');
+    });
+    // Кнопки, ведущие в Discord
+    document.querySelectorAll('.discord-link').forEach(function(btn) {
+        btn.addEventListener('click', function(e) {
+            e.preventDefault();
+            if (DISCORD_LINK) {
+                window.open(DISCORD_LINK, '_blank');
+            } else {
+                alert('Discord-сервер скоро откроется! Загляни позже.');
+            }
+        });
+    });
+
+    // Плавное появление блоков при прокрутке
+    (function() {
+        // Помечаем анимируемые элементы
+        document.querySelectorAll('.section-title, .section-subtitle, .card, .guide-card, .cta-section h2, .cta-section p, #payment h2, #payment .container > p').forEach(function(el) {
+            el.classList.add('reveal');
+        });
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                    // Убираем задержку сразу после завершения появления,
+                    // чтобы hover-эффекты работали без лага
+                    var el = entry.target;
+                    function clearDelay(e) {
+                        if (e.propertyName === 'transform') {
+                            el.style.transitionDelay = '0s';
+                            el.style.pointerEvents = 'auto';
+                            el.removeEventListener('transitionend', clearDelay);
+                        }
+                    }
+                    el.addEventListener('transitionend', clearDelay);
+                }
+            });
+        }, { threshold: 0.2 });
+
+        // Анимация включается только после первого пролистывания вниз —
+        // до этого все блоки ниже обложки скрыты
+        function enableReveal() {
+            document.querySelectorAll('.reveal').forEach(function(el, i) {
+                el.style.transitionDelay = (i % 4) * 0.15 + 's';
+                observer.observe(el);
+            });
+        }
+        let revealed = false;
+        window.addEventListener('scroll', function() {
+            if (!revealed && window.scrollY > 30) {
+                revealed = true;
+                enableReveal();
+            }
+        }, { passive: true });
+    })();
+
+    // Генерация плавающих частиц
+    (function() {
+        const container = document.getElementById('particles');
+        const hero = document.querySelector('.hero');
+        for (let i = 0; i < 25; i++) {
+            const p = document.createElement('div');
+            p.className = 'particle';
+            const size = Math.random() * 4 + 1;
+            p.style.width = size + 'px';
+            p.style.height = size + 'px';
+            p.style.left = Math.random() * 100 + '%';
+            p.style.bottom = Math.random() * 30 + '%';
+            p.style.animationDuration = (Math.random() * 8 + 6) + 's';
+            p.style.animationDelay = (Math.random() * 10) + 's';
+            container.appendChild(p);
+        }
+    })();
+</script>
+
+</body>
+</html>
