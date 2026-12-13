@@ -597,7 +597,7 @@
         }
 
         @media (max-width: 768px) {
-            nav a { letter-spacing: 0.5px; font-size: 11px; margin: 0 8px; }
+            nav a { letter-spacing: 0.3px; font-size: 10px; margin: 0 6px; }
             .hero h1 { font-size: 32px; }
             .section-title { font-size: 28px; }
             .header-content { flex-direction: column; gap: 15px; }
@@ -801,11 +801,12 @@
 
         /* Элитная типографика */
         nav a {
-            font-size: 12px;
+            font-size: 11px;
             text-transform: uppercase;
-            letter-spacing: 1.2px;
+            letter-spacing: 0.8px;
             color: #cccccc;
-            margin-left: 20px;
+            margin-left: 14px;
+            white-space: nowrap;
         }
         nav a:hover { color: #ffffff; }
         .section-subtitle {
@@ -945,6 +946,55 @@
         .paid-open .paid-content { display: block; }
         .unlocked-badge { display: inline-block; background: #ffffff; color: #000; font-size: 12px; font-weight: 700; padding: 3px 14px; border-radius: 20px; margin-bottom: 20px; }
         .card .card-price { margin: 10px 0 15px; }
+
+        /* ===== Отзывы ===== */
+        .rev-hero { margin: 0 0 25px; border-radius: 12px; }
+        .rev-stats { display: flex; gap: 15px; flex-wrap: wrap; margin-bottom: 30px; }
+        .rev-stat { flex: 1; min-width: 160px; background: #0a0a0a; border: 1px solid #1a1a1a; border-radius: 12px; padding: 18px 22px; }
+        .rev-stat b { display: block; font-family: 'Unbounded', sans-serif; font-size: 26px; color: #fff; }
+        .rev-stat span { color: #777; font-size: 13px; }
+        .rev-card { background: #0a0a0a; border: 1px solid #1a1a1a; border-radius: 12px; padding: 22px 26px; margin-bottom: 16px; transition: border-color 0.25s; }
+        .rev-card:hover { border-color: #333; }
+        .rev-head { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; flex-wrap: wrap; }
+        .rev-ava { width: 38px; height: 38px; border-radius: 50%; background: #fff; color: #000; font-weight: 800; font-size: 17px; display: flex; align-items: center; justify-content: center; font-family: 'Unbounded', sans-serif; flex-shrink: 0; }
+        .rev-nick { font-family: 'Unbounded', sans-serif; font-size: 14px; color: #fff; }
+        .rev-prod { font-size: 11px; color: #999; border: 1px solid #2a2a2a; padding: 3px 10px; border-radius: 20px; }
+        .rev-date { margin-left: auto; color: #666; font-size: 12px; }
+        .rev-stars { color: #fff; letter-spacing: 4px; font-size: 15px; margin-bottom: 8px; }
+        .rev-stars .off { color: #333; }
+        .rev-text { color: #bbb; line-height: 1.8; font-size: 14.5px; }
+        .rev-empty { border: 1px dashed #2a2a2a; border-radius: 12px; padding: 45px 30px; text-align: center; color: #777; margin-bottom: 16px; }
+        .rev-empty b { display: block; color: #fff; font-family: 'Unbounded', sans-serif; font-size: 16px; margin-bottom: 8px; }
+        .rev-how { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 20px 0 30px; }
+        .rev-how div { background: #0a0a0a; border: 1px solid #1a1a1a; border-radius: 12px; padding: 18px 20px; color: #999; font-size: 13.5px; line-height: 1.7; }
+        .rev-how b { display: block; color: #fff; font-family: 'Unbounded', sans-serif; font-size: 13px; margin-bottom: 6px; }
+
+        /* ===== Аккаунт ===== */
+        .acc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 860px; }
+        @media (max-width: 700px) { .acc-grid { grid-template-columns: 1fr; } }
+        .acc-panel { background: #0a0a0a; border: 1px solid #1a1a1a; border-radius: 12px; padding: 30px; }
+        .acc-panel h2 { font-size: 19px; margin-bottom: 6px; }
+        .acc-panel > p { color: #777; font-size: 13.5px; margin-bottom: 20px; line-height: 1.7; }
+        .acc-field { margin-bottom: 15px; }
+        .acc-field label { display: block; color: #888; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 7px; }
+        .acc-field input { width: 100%; box-sizing: border-box; background: #000; border: 1px solid #2a2a2a; color: #fff; padding: 13px 16px; border-radius: 8px; font-size: 15px; outline: none; transition: border-color 0.2s; font-family: inherit; }
+        .acc-field input:focus { border-color: #fff; }
+        .acc-msg { min-height: 20px; font-size: 13.5px; margin: 12px 0 4px; }
+        .acc-msg.ok { color: #7ee787; }
+        .acc-msg.err { color: #ff7b72; }
+        .acc-profile { display: flex; gap: 25px; align-items: flex-start; flex-wrap: wrap; }
+        .acc-ava { width: 110px; height: 110px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 30px rgba(255,255,255,0.25); object-fit: cover; flex-shrink: 0; }
+        .acc-name { font-family: 'Unbounded', sans-serif; font-size: 24px; color: #fff; margin-bottom: 6px; }
+        .acc-since { color: #777; font-size: 13px; margin-bottom: 16px; }
+        .acc-owned { margin-top: 25px; }
+        .acc-owned h3 { font-size: 15px; margin-bottom: 14px; color: #fff; font-family: 'Unbounded', sans-serif; }
+        .acc-item { display: flex; align-items: center; gap: 12px; background: #000; border: 1px solid #1c1c1c; border-radius: 10px; padding: 14px 18px; margin-bottom: 10px; text-decoration: none; transition: border-color 0.2s; }
+        .acc-item:hover { border-color: #444; }
+        .acc-item svg { width: 20px; height: 20px; stroke: #fff; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+        .acc-item span { color: #ddd; font-size: 14.5px; }
+        .acc-item em { margin-left: auto; font-style: normal; color: #7ee787; font-size: 12px; letter-spacing: 1px; }
+        .acc-logout { background: none; border: 1px solid #2a2a2a; color: #888; padding: 10px 22px; border-radius: 8px; cursor: pointer; font-size: 13px; margin-top: 25px; transition: 0.2s; font-family: inherit; }
+        .acc-logout:hover { border-color: #fff; color: #fff; }
 </style>
 </head>
 <body>
@@ -962,6 +1012,8 @@
                 <a href="index.html#extra">Доп. наборы</a>
                 <a href="biblioteka.html">Библиотека</a>
                 <a href="index.html#verified" style="color: #fff; font-weight: 600;">✓ Verified</a>
+                <a href="otzyvy.html">Отзывы</a>
+                <a href="account.html" class="acc-link"><svg viewBox="0 0 24 24" style="width:13px;height:13px;stroke: currentColor; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; vertical-align: -1.5px; margin-right: 5px;"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-6 8-6s8 2 8 6"/></svg>Аккаунт</a>
                 <a href="index.html#contact">Контакты</a>
             </nav>
         </div>
@@ -1045,6 +1097,7 @@
         </div>
     </div>
 </footer>
+
 <script>
     (function() {
         var canvas = document.createElement('canvas');
