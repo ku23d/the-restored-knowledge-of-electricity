@@ -849,6 +849,68 @@
             pointer-events: none;
         }
 
+
+        /* ===== Мини-хиро Verified ===== */
+        .v-hero {
+            position: relative;
+            height: 170px;
+            margin: -30px -30px 25px;
+            overflow: hidden;
+            background: #000000;
+            border-radius: 12px 12px 0 0;
+            border-bottom: 1px solid #1a1a1a;
+            cursor: crosshair;
+        }
+        .v-hero::before {
+            content: "";
+            position: absolute; inset: 0;
+            background-image:
+                linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px);
+            background-size: 30px 30px;
+            animation: gridMove 20s linear infinite;
+        }
+        .v-hero::after {
+            content: "";
+            position: absolute;
+            top: 50%; left: 50%;
+            width: 340px; height: 340px;
+            transform: translate(-50%, -50%);
+            background: radial-gradient(circle, rgba(255,255,255,0.12) 0%, transparent 70%);
+            animation: glowPulse 4s ease-in-out infinite;
+            pointer-events: none;
+        }
+        #vhero-canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+        .v-hero-title {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            line-height: 170px;
+            font-family: 'Unbounded', sans-serif;
+            font-size: 34px;
+            font-weight: 800;
+            letter-spacing: 14px;
+            color: #ffffff;
+            text-shadow: 0 0 20px rgba(255,255,255,0.7), 0 0 60px rgba(255,255,255,0.3);
+            animation: flicker 3s linear infinite;
+            user-select: none;
+        }
+        .v-note {
+            position: absolute;
+            bottom: -24px;
+            color: #ffffff;
+            pointer-events: none;
+            z-index: 3;
+            text-shadow: 0 0 10px rgba(255,255,255,0.9);
+            animation: noteFloat linear forwards;
+        }
+        @keyframes noteFloat {
+            0%   { transform: translateY(0) rotate(0deg) scale(0.7); opacity: 0; }
+            12%  { opacity: 0.95; }
+            70%  { opacity: 0.7; }
+            100% { transform: translateY(-170px) translateX(var(--drift, 0px)) rotate(18deg) scale(1.1); opacity: 0; }
+        }
+
             .card-icon svg, .verified-icon svg { width: 44px; height: 44px; stroke: #000; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
         .verified-icon svg { width: 36px; height: 36px; stroke: #000; }
 

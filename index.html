@@ -849,6 +849,68 @@
             pointer-events: none;
         }
 
+
+        /* ===== Мини-хиро Verified ===== */
+        .v-hero {
+            position: relative;
+            height: 170px;
+            margin: -30px -30px 25px;
+            overflow: hidden;
+            background: #000000;
+            border-radius: 12px 12px 0 0;
+            border-bottom: 1px solid #1a1a1a;
+            cursor: crosshair;
+        }
+        .v-hero::before {
+            content: "";
+            position: absolute; inset: 0;
+            background-image:
+                linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px);
+            background-size: 30px 30px;
+            animation: gridMove 20s linear infinite;
+        }
+        .v-hero::after {
+            content: "";
+            position: absolute;
+            top: 50%; left: 50%;
+            width: 340px; height: 340px;
+            transform: translate(-50%, -50%);
+            background: radial-gradient(circle, rgba(255,255,255,0.12) 0%, transparent 70%);
+            animation: glowPulse 4s ease-in-out infinite;
+            pointer-events: none;
+        }
+        #vhero-canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+        .v-hero-title {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            line-height: 170px;
+            font-family: 'Unbounded', sans-serif;
+            font-size: 34px;
+            font-weight: 800;
+            letter-spacing: 14px;
+            color: #ffffff;
+            text-shadow: 0 0 20px rgba(255,255,255,0.7), 0 0 60px rgba(255,255,255,0.3);
+            animation: flicker 3s linear infinite;
+            user-select: none;
+        }
+        .v-note {
+            position: absolute;
+            bottom: -24px;
+            color: #ffffff;
+            pointer-events: none;
+            z-index: 3;
+            text-shadow: 0 0 10px rgba(255,255,255,0.9);
+            animation: noteFloat linear forwards;
+        }
+        @keyframes noteFloat {
+            0%   { transform: translateY(0) rotate(0deg) scale(0.7); opacity: 0; }
+            12%  { opacity: 0.95; }
+            70%  { opacity: 0.7; }
+            100% { transform: translateY(-170px) translateX(var(--drift, 0px)) rotate(18deg) scale(1.1); opacity: 0; }
+        }
+
             .card-icon svg, .verified-icon svg { width: 44px; height: 44px; stroke: #000; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
         .verified-icon svg { width: 36px; height: 36px; stroke: #000; }
 </style>
@@ -1065,7 +1127,11 @@
         <p class="section-subtitle">Эксклюзивный доступ к сложным схемам и личной связи</p>
 
         <div style="max-width: 600px; margin: 0 auto;">
-            <div class="card verified-card" style="text-align: center;">
+            <div class="card verified-card" style="text-align: center; overflow: hidden;">
+                <div class="v-hero" id="vhero">
+                    <canvas id="vhero-canvas"></canvas>
+                    <div class="v-hero-title">VERIFIED</div>
+                </div>
                 <div class="verified-icon" style="margin: 0 auto 20px; background: linear-gradient(135deg, #ffffff, #cccccc); color: #000; font-size: 32px; width: 70px; height: 70px; border-radius: 50%; display: flex; align-items: center; justify-content: center;"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
                 <h3 style="font-size: 28px; margin-bottom: 10px;">Verified подписка</h3>
                 <p style="color: #999; margin-bottom: 20px;">Максимум возможностей и прямой контакт</p>
@@ -1440,6 +1506,85 @@
         }
         tick();
     })();
+
+    // ====== МИНИ-ХИРО VERIFIED: частицы + ноты при наведении ======
+    (function() {
+        var hero = document.getElementById('vhero');
+        var canvas = document.getElementById('vhero-canvas');
+        if (!hero || !canvas) return;
+        var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        // Частицы на маленьком канвасе
+        if (!reduced) {
+            var ctx = canvas.getContext('2d');
+            var W, H, parts = [];
+            function resize() {
+                W = canvas.clientWidth; H = canvas.clientHeight;
+                canvas.width = W; canvas.height = H;
+            }
+            window.addEventListener('resize', resize); resize();
+            function make(anywhere) {
+                return { x: Math.random() * W, y: anywhere ? Math.random() * H : H + 6,
+                         r: 0.6 + Math.random() * 1.6, sp: 0.15 + Math.random() * 0.35,
+                         a: 0.15 + Math.random() * 0.5 };
+            }
+            for (var i = 0; i < 40; i++) parts.push(make(true));
+            var running = true, f = 0;
+            if ('IntersectionObserver' in window) {
+                new IntersectionObserver(function(en) { running = en[0].isIntersecting; }, { threshold: 0.05 }).observe(hero);
+            }
+            (function loop() {
+                requestAnimationFrame(loop);
+                if (!running || f++ % 2) return;
+                ctx.clearRect(0, 0, W, H);
+                ctx.fillStyle = '#ffffff';
+                for (var j = 0; j < parts.length; j++) {
+                    var p = parts[j];
+                    p.y -= p.sp;
+                    if (p.y < -6) parts[j] = p = make(false);
+                    ctx.globalAlpha = p.a;
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+                ctx.globalAlpha = 1;
+            })();
+        }
+
+        // Ноты при наведении
+        if (reduced) return;
+        var glyphs = ['\u266A', '\u266B', '\u2669', '\u266C'];
+        var last = 0;
+        function spawnNote(x, y) {
+            if (hero.querySelectorAll('.v-note').length > 24) return;
+            var r = hero.getBoundingClientRect();
+            var n = document.createElement('span');
+            n.className = 'v-note';
+            n.textContent = glyphs[Math.floor(Math.random() * glyphs.length)];
+            n.style.left = x + 'px';
+            n.style.fontSize = (16 + Math.random() * 18) + 'px';
+            n.style.setProperty('--drift', ((Math.random() - 0.5) * 80).toFixed(0) + 'px');
+            n.style.animationDuration = (1.6 + Math.random()) + 's';
+            hero.appendChild(n);
+            n.addEventListener('animationend', function() { n.remove(); });
+        }
+        // всплеск нот при входе курсора в блок
+        hero.addEventListener('mouseenter', function(e) {
+            var r = hero.getBoundingClientRect();
+            for (var i = 0; i < 4; i++) {
+                spawnNote(e.clientX - r.left + (Math.random() - 0.5) * 60, e.clientY - r.top);
+            }
+        });
+        // ноты при движении (mouse + pointer: тачпады, стилусы)
+        hero.addEventListener('pointermove', function(e) {
+            var now = Date.now();
+            if (now - last < 60) return;
+            last = now;
+            var r = hero.getBoundingClientRect();
+            spawnNote(e.clientX - r.left, e.clientY - r.top);
+        });
+    })();
+
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
