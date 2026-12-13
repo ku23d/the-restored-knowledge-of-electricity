@@ -999,7 +999,7 @@
 
             <div class="card-price" style="text-align: center; font-size: 36px; margin-bottom: 25px;"><span class="old-price" style="font-size: 20px;">от 149 ₽</span> от 69 ₽</div>
             <div style="text-align: center;">
-                <a href="https://t.me/yxks17" target="_blank" class="card-btn" style="max-width: 320px; margin: 0 auto;">Обсудить заказ в Telegram</a>
+                <a href="#" class="card-btn bot-link" data-start="zayavka" style="max-width: 320px; margin: 0 auto;">Обсудить заказ в бота</a>
             </div>
         </div>
     </div>
@@ -1022,7 +1022,7 @@
                     <li>Ответы на вопросы в Telegram</li>
                     <li>Обновления под патчи</li>
                 </ul>
-                <a href="#" class="card-btn discord-link">Записаться</a>
+                <a href="#" class="card-btn bot-link" data-start="zayavka">Записаться</a>
             </div>
 
             <div class="card bundle-card">
@@ -1186,7 +1186,7 @@
     <div class="container">
         <h2>Готов улучшить свою базу?</h2>
         <p>Выбери свой путь: от бесплатных гайдов до Verified с личным контактом</p>
-        <a href="#" class="btn btn-white discord-link">Написать в Telegram</a>
+        <a href="#" class="btn btn-white bot-link" data-start="vopros">Написать в бота</a>
         <a href="#verified" class="btn btn-dark-outline" style="margin-top: 10px;">✓ Стать Verified</a>
     </div>
 </section>
@@ -1269,20 +1269,23 @@
     const TELEGRAM_LINK = "https://t.me/yxks17";
     // Ссылка на оплату через СБП (пригодится в личке и боте):
     const SBP_LINK = "https://c2c.cbrpay.ru/BS1I006K6573N2T69P48LFTQI8GL409A";
-    // Бот заявок: когда создадим бота — замени на https://t.me/ник_бота
-    const BOT_LINK = "https://t.me/yxks17";
+    // Бот заявок / отзывов:
+    const BOT_LINK = "https://t.me/rke_support_bot";
+    const BOT_LINK_ZAYAVKA = "https://t.me/rke_support_bot?start=zayavka";
+    const BOT_LINK_OTZOV = "https://t.me/rke_support_bot?start=otzyv";
     // ==============================
 
-    // Кнопка «Оставить заявку» → Telegram-бот
+    // Кнопка «Оставить заявку» → Telegram-бот (сразу в режиме заявки)
     document.getElementById('request-btn').addEventListener('click', function(e) {
         e.preventDefault();
-        window.open(BOT_LINK, '_blank');
+        window.open(BOT_LINK_ZAYAVKA, '_blank');
     });
-    // Кнопки, ведущие в Telegram
-    document.querySelectorAll('.discord-link').forEach(function(btn) {
+    // Кнопки, ведущие в бота (data-start = режим: заявка/отзыв/вопрос)
+    document.querySelectorAll('.bot-link').forEach(function(btn) {
         btn.addEventListener('click', function(e) {
             e.preventDefault();
-            window.open(TELEGRAM_LINK, '_blank');
+            var start = btn.getAttribute('data-start');
+            window.open(start ? BOT_LINK + '?start=' + start : BOT_LINK, '_blank');
         });
     });
 
