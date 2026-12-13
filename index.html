@@ -1305,13 +1305,14 @@
                     // чтобы hover-эффекты работали без лага
                     var el = entry.target;
                     function clearDelay(e) {
-                        if (e.propertyName === 'transform') {
-                            el.style.transitionDelay = '0s';
-                            el.style.pointerEvents = 'auto';
-                            el.removeEventListener('transitionend', clearDelay);
-                        }
+                        if (e && e.propertyName && e.propertyName !== 'transform') return;
+                        el.style.transitionDelay = '0s';
+                        el.style.pointerEvents = 'auto';
+                        el.removeEventListener('transitionend', clearDelay);
                     }
                     el.addEventListener('transitionend', clearDelay);
+                    // запасной вариант, если transitionend не сработал
+                    setTimeout(clearDelay, 1600);
                 }
             });
         }, { threshold: 0.2 });

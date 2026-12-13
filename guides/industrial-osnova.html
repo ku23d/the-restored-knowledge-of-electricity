@@ -1130,6 +1130,67 @@
     })();
 
 
+    // ====== ПОЯВЛЕНИЕ ПРИ ПРОКРУТКЕ ======
+    (function() {
+        document.querySelectorAll('.card, .guide-section, .lib-title, h1').forEach(function(el) {
+            el.classList.add('reveal');
+        });
+        var observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                    var el = entry.target;
+                    function clearDelay(e) {
+                        if (e && e.propertyName && e.propertyName !== 'transform') return;
+                        el.style.transitionDelay = '0s';
+                        el.style.pointerEvents = 'auto';
+                        el.removeEventListener('transitionend', clearDelay);
+                    }
+                    el.addEventListener('transitionend', clearDelay);
+                    // запасной вариант, если transitionend не сработал
+                    setTimeout(clearDelay, 1600);
+                }
+            });
+        }, { threshold: 0.15 });
+        document.querySelectorAll('.reveal').forEach(function(el, i) {
+            el.style.transitionDelay = (Math.min(i, 8) * 0.07) + 's';
+            observer.observe(el);
+        });
+    })();
+
+    // ====== 3D-НАКЛОН КАРТОЧЕК ======
+    (function() {
+        if (window.matchMedia('(hover: none)').matches) return;
+        document.querySelectorAll('.card').forEach(function(card) {
+            var glare = document.createElement('div');
+            glare.className = 'card-glare';
+            card.appendChild(glare);
+            var raf = null;
+            card.addEventListener('mousemove', function(e) {
+                var r = card.getBoundingClientRect();
+                var px = (e.clientX - r.left) / r.width;
+                var py = (e.clientY - r.top) / r.height;
+                card.style.setProperty('--gx', (px * 100) + '%');
+                card.style.setProperty('--gy', (py * 100) + '%');
+                if (raf) return;
+                raf = requestAnimationFrame(function() {
+                    card.classList.add('tilting');
+                    card.style.transform =
+                        'perspective(900px) rotateY(' + ((px - 0.5) * 10).toFixed(2) + 'deg)' +
+                        ' rotateX(' + ((0.5 - py) * 8).toFixed(2) + 'deg) translateY(-5px)';
+                    raf = null;
+                });
+            });
+            card.addEventListener('mouseleave', function() {
+                card.classList.remove('tilting');
+                card.style.transform = '';
+            });
+        });
+    })();
+
+
+
     // ====== КОД ДОСТУПА ======
     const CODES = ["7ca841a9f96600f769a8ba27e244325163d5d7c5cd2f76915b0a626f7b93cd87", "38a1da9234dc7992434ee37fc27553b2a5896f1e5bf9d8ca751a52bc486088c6", "cb1f78e34abb1dee597b0849cb14aeaea5d1efd861df264cd0ffec97fd7321df", "a26906f410ddcf265b1dea029501e085c42db77ff222b0bc2e2b3981acf0f342", "645af933454c131a94dfaef85e2cc1233ccd5f04c7217db8dc06ba5795684d55", "1f774b94353691ff8dfaf1287c58ecbd9b6f2caa47157176777b5e42b21d6665", "baac98db4b83f11cc7a098273b00bed8c60380ff8445bc97e32d59f3e1573794", "b1954885b898fce87ca0f80332417bedfdd588d87fa4ba9384cec089ce09ad80"];
     const KEY = 'rke_unlock_industrial-osnova';

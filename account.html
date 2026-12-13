@@ -1155,6 +1155,67 @@
     })();
 
 
+    // ====== ПОЯВЛЕНИЕ ПРИ ПРОКРУТКЕ ======
+    (function() {
+        document.querySelectorAll('.card, .guide-section, .lib-title, h1').forEach(function(el) {
+            el.classList.add('reveal');
+        });
+        var observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                    var el = entry.target;
+                    function clearDelay(e) {
+                        if (e && e.propertyName && e.propertyName !== 'transform') return;
+                        el.style.transitionDelay = '0s';
+                        el.style.pointerEvents = 'auto';
+                        el.removeEventListener('transitionend', clearDelay);
+                    }
+                    el.addEventListener('transitionend', clearDelay);
+                    // запасной вариант, если transitionend не сработал
+                    setTimeout(clearDelay, 1600);
+                }
+            });
+        }, { threshold: 0.15 });
+        document.querySelectorAll('.reveal').forEach(function(el, i) {
+            el.style.transitionDelay = (Math.min(i, 8) * 0.07) + 's';
+            observer.observe(el);
+        });
+    })();
+
+    // ====== 3D-НАКЛОН КАРТОЧЕК ======
+    (function() {
+        if (window.matchMedia('(hover: none)').matches) return;
+        document.querySelectorAll('.card').forEach(function(card) {
+            var glare = document.createElement('div');
+            glare.className = 'card-glare';
+            card.appendChild(glare);
+            var raf = null;
+            card.addEventListener('mousemove', function(e) {
+                var r = card.getBoundingClientRect();
+                var px = (e.clientX - r.left) / r.width;
+                var py = (e.clientY - r.top) / r.height;
+                card.style.setProperty('--gx', (px * 100) + '%');
+                card.style.setProperty('--gy', (py * 100) + '%');
+                if (raf) return;
+                raf = requestAnimationFrame(function() {
+                    card.classList.add('tilting');
+                    card.style.transform =
+                        'perspective(900px) rotateY(' + ((px - 0.5) * 10).toFixed(2) + 'deg)' +
+                        ' rotateX(' + ((0.5 - py) * 8).toFixed(2) + 'deg) translateY(-5px)';
+                    raf = null;
+                });
+            });
+            card.addEventListener('mouseleave', function() {
+                card.classList.remove('tilting');
+                card.style.transform = '';
+            });
+        });
+    })();
+
+
+
     // ====== АККАУНТ (локально, в этом браузере) ======
     (function() {
         var USER_KEY = 'rke_user', SES_KEY = 'rke_session';
