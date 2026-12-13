@@ -612,32 +612,27 @@
         .guide-sub { color: #888; margin-bottom: 40px; max-width: 700px; line-height: 1.7; }
         .guide-section { background: #0a0a0a; border: 1px solid #1a1a1a; border-radius: 12px; padding: 25px 30px; margin-bottom: 20px; }
         .guide-section h2 { font-size: 20px; margin-bottom: 15px; }
-        .todo { color: #555; border: 1px dashed #333; border-radius: 8px; padding: 15px; font-size: 14px; line-height: 1.6; }
         .guide-section img { max-width: 100%; border-radius: 8px; border: 1px solid #1a1a1a; display: block; margin: 10px 0; }
-        .guide-cta { text-align: center; margin-top: 40px; padding: 35px; border: 1px solid #1a1a1a; border-radius: 12px; background: #0a0a0a; }
-        .guide-cta p { color: #999; margin-bottom: 20px; }
 
         /* ===== Библиотека ===== */
-        .lock-panel { background: #0a0a0a; border: 1px solid #ffffff; border-radius: 12px; padding: 30px; max-width: 560px; margin: 0 auto 50px; text-align: center; }
-        .lock-panel h2 { font-size: 22px; margin-bottom: 8px; }
-        .lock-panel p { color: #888; font-size: 14px; margin-bottom: 20px; }
+        .lib-title { font-size: 26px; margin: 50px 0 20px; }
+
+        /* ===== Замок платной страницы ===== */
+        .pay-lock { text-align: center; border: 1px solid #ffffff; border-radius: 12px; padding: 50px 30px; background: #0a0a0a; max-width: 560px; }
+        .pay-lock .lock-icon { font-size: 44px; margin-bottom: 15px; }
+        .pay-lock h2 { font-size: 22px; margin-bottom: 8px; }
+        .pay-lock > p { color: #888; font-size: 14px; margin-bottom: 20px; }
         #unlock-form { display: flex; gap: 10px; justify-content: center; }
         #code-input { background: #000; border: 1px solid #333; color: #fff; padding: 12px 16px; border-radius: 6px; font-size: 16px; letter-spacing: 2px; text-transform: uppercase; width: 180px; text-align: center; outline: none; }
         #code-input:focus { border-color: #fff; }
         #unlock-msg { margin-top: 15px; font-size: 14px; min-height: 20px; }
         #unlock-msg.ok { color: #7ee787; }
         #unlock-msg.err { color: #ff7b72; }
-        .lib-title { font-size: 26px; margin: 50px 0 20px; }
-        .locked-block { margin-bottom: 20px; }
-        .lock-overlay { background: #0a0a0a; border: 1px solid #1a1a1a; border-radius: 12px; padding: 30px; }
-        .lock-overlay h3 { font-size: 20px; margin-bottom: 6px; }
-        .lock-overlay .price { color: #fff; font-weight: 700; font-size: 18px; margin-bottom: 12px; }
-        .lock-overlay ul { color: #777; font-size: 14px; line-height: 1.9; list-style: none; }
-        .lock-overlay ul li:before { content: "🔒 "; }
-        .locked-content { display: none; }
-        .locked-block.unlocked .lock-overlay { display: none; }
-        .locked-block.unlocked .locked-content { display: block; }
-        .unlocked-badge { display: inline-block; background: #ffffff; color: #000; font-size: 12px; font-weight: 700; padding: 3px 14px; border-radius: 20px; margin-bottom: 15px; }
+        .paid-content { display: none; }
+        .paid-open .pay-lock { display: none; }
+        .paid-open .paid-content { display: block; }
+        .unlocked-badge { display: inline-block; background: #ffffff; color: #000; font-size: 12px; font-weight: 700; padding: 3px 14px; border-radius: 20px; margin-bottom: 20px; }
+        .card .card-price { margin: 10px 0 15px; }
 </style>
 </head>
 <body>
@@ -667,24 +662,24 @@
         <h1>Ночная защита от рейда</h1>
         <p class="guide-sub">Простые схемы оповещения</p>
 
-        <!-- ═══ ЗДЕСЬ ПИШЕШЬ СВОЙ ГАЙД ═══
-             Каждый блок страницы выглядит так:
+        <!-- ═══ ЗДЕСЬ ПИШЕШЬ СВОЙ МАТЕРИАЛ ═══
+     Каждый блок страницы выглядит так:
 
-             <div class="guide-section">
-                 <h2>Название раздела</h2>
-                 <p>Твой текст</p>
-             </div>
+     <div class="guide-section">
+         <h2>Название раздела</h2>
+         <p>Твой текст</p>
+     </div>
 
-             Картинка: положи файл в папку guides рядом с этим файлом и напиши:
-             <img src="имя-картинки.png" alt="Схема">
-        ═══ ═══ -->
+     Картинка: положи файл в папку guides рядом с этим файлом и напиши:
+     <img src="имя-картинки.png" alt="Схема">
+═══ ═══ -->
     </div>
 </section>
 <footer>
     <div class="container">
         <p>© 2024 RKE — The Restored Knowledge of Electricity</p>
         <div class="footer-links">
-            <a href="https://discord.gg/wcE6Xm2XdC" target="_blank">Discord</a>
+            <a href="#">Discord</a>
             <a href="#">Boosty</a>
             <a href="#">Обновления</a>
             <a href="#">Поддержка</a>
