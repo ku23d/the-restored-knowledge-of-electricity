@@ -602,6 +602,7 @@
             .header-content { flex-direction: column; gap: 15px; }
             nav a { margin: 0 10px; }
             .guide-card { flex-direction: column; }
+            .custom-steps { grid-template-columns: 1fr !important; }
         }
     </style>
 </head>
@@ -615,8 +616,9 @@
                 <span>The Restored Knowledge of Electricity</span>
             </a>
             <nav>
-                <a href="#guides">Гайды</a>
-                <a href="#bundles">Комплекты</a>
+                <a href="#custom">Личная схема</a>
+                <a href="biblioteka.html">Гайды</a>
+                <a href="#bundles">Обучение</a>
                 <a href="#extra">Доп. наборы</a>
                 <a href="biblioteka.html">Библиотека</a>
                 <a href="#verified" style="color: #fff; font-weight: 600;">✓ Verified</a>
@@ -629,54 +631,47 @@
 <section class="hero">
     <div class="container">
         <div class="hero-content">
-            <h1>Профессиональная <span>электрика</span> в Rust 🎅</h1>
-            <p>От примитивной автоплавки до сложных систем защиты. Проверенные схемы, пошаговые инструкции, обновления под патчи.</p>
-            <a href="#guides" class="btn">Смотреть бесплатно</a>
-            <a href="#bundles" class="btn btn-outline">Все комплекты</a>
+            <h1>Твой личный <span>электрик</span> в Rust 🎅</h1>
+            <p>Опиши задачу — я спроектирую и соберу работающую схему под твою базу. Гайды, обучение и наборы — дополнение к заказу.</p>
+            <a href="#custom" class="btn">Заказать схему</a>
+            <a href="biblioteka.html" class="btn btn-outline">Смотреть бесплатно</a>
         </div>
         <div class="scanline"></div>
         <div id="particles"></div>
     </div>
 </section>
 
-
-
-<section id="guides">
+<section id="custom" style="padding: 80px 0; background: #050505;">
     <div class="container">
-        <h2 class="section-title">Бесплатные гайды</h2>
-        <p class="section-subtitle">Начни с базы — проверь качество перед покупкой</p>
+        <div class="verified-card" style="max-width: 760px; margin: 0 auto; border-radius: 16px; padding: 45px; background: #0a0a0a;">
+            <div style="text-align: center; margin-bottom: 30px;">
+                <div class="card-icon" style="margin: 0 auto 15px; font-size: 52px; width: 90px; height: 90px;">📐</div>
+                <h2 class="section-title" style="margin-bottom: 8px;">Личная схема</h2>
+                <p class="section-subtitle" style="margin-bottom: 0;">Главное на этом сайте — заказ меня как электрика</p>
+            </div>
+            <p style="color: #999; line-height: 1.8; margin-bottom: 25px; text-align: center;">Не готовые шаблоны, а схема под твою конкретную задачу: твоя база, твои ресурсы, твои условия. Я проектирую, проверяю и отдаю готовую работающую схему с объяснением каждого элемента.</p>
 
-        <div class="cards-grid">
-            <div class="card">
-                <span class="card-badge badge-free">Бесплатно</span>
-                <div class="card-icon">⚡</div>
-                <h3>Автоплавка (примитивная)</h3>
-                <p>Азы автоплавки и автоматизации печек, простые схемы</p>
-                <a href="guides/avtoplavka-primitivnaya.html" class="card-btn">Читать</a>
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin-bottom: 30px;" class="custom-steps">
+                <div style="background: #000; border: 1px solid #1a1a1a; border-radius: 10px; padding: 20px; text-align: center;">
+                    <div style="font-size: 24px; margin-bottom: 10px;">💬</div>
+                    <h3 style="font-size: 15px; margin-bottom: 6px;">1. Опиши задачу</h3>
+                    <p style="color: #777; font-size: 13px; line-height: 1.6;">Напиши в Discord, что нужно: защита, автоплавка, турели — что угодно</p>
+                </div>
+                <div style="background: #000; border: 1px solid #1a1a1a; border-radius: 10px; padding: 20px; text-align: center;">
+                    <div style="font-size: 24px; margin-bottom: 10px;">⚡</div>
+                    <h3 style="font-size: 15px; margin-bottom: 6px;">2. Я делаю схему</h3>
+                    <p style="color: #777; font-size: 13px; line-height: 1.6;">Проектирую, считаю ресурсы, проверяю в игре — схема гарантированно работает</p>
+                </div>
+                <div style="background: #000; border: 1px solid #1a1a1a; border-radius: 10px; padding: 20px; text-align: center;">
+                    <div style="font-size: 24px; margin-bottom: 10px;">✅</div>
+                    <h3 style="font-size: 15px; margin-bottom: 6px;">3. Получаешь готовое</h3>
+                    <p style="color: #777; font-size: 13px; line-height: 1.6;">Схема + пошаговая инструкция сборки + ответы на вопросы</p>
+                </div>
             </div>
 
-            <div class="card">
-                <span class="card-badge badge-free">Бесплатно</span>
-                <div class="card-icon">🔥</div>
-                <h3>Автоплавка (автоматизированная)</h3>
-                <p>Более углубленная автоплавка с полностью автоматизированной индустриальной продукции, включая «Условия» в электросхемах</p>
-                <a href="guides/avtoplavka-avtomatizirovannaya.html" class="card-btn">Читать</a>
-            </div>
-
-            <div class="card">
-                <span class="card-badge badge-free">Бесплатно</span>
-                <div class="card-icon">🎯</div>
-                <h3>Турели (база)</h3>
-                <p>Азы подключения автоматических турелей</p>
-                <a href="guides/tureli-baza.html" class="card-btn">Читать</a>
-            </div>
-
-            <div class="card">
-                <span class="card-badge badge-free">Бесплатно</span>
-                <div class="card-icon">🌙</div>
-                <h3>Ночная защита от рейда</h3>
-                <p>Простые схемы оповещения</p>
-                <a href="guides/nochnaya-zashchita.html" class="card-btn">Читать</a>
+            <div class="card-price" style="text-align: center; font-size: 36px; margin-bottom: 25px;">от 149 ₽</div>
+            <div style="text-align: center;">
+                <a href="https://discord.com/users/1397546345262354462" target="_blank" class="card-btn" style="max-width: 320px; margin: 0 auto;">Обсудить заказ в Discord</a>
             </div>
         </div>
     </div>
@@ -684,7 +679,7 @@
 
 <section id="bundles" class="bundle-section">
     <div class="container">
-        <h2 class="section-title">Комплекты</h2>
+        <h2 class="section-title">Обучение</h2>
         <p class="section-subtitle">Личное обучение — я сам учу тебя в Rust, показываю и объясняю схемы в игре</p>
 
         <div class="cards-grid">
@@ -753,61 +748,49 @@
 
 <section id="extra">
     <div class="container">
-        <h2 class="section-title">Дополнительные наборы</h2>
-        <p class="section-subtitle">Специализация под конкретные задачи</p>
+        <h2 class="section-title">🛠 В разработке</h2>
+        <p class="section-subtitle">Готовлю материалы — всё появится на этой неделе</p>
 
         <div class="cards-grid">
             <div class="card">
-                <span class="card-badge badge-free">Бесплатно</span>
+                <span class="card-badge" style="background: #1a1a1a; color: #777;">В разработке</span>
                 <div class="card-icon">🛡️</div>
                 <h3>Защита базы (примитивное)</h3>
                 <p>Включает в себя набор «Ночная защита от рейда» + автоматизация условий (примитивно)</p>
-                <a href="#" class="card-btn discord-link">Получить</a>
+                <span class="card-btn" style="opacity: 0.45; cursor: default;">⏳ Скоро</span>
             </div>
 
             <div class="card">
-                <span class="card-badge badge-paid">Платный</span>
+                <span class="card-badge" style="background: #1a1a1a; color: #777;">В разработке</span>
                 <div class="card-icon">⚔️</div>
                 <h3>Защита базы (мастер)</h3>
                 <p>Электрические схемы с «Условиями», производительная часть</p>
-                <div class="card-price"><span class="old-price">174 ₽</span>139 ₽</div>
-                <a href="#payment" class="card-btn primary">Купить</a>
+                <span class="card-btn" style="opacity: 0.45; cursor: default;">⏳ Скоро</span>
             </div>
 
             <div class="card">
-                <span class="card-badge badge-paid">Только с Мастером</span>
+                <span class="card-badge" style="background: #1a1a1a; color: #777;">В разработке</span>
                 <div class="card-icon">🔒</div>
                 <h3>Турели (полностью)</h3>
                 <p>Полный разбор турелей + условия + счётчик</p>
                 
-                <a href="#payment" class="card-btn primary">Получить доступ</a>
+                <span class="card-btn" style="opacity: 0.45; cursor: default;">⏳ Скоро</span>
             </div>
 
             <div class="card">
-                <span class="card-badge badge-paid">Платный</span>
+                <span class="card-badge" style="background: #1a1a1a; color: #777;">В разработке</span>
                 <div class="card-icon">🏭</div>
                 <h3>Индустриал (основа)</h3>
                 <p>Базовые промышленные схемы и автоматизация</p>
-                <div class="card-price"><span class="old-price">124 ₽</span>99 ₽</div>
-                <a href="#payment" class="card-btn primary">Купить</a>
+                <span class="card-btn" style="opacity: 0.45; cursor: default;">⏳ Скоро</span>
             </div>
 
             <div class="card">
-                <span class="card-badge badge-paid">Только с Мастером</span>
+                <span class="card-badge" style="background: #1a1a1a; color: #777;">В разработке</span>
                 <div class="card-icon">⚡</div>
                 <h3>Индустриал + Электрика</h3>
                 <p>Связка промышленности с электрическими системами</p>
-                <div class="card-price"><span class="old-price">49 ₽</span>39 ₽ <span>+ Мастер</span></div>
-                <a href="#payment" class="card-btn primary">Получить доступ</a>
-            </div>
-
-            <div class="card">
-                <span class="card-badge badge-paid">Индивидуальный заказ</span>
-                <div class="card-icon">📐</div>
-                <h3>Личная схема</h3>
-                <p>Полная собственноручная работающая схема по заказу</p>
-                <div class="card-price">по договорённости</div>
-                <a href="#" class="card-btn discord-link">Обсудить заказ</a>
+                <span class="card-btn" style="opacity: 0.45; cursor: default;">⏳ Скоро</span>
             </div>
         </div>
     </div>
@@ -846,7 +829,7 @@
 <section id="payment" style="background: #0a0a0a; padding: 60px 0; border-top: 1px solid #1a1a1a;">
     <div class="container" style="text-align: center;">
         <h2 style="font-size: 28px; margin-bottom: 15px; color: #fff;">Как оплатить</h2>
-        <p style="color: #888; margin-bottom: 30px; max-width: 500px; margin-left: auto; margin-right: auto;">Оплата через СБП — быстро и безопасно. После оплаты отправь чек в Discord — пришлю код доступа к гайдам или договоримся о личном занятии.</p>
+        <p style="color: #888; margin-bottom: 30px; max-width: 500px; margin-left: auto; margin-right: auto;">Оплата через СБП — быстро и безопасно. После оплаты отправь чек в Discord — пришлю код доступа к материалам, договоримся о личном занятии или обсудим заказ схемы.</p>
 
         <a href="#" id="sbp-btn" class="btn" style="font-size: 18px; padding: 18px 50px;">Оплатить через СБП</a>
 
@@ -861,7 +844,7 @@
                 <div><span style="color: #fff; font-weight: 700;">2.</span> Введи сумму по цене товара (например, 199 ₽ за «Электрик»)</div>
                 <div><span style="color: #fff; font-weight: 700;">3.</span> В комментарии напиши, что покупаешь (например: «Мастер»)</div>
                 <div><span style="color: #fff; font-weight: 700;">4.</span> Скинь скрин чека в Discord</div>
-                <div><span style="color: #fff; font-weight: 700;">5.</span> Получи код доступа к гайдам — а за комплекты договоримся о личном занятии</div>
+                <div><span style="color: #fff; font-weight: 700;">5.</span> Получи код к материалам, договоримся о занятии — или начнём твою личную схему</div>
             </div>
         </div>
     </div>
@@ -880,7 +863,7 @@
     <div class="container">
         <p>© 2024 RKE — The Restored Knowledge of Electricity</p>
         <div class="footer-links">
-            <a href="https://discord.gg/wcE6Xm2XdC" target="_blank">Discord</a>
+            <a href="#">Discord</a>
             <a href="#">Boosty</a>
             <a href="#">Обновления</a>
             <a href="#">Поддержка</a>

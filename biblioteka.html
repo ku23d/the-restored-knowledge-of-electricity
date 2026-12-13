@@ -602,6 +602,7 @@
             .header-content { flex-direction: column; gap: 15px; }
             nav a { margin: 0 10px; }
             .guide-card { flex-direction: column; }
+            .custom-steps { grid-template-columns: 1fr !important; }
         }
     
         /* ===== Страницы гайдов и библиотеки ===== */
@@ -644,8 +645,9 @@
                 <span>The Restored Knowledge of Electricity</span>
             </a>
             <nav>
-                <a href="index.html#guides">Гайды</a>
-                <a href="index.html#bundles">Комплекты</a>
+                <a href="index.html#custom">Личная схема</a>
+                <a href="biblioteka.html">Гайды</a>
+                <a href="index.html#bundles">Обучение</a>
                 <a href="index.html#extra">Доп. наборы</a>
                 <a href="biblioteka.html">Библиотека</a>
                 <a href="index.html#verified" style="color: #fff; font-weight: 600;">✓ Verified</a>
@@ -659,72 +661,64 @@
     <div class="container">
         <a href="index.html" class="back-link">← На главную</a>
         <h1>Библиотека гайдов</h1>
-        <p class="guide-sub">Бесплатные гайды открыты для всех. Платные открываются кодом доступа: после оплаты я присылаю в Discord ссылку на страницу и код.</p>
+        <p class="guide-sub">Сайт только запустился: сейчас работают заказ личных схем и личное обучение. Все гайды и наборы готовятся и появятся на этой неделе.</p>
 
-        <h2 class="lib-title">Бесплатные гайды</h2>
+        <h2 class="lib-title">🛠 В разработке</h2>
+        <p class="guide-sub" style="margin-top: -10px;">Готовлю материалы — появятся на этой неделе</p>
         <div class="cards-grid">
-            <div class="card">
+            <div class="card" style="opacity: 0.75;">
                 <div class="card-icon">⚡</div>
                 <h3>Автоплавка (примитивная)</h3>
                 <p>Азы автоплавки и автоматизации печек, простые схемы</p>
-                <a href="guides/avtoplavka-primitivnaya.html" class="card-btn">Читать</a>
+                <span class="card-btn" style="opacity: 0.45; cursor: default;">⏳ Скоро</span>
             </div>
-            <div class="card">
-                <div class="card-icon">🏭</div>
+            <div class="card" style="opacity: 0.75;">
+                <div class="card-icon">🔥</div>
                 <h3>Автоплавка (автоматизированная)</h3>
                 <p>Углублённая автоплавка индустриальной продукции с «Условиями»</p>
-                <a href="guides/avtoplavka-avtomatizirovannaya.html" class="card-btn">Читать</a>
+                <span class="card-btn" style="opacity: 0.45; cursor: default;">⏳ Скоро</span>
             </div>
-            <div class="card">
+            <div class="card" style="opacity: 0.75;">
                 <div class="card-icon">🎯</div>
                 <h3>Турели (база)</h3>
                 <p>Азы подключения автоматических турелей</p>
-                <a href="guides/tureli-baza.html" class="card-btn">Читать</a>
+                <span class="card-btn" style="opacity: 0.45; cursor: default;">⏳ Скоро</span>
             </div>
-            <div class="card">
+            <div class="card" style="opacity: 0.75;">
                 <div class="card-icon">🌙</div>
                 <h3>Ночная защита от рейда</h3>
                 <p>Простые схемы оповещения</p>
-                <a href="guides/nochnaya-zashchita.html" class="card-btn">Читать</a>
+                <span class="card-btn" style="opacity: 0.45; cursor: default;">⏳ Скоро</span>
             </div>
-        </div>
-
-        <h2 class="lib-title">💎 Платные материалы (код доступа)</h2>
-        <div class="cards-grid">
-            <div class="card">
+            <div class="card" style="opacity: 0.75;">
                 <div class="card-icon">⚔️</div>
                 <h3>Защита базы (мастер)</h3>
                 <p>Электрические схемы с «Условиями», производительная часть</p>
-                <div class="card-price">139 ₽</div>
-                <a href="guides/zashchita-master.html" class="card-btn">Открыть по коду</a>
+                <span class="card-btn" style="opacity: 0.45; cursor: default;">⏳ Скоро</span>
             </div>
-            <div class="card">
+            <div class="card" style="opacity: 0.75;">
                 <div class="card-icon">🏭</div>
                 <h3>Индустриал (основа)</h3>
                 <p>Базовые промышленные схемы и автоматизация</p>
-                <div class="card-price">99 ₽</div>
-                <a href="guides/industrial-osnova.html" class="card-btn">Открыть по коду</a>
+                <span class="card-btn" style="opacity: 0.45; cursor: default;">⏳ Скоро</span>
             </div>
-            <div class="card">
+            <div class="card" style="opacity: 0.75;">
                 <div class="card-icon">⚡</div>
                 <h3>Индустриал + Электрика</h3>
                 <p>Связка промышленности с электрическими системами</p>
-                <div class="card-price">39 ₽ + Мастер</div>
-                <a href="guides/industrial-elektrika.html" class="card-btn">Открыть по коду</a>
+                <span class="card-btn" style="opacity: 0.45; cursor: default;">⏳ Скоро</span>
             </div>
-            <div class="card">
+            <div class="card" style="opacity: 0.75;">
                 <div class="card-icon">🔒</div>
                 <h3>Турели (полностью)</h3>
                 <p>Полный разбор турелей + условия + счётчик</p>
-                <div class="card-price">Только с Мастером</div>
-                <a href="guides/tureli-polnostyu.html" class="card-btn">Открыть по коду</a>
+                <span class="card-btn" style="opacity: 0.45; cursor: default;">⏳ Скоро</span>
             </div>
-            <div class="card">
+            <div class="card" style="opacity: 0.75;">
                 <div class="card-icon">✓</div>
                 <h3>Verified подписка</h3>
                 <p>Boosty с наработками, мой личный Discord, личное обучение «Мастер», всё «с Мастером»</p>
-                <div class="card-price">599 ₽</div>
-                <a href="guides/verified.html" class="card-btn">Открыть по коду</a>
+                <span class="card-btn" style="opacity: 0.45; cursor: default;">⏳ Скоро</span>
             </div>
         </div>
 
