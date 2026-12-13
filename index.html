@@ -1583,6 +1583,23 @@
             var r = hero.getBoundingClientRect();
             spawnNote(e.clientX - r.left, e.clientY - r.top);
         });
+        // и по клику — на случай, если события наведения глушатся
+        hero.addEventListener('click', function(e) {
+            var r = hero.getBoundingClientRect();
+            for (var i = 0; i < 5; i++) {
+                spawnNote(e.clientX - r.left + (Math.random() - 0.5) * 80, e.clientY - r.top);
+            }
+        });
+        // фоновые ноты: всплывают сами, даже без наведения
+        var heroVisible = false;
+        if ('IntersectionObserver' in window) {
+            new IntersectionObserver(function(en) { heroVisible = en[0].isIntersecting; }, { threshold: 0.2 }).observe(hero);
+        } else { heroVisible = true; }
+        setInterval(function() {
+            if (!heroVisible || document.hidden) return;
+            var r = hero.getBoundingClientRect();
+            spawnNote(Math.random() * r.width, r.height);
+        }, 900);
     })();
 
 </script>
