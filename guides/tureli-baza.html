@@ -983,7 +983,11 @@
         .acc-msg.ok { color: #7ee787; }
         .acc-msg.err { color: #ff7b72; }
         .acc-profile { display: flex; gap: 25px; align-items: flex-start; flex-wrap: wrap; }
-        .acc-ava { width: 110px; height: 110px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 30px rgba(255,255,255,0.25); object-fit: cover; flex-shrink: 0; }
+        .acc-ava-wrap { display: flex; flex-direction: column; align-items: center; gap: 12px; flex-shrink: 0; }
+        .acc-ava { width: 110px; height: 110px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 30px rgba(255,255,255,0.25); object-fit: cover; display: block; }
+        .acc-ava-btns { display: flex; gap: 8px; }
+        .acc-mini-btn { background: none; border: 1px solid #2a2a2a; color: #999; padding: 7px 12px; border-radius: 7px; cursor: pointer; font-size: 11.5px; transition: 0.2s; font-family: inherit; text-decoration: none; }
+        .acc-mini-btn:hover { border-color: #fff; color: #fff; }
         .acc-name { font-family: 'Unbounded', sans-serif; font-size: 24px; color: #fff; margin-bottom: 6px; }
         .acc-since { color: #777; font-size: 13px; margin-bottom: 16px; }
         .acc-owned { margin-top: 25px; }

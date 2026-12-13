@@ -983,7 +983,11 @@
         .acc-msg.ok { color: #7ee787; }
         .acc-msg.err { color: #ff7b72; }
         .acc-profile { display: flex; gap: 25px; align-items: flex-start; flex-wrap: wrap; }
-        .acc-ava { width: 110px; height: 110px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 30px rgba(255,255,255,0.25); object-fit: cover; flex-shrink: 0; }
+        .acc-ava-wrap { display: flex; flex-direction: column; align-items: center; gap: 12px; flex-shrink: 0; }
+        .acc-ava { width: 110px; height: 110px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 30px rgba(255,255,255,0.25); object-fit: cover; display: block; }
+        .acc-ava-btns { display: flex; gap: 8px; }
+        .acc-mini-btn { background: none; border: 1px solid #2a2a2a; color: #999; padding: 7px 12px; border-radius: 7px; cursor: pointer; font-size: 11.5px; transition: 0.2s; font-family: inherit; text-decoration: none; }
+        .acc-mini-btn:hover { border-color: #fff; color: #fff; }
         .acc-name { font-family: 'Unbounded', sans-serif; font-size: 24px; color: #fff; margin-bottom: 6px; }
         .acc-since { color: #777; font-size: 13px; margin-bottom: 16px; }
         .acc-owned { margin-top: 25px; }
@@ -1055,7 +1059,14 @@
         <div id="acc-profile" style="display: none;">
             <div class="acc-panel">
                 <div class="acc-profile">
-                    <img class="acc-ava" src="rke-avatar.png" alt="Аватар">
+                    <div class="acc-ava-wrap">
+                        <img class="acc-ava" id="acc-ava-img" alt="Аватар">
+                        <div class="acc-ava-btns">
+                            <label class="acc-mini-btn" for="acc-ava-input">Свой аватар</label>
+                            <button type="button" class="acc-mini-btn" id="acc-ava-reset">Стандартный</button>
+                        </div>
+                        <input type="file" id="acc-ava-input" accept="image/*" style="display:none">
+                    </div>
                     <div>
                         <div class="acc-name" id="acc-nick"></div>
                         <div class="acc-since" id="acc-since"></div>
@@ -1169,6 +1180,7 @@
         function renderProfile(user) {
             guestEl.style.display = 'none';
             profileEl.style.display = 'block';
+            loadAvatar(user);
             document.getElementById('acc-nick').textContent = user.nick;
             var d = new Date(user.created);
             document.getElementById('acc-since').textContent = 'Участник с ' + d.toLocaleDateString('ru-RU');
@@ -1223,6 +1235,52 @@
             }
             localStorage.setItem(SES_KEY, '1');
             renderProfile(user);
+        });
+
+        // ====== АВАТАР: стандартный (буква ника) или свой ======
+        var AVA_KEY = 'rke_avatar';
+        function drawLetterAvatar(letter) {
+            var c = document.createElement('canvas');
+            c.width = c.height = 220;
+            var x = c.getContext('2d');
+            x.fillStyle = '#ffffff';
+            x.beginPath(); x.arc(110, 110, 110, 0, Math.PI * 2); x.fill();
+            x.fillStyle = '#000000';
+            x.font = '800 110px Unbounded, Arial, sans-serif';
+            x.textAlign = 'center'; x.textBaseline = 'middle';
+            x.fillText(letter, 110, 122);
+            return c.toDataURL('image/png');
+        }
+        function setAvatar(src) { document.getElementById('acc-ava-img').src = src; }
+        function loadAvatar(user) {
+            var custom = localStorage.getItem(AVA_KEY);
+            if (custom) { setAvatar(custom); return; }
+            var letter = (user.nick || '?').trim().charAt(0).toUpperCase() || '?';
+            setAvatar(drawLetterAvatar(letter));
+        }
+        document.getElementById('acc-ava-input').addEventListener('change', function(e) {
+            var f = e.target.files[0];
+            if (!f) return;
+            var img = new Image();
+            img.onload = function() {
+                // обрезаем в квадрат, ужимаем до 256px — хранится в браузере
+                var c = document.createElement('canvas');
+                c.width = c.height = 256;
+                var x = c.getContext('2d');
+                var s = Math.min(img.width, img.height);
+                x.drawImage(img, (img.width - s) / 2, (img.height - s) / 2, s, s, 0, 0, 256, 256);
+                var url = c.toDataURL('image/jpeg', 0.85);
+                if (url.length > 450000) { alert('Картинка слишком большая — выбери другую.'); return; }
+                try { localStorage.setItem(AVA_KEY, url); } catch (err) { alert('Не смог сохранить аватар: память браузера переполнена.'); return; }
+                setAvatar(url);
+            };
+            img.onerror = function() { alert('Это не картинка. Попробуй другой файл.'); };
+            img.src = URL.createObjectURL(f);
+            e.target.value = '';
+        });
+        document.getElementById('acc-ava-reset').addEventListener('click', function() {
+            localStorage.removeItem(AVA_KEY);
+            var u = getUser(); if (u) loadAvatar(u);
         });
 
         document.getElementById('logout-btn').addEventListener('click', function() {
