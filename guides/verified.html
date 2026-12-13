@@ -634,14 +634,76 @@
         .paid-open .paid-content { display: block; }
         .unlocked-badge { display: inline-block; background: #ffffff; color: #000; font-size: 12px; font-weight: 700; padding: 3px 14px; border-radius: 20px; margin-bottom: 20px; }
         .card .card-price { margin: 10px 0 15px; }
+
+        /* ===== ELITE FX PACK ===== */
+        /* Плёночное зерно поверх всего */
+        .noise-overlay {
+            position: fixed; inset: 0;
+            z-index: 9990;
+            pointer-events: none;
+            opacity: 0.05;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='280'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+            animation: grain 0.9s steps(6) infinite;
+        }
+        @keyframes grain {
+            0%, 100% { background-position: 0 0; }
+            20% { background-position: -60px 40px; }
+            40% { background-position: 40px -70px; }
+            60% { background-position: -50px -30px; }
+            80% { background-position: 70px 50px; }
+        }
+
+        /* Дрейфующие свечения */
+        .glow-orb {
+            position: fixed;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 1;
+            mix-blend-mode: screen;
+            filter: blur(90px);
+        }
+        .orb-1 { width: 46vw; height: 46vw; left: -12vw; top: -14vh;
+                 background: radial-gradient(circle, rgba(255,255,255,0.10), transparent 65%);
+                 animation: orbFloat1 26s ease-in-out infinite alternate; }
+        .orb-2 { width: 38vw; height: 38vw; right: -10vw; top: 34vh;
+                 background: radial-gradient(circle, rgba(255,255,255,0.07), transparent 65%);
+                 animation: orbFloat2 32s ease-in-out infinite alternate; }
+        .orb-3 { width: 42vw; height: 42vw; left: 22vw; bottom: -22vh;
+                 background: radial-gradient(circle, rgba(255,255,255,0.06), transparent 65%);
+                 animation: orbFloat3 38s ease-in-out infinite alternate; }
+        @keyframes orbFloat1 { from { transform: translate(0,0) scale(1); } to { transform: translate(9vw, 7vh) scale(1.15); } }
+        @keyframes orbFloat2 { from { transform: translate(0,0) scale(1.1); } to { transform: translate(-8vw, -6vh) scale(0.95); } }
+        @keyframes orbFloat3 { from { transform: translate(0,0) scale(1); } to { transform: translate(6vw, -8vh) scale(1.12); } }
+
+        /* Прожектор за курсором */
+        .spotlight {
+            position: fixed; left: 0; top: 0;
+            width: 600px; height: 600px;
+            margin: -300px 0 0 -300px;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 2;
+            opacity: 0;
+            transition: opacity 0.8s ease;
+            background: radial-gradient(circle, rgba(255,255,255,0.055), rgba(255,255,255,0.02) 40%, transparent 68%);
+            mix-blend-mode: screen;
+            will-change: transform;
+        }
 </style>
 </head>
 <body>
+
+<div class="glow-orb orb-1"></div>
+<div class="glow-orb orb-2"></div>
+<div class="glow-orb orb-3"></div>
+<div class="spotlight" id="spotlight"></div>
+<div class="noise-overlay"></div>
+
 <header>
     <div class="container">
         <div class="header-content">
             <a href="index.html" class="logo">
-                RKE<span class="logo-xmas">🎄</span>
+                RKE
                 <span>The Restored Knowledge of Electricity</span>
             </a>
             <nav>
@@ -666,7 +728,7 @@
         <div class="pay-lock">
             <div class="lock-icon">🔒</div>
             <h2>Материал закрыт кодом доступа</h2>
-            <p>Купил за 599 ₽? Введи код, который я прислал в Discord</p>
+            <p>Купил за 599 ₽? Введи код, который я прислал в Telegram</p>
             <form id="unlock-form">
                 <input id="code-input" placeholder="XXXX-XXXX" autocomplete="off" maxlength="9">
                 <button class="btn" type="submit">Открыть</button>
@@ -702,64 +764,6 @@
     </div>
 </footer>
 <script>
-    (function() {
-        var canvas = document.createElement('canvas');
-        canvas.style.cssText = 'position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:90;';
-        document.body.appendChild(canvas);
-        var ctx = canvas.getContext('2d');
-        var W, H, flakes = [];
-
-        function resize() {
-            W = canvas.width = window.innerWidth;
-            H = canvas.height = window.innerHeight;
-        }
-        window.addEventListener('resize', resize);
-        resize();
-
-        function makeFlake(anywhere) {
-            var x = Math.random() * W;
-            var y = anywhere ? Math.random() * H : -10;
-            return {
-                x: x, y: y, px: x, py: y,
-                r: 1.2 + Math.random() * 3,
-                speed: 0.12 + Math.random() * 0.4,
-                sway: 20 + Math.random() * 45,
-                swaySpeed: 0.5 + Math.random() * 1.2,
-                phase: Math.random() * Math.PI * 2,
-                alpha: 0.35 + Math.random() * 0.55
-            };
-        }
-
-        function init() {
-            flakes = [];
-            var count = Math.min(50, Math.floor(W / 24));
-            for (var i = 0; i < count; i++) flakes.push(makeFlake(true));
-        }
-        init();
-        window.addEventListener('resize', init);
-
-        var t = 0;
-        function tick() {
-            ctx.fillStyle = '#ffffff';
-            for (var i = 0; i < flakes.length; i++) {
-                var f = flakes[i];
-                // стираем только старое место снежинки (быстро), а весь экран — нет
-                ctx.clearRect(f.px - f.r - 3, f.py - f.r - 3, f.r * 2 + 6, f.r * 2 + 6);
-                f.y += f.speed;
-                if (f.y > H + 10) { flakes[i] = makeFlake(false); continue; }
-                var x = f.x + Math.sin(t * f.swaySpeed + f.phase) * f.sway;
-                ctx.globalAlpha = f.alpha;
-                ctx.beginPath();
-                ctx.arc(x, f.y, f.r, 0, Math.PI * 2);
-                ctx.fill();
-                f.px = x; f.py = f.y;
-            }
-            ctx.globalAlpha = 1;
-            t += 0.012;
-            requestAnimationFrame(tick);
-        }
-        tick();
-    })();
 
 
     // ====== КОД ДОСТУПА ======
@@ -789,12 +793,45 @@
             msg.className = 'ok';
             window.scrollTo({ top: 0, behavior: 'smooth' });
         } else {
-            msg.textContent = 'Неверный код. Проверь, что ввёл его точно, или напиши мне в Discord.';
+            msg.textContent = 'Неверный код. Проверь, что ввёл его точно, или напиши мне в Telegram.';
             msg.className = 'err';
         }
     });
 
     applyUnlock();
+
+    // ====== ELITE FX: прожектор за курсором + магнитные кнопки ======
+    (function() {
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        if (window.matchMedia('(hover: none)').matches) return;
+        var spot = document.getElementById('spotlight');
+        var mx = window.innerWidth / 2, my = window.innerHeight / 2, sx = mx, sy = my;
+        window.addEventListener('mousemove', function(e) {
+            mx = e.clientX; my = e.clientY;
+            if (spot) spot.style.opacity = '1';
+        }, { passive: true });
+        (function loop() {
+            requestAnimationFrame(loop);
+            sx += (mx - sx) * 0.12;
+            sy += (my - sy) * 0.12;
+            if (spot) spot.style.transform = 'translate(' + sx.toFixed(1) + 'px,' + sy.toFixed(1) + 'px)';
+        })();
+
+        // Магнитные кнопки
+        document.querySelectorAll('.btn').forEach(function(btn) {
+            btn.addEventListener('mousemove', function(e) {
+                var r = btn.getBoundingClientRect();
+                var dx = e.clientX - (r.left + r.width / 2);
+                var dy = e.clientY - (r.top + r.height / 2);
+                if (Math.sqrt(dx * dx + dy * dy) < 110) {
+                    btn.style.transform = 'translate(' + (dx * 0.22).toFixed(1) + 'px,' + (dy * 0.28).toFixed(1) + 'px)';
+                } else {
+                    btn.style.transform = '';
+                }
+            });
+            btn.addEventListener('mouseleave', function() { btn.style.transform = ''; });
+        });
+    })();
 </script>
 </body>
 </html>

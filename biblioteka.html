@@ -413,12 +413,6 @@
             50% { box-shadow: 0 0 45px rgba(255, 255, 255, 0.65); }
         }
 
-        .logo-xmas {
-            font-size: 0.55em;
-            vertical-align: middle;
-            margin-left: 4px;
-        }
-
         .glow-text {
             color: #ffffff;
             font-weight: 700;
@@ -842,15 +836,6 @@
             pointer-events: none;
         }
 
-        /* Канвас разрядов микросхем */
-        #circuits {
-            position: absolute; inset: 0;
-            width: 100%; height: 100%;
-            z-index: 0;
-            pointer-events: none;
-        }
-
-
         /* ===== Мини-хиро Verified ===== */
         .v-hero {
             position: relative;
@@ -914,6 +899,92 @@
 
             .card-icon svg, .verified-icon svg { width: 44px; height: 44px; stroke: #000; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
         .verified-icon svg { width: 36px; height: 36px; stroke: #000; }
+
+        /* ===== ELITE FX PACK ===== */
+        @property --ang { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+
+        /* Плёночное зерно поверх всего */
+        .noise-overlay {
+            position: fixed; inset: 0;
+            z-index: 9990;
+            pointer-events: none;
+            opacity: 0.05;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='280'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+            animation: grain 0.9s steps(6) infinite;
+        }
+        @keyframes grain {
+            0%, 100% { background-position: 0 0; }
+            20% { background-position: -60px 40px; }
+            40% { background-position: 40px -70px; }
+            60% { background-position: -50px -30px; }
+            80% { background-position: 70px 50px; }
+        }
+
+        /* Дрейфующие свечения */
+        .glow-orb {
+            position: fixed;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 1;
+            mix-blend-mode: screen;
+            filter: blur(90px);
+        }
+        .orb-1 { width: 46vw; height: 46vw; left: -12vw; top: -14vh;
+                 background: radial-gradient(circle, rgba(255,255,255,0.10), transparent 65%);
+                 animation: orbFloat1 26s ease-in-out infinite alternate; }
+        .orb-2 { width: 38vw; height: 38vw; right: -10vw; top: 34vh;
+                 background: radial-gradient(circle, rgba(255,255,255,0.07), transparent 65%);
+                 animation: orbFloat2 32s ease-in-out infinite alternate; }
+        .orb-3 { width: 42vw; height: 42vw; left: 22vw; bottom: -22vh;
+                 background: radial-gradient(circle, rgba(255,255,255,0.06), transparent 65%);
+                 animation: orbFloat3 38s ease-in-out infinite alternate; }
+        @keyframes orbFloat1 { from { transform: translate(0,0) scale(1); } to { transform: translate(9vw, 7vh) scale(1.15); } }
+        @keyframes orbFloat2 { from { transform: translate(0,0) scale(1.1); } to { transform: translate(-8vw, -6vh) scale(0.95); } }
+        @keyframes orbFloat3 { from { transform: translate(0,0) scale(1); } to { transform: translate(6vw, -8vh) scale(1.12); } }
+
+        /* Прожектор за курсором */
+        .spotlight {
+            position: fixed; left: 0; top: 0;
+            width: 600px; height: 600px;
+            margin: -300px 0 0 -300px;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 2;
+            opacity: 0;
+            transition: opacity 0.8s ease;
+            background: radial-gradient(circle, rgba(255,255,255,0.055), rgba(255,255,255,0.02) 40%, transparent 68%);
+            mix-blend-mode: screen;
+            will-change: transform;
+        }
+
+        /* Карточки: вращающееся свечение рамки */
+        .card {
+            border: 1px solid transparent;
+            background:
+                linear-gradient(#0a0a0a, #0a0a0a) padding-box,
+                linear-gradient(#1a1a1a, #1a1a1a) border-box;
+        }
+        .card:hover, .card.tilting {
+            background:
+                linear-gradient(#0a0a0a, #0a0a0a) padding-box,
+                conic-gradient(from var(--ang), #1a1a1a 0deg, #1a1a1a 235deg, #ffffff 305deg, #ffffff 335deg, #1a1a1a 360deg) border-box;
+            animation: cardAng 2.8s linear infinite;
+        }
+        @keyframes cardAng { to { --ang: 360deg; } }
+
+        /* Заголовки секций: проблеск при появлении */
+        .section-title {
+            background: linear-gradient(110deg, #ffffff 42%, #5c5c5c 50%, #ffffff 58%);
+            background-size: 230% 100%;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .section-title.visible { animation: titleShine 2.4s cubic-bezier(0.4, 0, 0.2, 1) 0.15s both; }
+        @keyframes titleShine {
+            from { background-position: 118% 0; }
+            to   { background-position: -18% 0; }
+        }
 
         /* ===== Страницы гайдов и библиотеки ===== */
         .guide-page h1 svg { width: 32px; height: 32px; vertical-align: -4px; stroke: #fff !important; }
@@ -999,15 +1070,92 @@
         .acc-item em { margin-left: auto; font-style: normal; color: #7ee787; font-size: 12px; letter-spacing: 1px; }
         .acc-logout { background: none; border: 1px solid #2a2a2a; color: #888; padding: 10px 22px; border-radius: 8px; cursor: pointer; font-size: 13px; margin-top: 25px; transition: 0.2s; font-family: inherit; }
         .acc-logout:hover { border-color: #fff; color: #fff; }
+
+        /* ===== ELITE FX PACK ===== */
+        @property --ang { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+
+        /* Плёночное зерно поверх всего */
+        .noise-overlay {
+            position: fixed; inset: 0;
+            z-index: 9990;
+            pointer-events: none;
+            opacity: 0.05;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='280'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+            animation: grain 0.9s steps(6) infinite;
+        }
+        @keyframes grain {
+            0%, 100% { background-position: 0 0; }
+            20% { background-position: -60px 40px; }
+            40% { background-position: 40px -70px; }
+            60% { background-position: -50px -30px; }
+            80% { background-position: 70px 50px; }
+        }
+
+        /* Дрейфующие свечения */
+        .glow-orb {
+            position: fixed;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 1;
+            mix-blend-mode: screen;
+            filter: blur(90px);
+        }
+        .orb-1 { width: 46vw; height: 46vw; left: -12vw; top: -14vh;
+                 background: radial-gradient(circle, rgba(255,255,255,0.10), transparent 65%);
+                 animation: orbFloat1 26s ease-in-out infinite alternate; }
+        .orb-2 { width: 38vw; height: 38vw; right: -10vw; top: 34vh;
+                 background: radial-gradient(circle, rgba(255,255,255,0.07), transparent 65%);
+                 animation: orbFloat2 32s ease-in-out infinite alternate; }
+        .orb-3 { width: 42vw; height: 42vw; left: 22vw; bottom: -22vh;
+                 background: radial-gradient(circle, rgba(255,255,255,0.06), transparent 65%);
+                 animation: orbFloat3 38s ease-in-out infinite alternate; }
+        @keyframes orbFloat1 { from { transform: translate(0,0) scale(1); } to { transform: translate(9vw, 7vh) scale(1.15); } }
+        @keyframes orbFloat2 { from { transform: translate(0,0) scale(1.1); } to { transform: translate(-8vw, -6vh) scale(0.95); } }
+        @keyframes orbFloat3 { from { transform: translate(0,0) scale(1); } to { transform: translate(6vw, -8vh) scale(1.12); } }
+
+        /* Прожектор за курсором */
+        .spotlight {
+            position: fixed; left: 0; top: 0;
+            width: 600px; height: 600px;
+            margin: -300px 0 0 -300px;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 2;
+            opacity: 0;
+            transition: opacity 0.8s ease;
+            background: radial-gradient(circle, rgba(255,255,255,0.055), rgba(255,255,255,0.02) 40%, transparent 68%);
+            mix-blend-mode: screen;
+            will-change: transform;
+        }
+
+        /* Заголовки: проблеск при появлении */
+        .section-title, .lib-title, .guide-section h2 {
+            background: linear-gradient(110deg, #ffffff 42%, #5c5c5c 50%, #ffffff 58%);
+            background-size: 230% 100%;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .section-title.visible, .lib-title.visible, .guide-section h2.visible { animation: titleShine 2.4s cubic-bezier(0.4, 0, 0.2, 1) 0.15s both; }
+        @keyframes titleShine {
+            from { background-position: 118% 0; }
+            to   { background-position: -18% 0; }
+        }
 </style>
 </head>
 <body>
+
+<div class="glow-orb orb-1"></div>
+<div class="glow-orb orb-2"></div>
+<div class="glow-orb orb-3"></div>
+<div class="spotlight" id="spotlight"></div>
+<div class="noise-overlay"></div>
+
 <header>
     <div class="container">
         <div class="header-content">
             <a href="index.html" class="logo">
-                RKE<span class="logo-xmas"><svg viewBox="0 0 24 24" style="width:20px;height:20px;stroke: #fff; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;"><path d="M12 3l5 6h-3l4 5h-3l4 5H5l4-5H6l4-5H7l5-6z"/><path d="M12 19v3"/></svg></span>
-                <span>The Restored Knowledge of Electricity</span>
+                RKE<span>The Restored Knowledge of Electricity</span>
             </a>
             <nav>
                 <a href="index.html#custom">Личная схема</a>
@@ -1103,64 +1251,7 @@
 </footer>
 
 <script>
-    (function() {
-        var canvas = document.createElement('canvas');
-        canvas.style.cssText = 'position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:90;';
-        document.body.appendChild(canvas);
-        var ctx = canvas.getContext('2d');
-        var W, H, flakes = [];
 
-        function resize() {
-            W = canvas.width = window.innerWidth;
-            H = canvas.height = window.innerHeight;
-        }
-        window.addEventListener('resize', resize);
-        resize();
-
-        function makeFlake(anywhere) {
-            var x = Math.random() * W;
-            var y = anywhere ? Math.random() * H : -10;
-            return {
-                x: x, y: y, px: x, py: y,
-                r: 1.2 + Math.random() * 3,
-                speed: 0.12 + Math.random() * 0.4,
-                sway: 20 + Math.random() * 45,
-                swaySpeed: 0.5 + Math.random() * 1.2,
-                phase: Math.random() * Math.PI * 2,
-                alpha: 0.35 + Math.random() * 0.55
-            };
-        }
-
-        function init() {
-            flakes = [];
-            var count = Math.min(36, Math.floor(W / 34));
-            for (var i = 0; i < count; i++) flakes.push(makeFlake(true));
-        }
-        init();
-        window.addEventListener('resize', init);
-
-        var t = 0;
-        function tick() {
-            ctx.fillStyle = '#ffffff';
-            for (var i = 0; i < flakes.length; i++) {
-                var f = flakes[i];
-                // стираем только старое место снежинки (быстро), а весь экран — нет
-                ctx.clearRect(f.px - f.r - 3, f.py - f.r - 3, f.r * 2 + 6, f.r * 2 + 6);
-                f.y += f.speed;
-                if (f.y > H + 10) { flakes[i] = makeFlake(false); continue; }
-                var x = f.x + Math.sin(t * f.swaySpeed + f.phase) * f.sway;
-                ctx.globalAlpha = f.alpha;
-                ctx.beginPath();
-                ctx.arc(x, f.y, f.r, 0, Math.PI * 2);
-                ctx.fill();
-                f.px = x; f.py = f.y;
-            }
-            ctx.globalAlpha = 1;
-            t += 0.012;
-            requestAnimationFrame(tick);
-        }
-        tick();
-    })();
 
 
     // ====== ПОЯВЛЕНИЕ ПРИ ПРОКРУТКЕ ======
@@ -1219,6 +1310,39 @@
                 card.classList.remove('tilting');
                 card.style.transform = '';
             });
+        });
+    })();
+
+    // ====== ELITE FX: прожектор за курсором + магнитные кнопки ======
+    (function() {
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        if (window.matchMedia('(hover: none)').matches) return;
+        var spot = document.getElementById('spotlight');
+        var mx = window.innerWidth / 2, my = window.innerHeight / 2, sx = mx, sy = my;
+        window.addEventListener('mousemove', function(e) {
+            mx = e.clientX; my = e.clientY;
+            if (spot) spot.style.opacity = '1';
+        }, { passive: true });
+        (function loop() {
+            requestAnimationFrame(loop);
+            sx += (mx - sx) * 0.12;
+            sy += (my - sy) * 0.12;
+            if (spot) spot.style.transform = 'translate(' + sx.toFixed(1) + 'px,' + sy.toFixed(1) + 'px)';
+        })();
+
+        // Магнитные кнопки
+        document.querySelectorAll('.btn').forEach(function(btn) {
+            btn.addEventListener('mousemove', function(e) {
+                var r = btn.getBoundingClientRect();
+                var dx = e.clientX - (r.left + r.width / 2);
+                var dy = e.clientY - (r.top + r.height / 2);
+                if (Math.sqrt(dx * dx + dy * dy) < 110) {
+                    btn.style.transform = 'translate(' + (dx * 0.22).toFixed(1) + 'px,' + (dy * 0.28).toFixed(1) + 'px)';
+                } else {
+                    btn.style.transform = '';
+                }
+            });
+            btn.addEventListener('mouseleave', function() { btn.style.transform = ''; });
         });
     })();
 
