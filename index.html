@@ -26,11 +26,11 @@
             font-family: 'Unbounded', 'Manrope', sans-serif;
         }
 
-        /* Header */
+        /* Header: тонкая стеклянная шапка без названия */
         header {
-            background: linear-gradient(135deg, #111111 0%, #0a0a0a 100%);
-            padding: 20px 0;
-            border-bottom: 2px solid #ffffff;
+            background: transparent;
+            padding: 18px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.14);
             position: sticky;
             top: 0;
             z-index: 100;
@@ -44,30 +44,14 @@
 
         .header-content {
             display: flex;
-            justify-content: space-between;
+            justify-content: center;
             align-items: center;
-        }
-
-        .logo {
-            font-size: 28px;
-            font-weight: 800;
-            color: #ffffff;
-            text-decoration: none;
-            letter-spacing: 2px;
-        }
-
-        .logo span {
-            color: #ffffff;
-            font-size: 14px;
-            display: block;
-            font-weight: 400;
-            letter-spacing: 1px;
         }
 
         nav a {
             color: #ffffff;
             text-decoration: none;
-            margin-left: 30px;
+            margin: 0 14px;
             transition: color 0.3s;
             font-size: 15px;
         }
@@ -161,10 +145,32 @@
             z-index: 2;
         }
 
+        /* Элитная плашка над заголовком */
+        .hero-badge {
+            display: inline-block;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            letter-spacing: 4px;
+            color: #999;
+            border: 1px solid #2a2a2a;
+            padding: 8px 18px;
+            border-radius: 30px;
+            margin-bottom: 25px;
+            background: rgba(255, 255, 255, 0.02);
+            text-shadow: 0 0 12px rgba(255,255,255,0.3);
+            animation: badgeGlow 4s ease-in-out infinite;
+        }
+        @keyframes badgeGlow {
+            0%, 100% { border-color: #2a2a2a; box-shadow: 0 0 0 rgba(255,255,255,0); }
+            50% { border-color: #555; box-shadow: 0 0 18px rgba(255,255,255,0.12); }
+        }
+
         .hero h1 {
             font-size: 48px;
             margin-bottom: 20px;
             color: #fff;
+            letter-spacing: 1px;
+            text-shadow: 0 0 30px rgba(255,255,255,0.25), 0 0 80px rgba(255,255,255,0.1);
             animation: fadeInDown 1s ease-out;
         }
 
@@ -182,9 +188,10 @@
 
         .hero p {
             font-size: 20px;
-            color: #999999;
+            color: #a8a8a8;
             max-width: 600px;
             margin: 0 auto 30px;
+            text-shadow: 0 0 20px rgba(0,0,0,0.8);
             animation: fadeInUp 1s ease-out 0.3s both;
         }
 
@@ -793,16 +800,21 @@
             transition: transform 0.12s ease-out, border-color 0.3s ease, box-shadow 0.3s ease;
         }
 
-        /* Элитная типографика */
+        /* Элитная типографика: меню — моноширинный кернинг, свечение при наведении */
         nav a {
-            font-size: 11px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 10.5px;
             text-transform: uppercase;
-            letter-spacing: 0.8px;
-            color: #cccccc;
-            margin-left: 14px;
+            letter-spacing: 2.2px;
+            color: #999999;
             white-space: nowrap;
         }
-        nav a:hover { color: #ffffff; }
+        nav a:hover {
+            color: #ffffff;
+            text-shadow: 0 0 12px rgba(255, 255, 255, 0.7);
+        }
+        nav a.acc-link { color: #cccccc; }
+        nav { display: flex; flex-wrap: wrap; justify-content: center; row-gap: 8px; }
         .section-subtitle {
             font-family: 'JetBrains Mono', monospace;
             font-size: 13px;
@@ -1001,9 +1013,6 @@
 <header>
     <div class="container">
         <div class="header-content">
-            <a href="#" class="logo">
-                RKE<span>The Restored Knowledge of Electricity</span>
-            </a>
             <nav>
                 <a href="#custom">Личная схема</a>
                 <a href="biblioteka.html">Гайды</a>
@@ -1023,9 +1032,10 @@
     <canvas id="bg3d"></canvas>
     <div class="container">
         <div class="hero-content">
-            <h1>Твой личный <span>электрик</span> в Rust</h1>
+            <div class="hero-badge">RKE · THE RESTORED KNOWLEDGE OF ELECTRICITY</div>
+            <h1>Профессиональная <span>электрика</span></h1>
             <p>Опиши задачу — я спроектирую и соберу работающую схему под твою базу. Гайды, обучение и наборы — дополнение к заказу.</p>
-            <a href="#custom" class="btn">Заказать схему</a>
+            <a href="#custom" class="btn btn-outline">Заказать схему</a>
             <a href="biblioteka.html" class="btn btn-outline">Смотреть бесплатно</a>
         </div>
         <div class="scanline"></div>
