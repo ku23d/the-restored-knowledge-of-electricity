@@ -17,8 +17,8 @@
 
         body {
             font-family: 'Manrope', 'Segoe UI', system-ui, sans-serif;
-            background: #000000;
-            color: #ffffff;
+            background: #ffffff;
+            color: #4a4a4a;
             line-height: 1.6;
         }
 
@@ -28,7 +28,7 @@
 
         /* Header */
         header {
-            background: linear-gradient(135deg, #111111 0%, #0a0a0a 100%);
+            background: linear-gradient(135deg, #f2f2f2 0%, #ffffff 100%);
             padding: 20px 0;
             border-bottom: 2px solid #ffffff;
             position: sticky;
@@ -51,13 +51,13 @@
         .logo {
             font-size: 28px;
             font-weight: 800;
-            color: #ffffff;
+            color: #2b2b2b;
             text-decoration: none;
             letter-spacing: 2px;
         }
 
         .logo span {
-            color: #ffffff;
+            color: #2b2b2b;
             font-size: 14px;
             display: block;
             font-weight: 400;
@@ -65,7 +65,7 @@
         }
 
         nav a {
-            color: #ffffff;
+            color: #2b2b2b;
             text-decoration: none;
             margin-left: 30px;
             transition: color 0.3s;
@@ -73,13 +73,13 @@
         }
 
         nav a:hover {
-            color: #ffffff;
+            color: #2b2b2b;
         }
 
         /* Hero */
         .hero {
             position: relative;
-            background: #000000;
+            background: #ffffff;
             background-size: cover;
             min-height: 100vh;
             display: flex;
@@ -95,8 +95,8 @@
             position: absolute;
             top: 0; left: 0; right: 0; bottom: 0;
             background-image:
-                linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+                linear-gradient(rgba(0,0,0,0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0,0,0,0.05) 1px, transparent 1px);
             background-size: 40px 40px;
             animation: gridMove 20s linear infinite;
         }
@@ -113,7 +113,7 @@
             top: 50%; left: 50%;
             width: 600px; height: 600px;
             transform: translate(-50%, -50%);
-            background: radial-gradient(circle, rgba(255,255,255,0.08) 0%, transparent 70%);
+            background: radial-gradient(circle, rgba(0,0,0,0.05) 0%, transparent 70%);
             animation: glowPulse 4s ease-in-out infinite;
             pointer-events: none;
         }
@@ -126,7 +126,7 @@
         /* Плавающие частицы */
         .particle {
             position: absolute;
-            background: #ffffff;
+            background: #9a9a9a;
             border-radius: 50%;
             opacity: 0;
             animation: floatUp linear infinite;
@@ -144,7 +144,7 @@
             position: absolute;
             left: 0; right: 0;
             height: 2px;
-            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.5), transparent);
+            background: linear-gradient(90deg, transparent, rgba(0,0,0,0.22), transparent);
             animation: scan 6s linear infinite;
             pointer-events: none;
         }
@@ -164,25 +164,25 @@
         .hero h1 {
             font-size: 48px;
             margin-bottom: 20px;
-            color: #fff;
+            color: #2b2b2b;
             animation: fadeInDown 1s ease-out;
         }
 
         .hero h1 span {
-            color: #ffffff;
-            text-shadow: 0 0 20px rgba(255,255,255,0.6);
+            color: #2b2b2b;
+            text-shadow: 0 0 20px rgba(0,0,0,0.12), 0 0 50px rgba(0,0,0,0.05);
             animation: flicker 3s linear infinite;
         }
 
         /* Лёгкое мерцание акцента */
         @keyframes flicker {
-            0%, 100% { text-shadow: 0 0 20px rgba(255,255,255,0.6); }
-            50% { text-shadow: 0 0 35px rgba(255,255,255,0.9), 0 0 60px rgba(255,255,255,0.4); }
+            0%, 100% { text-shadow: 0 0 20px rgba(0,0,0,0.12); }
+            50% { text-shadow: 0 0 35px rgba(0,0,0,0.18), 0 0 60px rgba(0,0,0,0.08); }
         }
 
         .hero p {
             font-size: 20px;
-            color: #999999;
+            color: #8a8a8a;
             max-width: 600px;
             margin: 0 auto 30px;
             animation: fadeInUp 1s ease-out 0.3s both;
@@ -209,8 +209,9 @@
         .btn {
             display: inline-block;
             padding: 15px 40px;
-            background: #ffffff;
-            color: #000000;
+            background: rgba(43, 43, 43, 0.07);
+            border: 1px solid rgba(43, 43, 43, 0.16);
+            color: #555555;
             text-decoration: none;
             border-radius: 6px;
             font-weight: 600;
@@ -220,22 +221,54 @@
         }
 
         .btn:hover {
-            background: #000000;
-            color: #ffffff;
+            background: rgba(43, 43, 43, 0.13);
+            color: #333333;
             transform: translateY(-2px);
-            box-shadow: 0 10px 30px rgba(255,255,255,0.2);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.12);
         }
 
         .btn-outline {
             background: transparent;
-            border: 2px solid #ffffff;
-            color: #ffffff;
+            border: 2px solid rgba(43, 43, 43, 0.22);
+            color: #555555;
         }
 
         .btn-outline:hover {
-            background: #ffffff;
-            color: #000000;
+            background: rgba(43, 43, 43, 0.08);
+            color: #333333;
         }
+
+        /* Автоматическая бегущая линия на кнопках */
+        .card-btn { position: relative; overflow: hidden; }
+        .btn::after, .card-btn::after {
+            content: "";
+            position: absolute;
+            top: -60%;
+            left: -45%;
+            width: 16%;
+            height: 220%;
+            background: linear-gradient(105deg, transparent, rgba(43, 43, 43, 0.27), transparent);
+            transform: skewX(-20deg);
+            animation: btnLine 3.4s ease-in-out infinite;
+            pointer-events: none;
+        }
+        @keyframes btnLine {
+            0% { left: -45%; }
+            55% { left: 125%; }
+            100% { left: 125%; }
+        }
+
+        /* Нажатие: кнопка заливается серым */
+        .btn:active, .card-btn:active {
+            background: rgba(43, 43, 43, 0.26);
+            color: #1f1f1f;
+            transform: scale(0.97);
+        }
+        .btn-outline:active, .btn-dark-outline:active {
+            background: rgba(43, 43, 43, 0.18);
+            color: #1f1f1f;
+        }
+
 
         /* Sections */
         section {
@@ -246,12 +279,12 @@
             text-align: center;
             font-size: 36px;
             margin-bottom: 15px;
-            color: #fff;
+            color: #2b2b2b;
         }
 
         .section-subtitle {
             text-align: center;
-            color: #777777;
+            color: #6f6f6f;
             margin-bottom: 50px;
             font-size: 17px;
         }
@@ -265,8 +298,8 @@
         }
 
         .card {
-            background: #0a0a0a;
-            border: 1px solid #1a1a1a;
+            background: #ffffff;
+            border: 1px solid #e0e0e0;
             border-radius: 12px;
             padding: 30px;
             transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1),
@@ -279,7 +312,7 @@
         }
 
         .card:hover {
-            border-color: #ffffff;
+            border-color: #2b2b2b;
             transform: translateY(-5px);
             box-shadow: 0 20px 40px rgba(0,0,0,0.4);
         }
@@ -308,7 +341,7 @@
         .card-icon {
             width: 50px;
             height: 50px;
-            background: linear-gradient(135deg, #ffffff, #cccccc);
+            background: linear-gradient(135deg, #555555, #2b2b2b);
             border-radius: 10px;
             display: flex;
             align-items: center;
@@ -320,11 +353,11 @@
         .card h3 {
             font-size: 22px;
             margin-bottom: 10px;
-            color: #fff;
+            color: #2b2b2b;
         }
 
         .card p {
-            color: #777777;
+            color: #6f6f6f;
             font-size: 15px;
             margin-bottom: 20px;
             line-height: 1.5;
@@ -333,7 +366,7 @@
         .card-price {
             font-size: 28px;
             font-weight: 700;
-            color: #ffffff;
+            color: #2b2b2b;
             margin-bottom: 15px;
         }
 
@@ -350,14 +383,14 @@
 
         .card-features li {
             padding: 8px 0;
-            color: #999999;
+            color: #7a7a7a;
             font-size: 14px;
-            border-bottom: 1px solid #151515;
+            border-bottom: 1px solid #e8e8e8;
         }
 
         .card-features li:before {
             content: "✓ ";
-            color: #ffffff;
+            color: #6a6a6a;
             font-weight: bold;
             margin-right: 8px;
         }
@@ -366,8 +399,9 @@
             display: block;
             text-align: center;
             padding: 12px;
-            background: #ffffff;
-            color: #000000;
+            background: rgba(43, 43, 43, 0.07);
+            border: 1px solid rgba(43, 43, 43, 0.13);
+            color: #4a4a4a;
             text-decoration: none;
             border-radius: 6px;
             font-weight: 600;
@@ -384,8 +418,8 @@
         }
 
         .card-btn:hover {
-            background: #000000;
-            color: #ffffff;
+            background: rgba(43, 43, 43, 0.13);
+            color: #333333;
         }
 
         .card-btn.primary {
@@ -394,14 +428,14 @@
         }
 
         .card-btn.primary:hover {
-            background: #000000;
-            color: #ffffff;
+            background: rgba(43, 43, 43, 0.16);
+            color: #2b2b2b;
         }
 
         /* ===== Свечение Verified ===== */
         .verified-card {
-            border: 2px solid #ffffff !important;
-            box-shadow: 0 0 60px rgba(255, 255, 255, 0.18), 0 12px 40px rgba(0, 0, 0, 0.6);
+            border: 2px solid #2b2b2b !important;
+            box-shadow: 0 0 60px rgba(0, 0, 0, 0.05), 0 12px 40px rgba(0, 0, 0, 0.1);
         }
 
         .verified-icon {
@@ -409,8 +443,8 @@
         }
 
         @keyframes iconPulse {
-            0%, 100% { box-shadow: 0 0 20px rgba(255, 255, 255, 0.35); }
-            50% { box-shadow: 0 0 45px rgba(255, 255, 255, 0.65); }
+            0%, 100% { box-shadow: 0 0 20px rgba(0, 0, 0, 0.1); }
+            50% { box-shadow: 0 0 45px rgba(0, 0, 0, 0.2); }
         }
 
         .logo-xmas {
@@ -420,28 +454,28 @@
         }
 
         .glow-text {
-            color: #ffffff;
+            color: #2b2b2b;
             font-weight: 700;
             animation: textGlow 3s ease-in-out infinite;
         }
 
         @keyframes textGlow {
-            0%, 100% { text-shadow: 0 0 6px rgba(255, 255, 255, 0.7), 0 0 14px rgba(255, 255, 255, 0.3); }
-            50% { text-shadow: 0 0 10px rgba(255, 255, 255, 1), 0 0 28px rgba(255, 255, 255, 0.6); }
+            0%, 100% { text-shadow: 0 0 6px rgba(0, 0, 0, 0.15), 0 0 14px rgba(0, 0, 0, 0.06); }
+            50% { text-shadow: 0 0 10px rgba(0, 0, 0, 0.25), 0 0 28px rgba(0, 0, 0, 0.1); }
         }
 
         /* Bundles */
         .bundle-section {
-            background: #050505;
+            background: #f6f6f6;
         }
 
         .bundle-card {
-            background: linear-gradient(145deg, #0a0a0a, #111111);
-            border: 2px solid #1a1a1a;
+            background: linear-gradient(145deg, #ffffff, #f2f2f2);
+            border: 2px solid #e0e0e0;
         }
 
         .bundle-card.featured {
-            border-color: #ffffff;
+            border-color: #2b2b2b;
             position: relative;
         }
 
@@ -451,8 +485,8 @@
             top: 15px;
             left: 50%;
             transform: translateX(-50%);
-            background: #ffffff;
-            color: #000000;
+            background: #2b2b2b;
+            color: #2b2b2b;
             padding: 4px 20px;
             border-radius: 20px;
             font-size: 12px;
@@ -463,8 +497,8 @@
         .guide-card {
             display: flex;
             gap: 20px;
-            background: #0a0a0a;
-            border: 1px solid #1a1a1a;
+            background: #ffffff;
+            border: 1px solid #e0e0e0;
             border-radius: 12px;
             padding: 25px;
             margin-bottom: 20px;
@@ -472,41 +506,41 @@
         }
 
         .guide-card:hover {
-            border-color: #ffffff;
+            border-color: #7a7a7a;
         }
 
         .guide-number {
             width: 60px;
             height: 60px;
-            background: #1a1a1a;
+            background: #ececec;
             border-radius: 10px;
             display: flex;
             align-items: center;
             justify-content: center;
             font-size: 24px;
             font-weight: 700;
-            color: #ffffff;
+            color: #555555;
             flex-shrink: 0;
         }
 
         .guide-content h3 {
-            color: #fff;
+            color: #2b2b2b;
             font-size: 20px;
             margin-bottom: 8px;
         }
 
         .guide-content p {
-            color: #777777;
+            color: #6f6f6f;
             font-size: 15px;
         }
 
         .guide-tag {
             display: inline-block;
             padding: 4px 12px;
-            background: #1a1a1a;
+            background: #f0f0f0;
             border-radius: 4px;
             font-size: 12px;
-            color: #999999;
+            color: #8a8a8a;
             margin-top: 10px;
             margin-right: 8px;
         }
@@ -519,45 +553,46 @@
         }
 
         .cta-section h2 {
-            color: #000000;
+            color: #2b2b2b;
             font-size: 36px;
             margin-bottom: 15px;
         }
 
         .cta-section p {
-            color: rgba(0,0,0,0.7);
+            color: rgba(0,0,0,0.55);
             font-size: 18px;
             margin-bottom: 30px;
         }
 
         .btn-white {
-            background: #000000;
-            color: #ffffff;
+            background: rgba(43, 43, 43, 0.08);
+            border: 1px solid rgba(43, 43, 43, 0.16);
+            color: #555555;
         }
 
         .btn-white:hover {
-            background: #333333;
-            color: #ffffff;
+            background: rgba(43, 43, 43, 0.14);
+            color: #333333;
         }
 
         .btn-dark-outline {
             background: transparent;
-            border: 2px solid #000000;
-            color: #000000;
+            border: 2px solid rgba(43, 43, 43, 0.22);
+            color: #555555;
         }
 
         .btn-dark-outline:hover {
-            background: #000000;
-            color: #ffffff;
+            background: rgba(43, 43, 43, 0.08);
+            color: #333333;
         }
 
         /* Footer */
         footer {
-            background: #000000;
+            background: #fafafa;
             padding: 40px 0;
-            border-top: 1px solid #1a1a2e;
+            border-top: 1px solid #e0e0e0;
             text-align: center;
-            color: #555555;
+            color: #8a8a8a;
             font-size: 14px;
         }
 
@@ -566,14 +601,14 @@
         }
 
         .footer-links a {
-            color: #777777;
+            color: #6f6f6f;
             text-decoration: none;
             margin: 0 15px;
             transition: color 0.3s;
         }
 
         .footer-links a:hover {
-            color: #ffffff;
+            color: #2b2b2b;
         }
 
         /* Плавное появление при прокрутке */
@@ -593,7 +628,7 @@
         /* Hover-эффект карточек после появления */
         .card.reveal.visible:hover {
             transform: translateY(-8px);
-            box-shadow: 0 24px 48px rgba(0,0,0,0.5);
+            box-shadow: 0 24px 48px rgba(0,0,0,0.14);
         }
 
         @media (max-width: 768px) {
@@ -608,31 +643,31 @@
         /* ===== Страницы гайдов и библиотеки ===== */
         .guide-page { padding: 60px 0 80px; min-height: 80vh; }
         .back-link { color: #888; text-decoration: none; font-size: 14px; display: inline-block; margin-bottom: 25px; }
-        .back-link:hover { color: #fff; }
+        .back-link:hover { color: #2b2b2b; }
         .guide-page h1 { font-size: 36px; margin: 15px 0 10px; }
         .guide-sub { color: #888; margin-bottom: 40px; max-width: 700px; line-height: 1.7; }
-        .guide-section { background: #0a0a0a; border: 1px solid #1a1a1a; border-radius: 12px; padding: 25px 30px; margin-bottom: 20px; }
+        .guide-section { background: #ffffff; border: 1px solid #e0e0e0; border-radius: 12px; padding: 25px 30px; margin-bottom: 20px; }
         .guide-section h2 { font-size: 20px; margin-bottom: 15px; }
-        .guide-section img { max-width: 100%; border-radius: 8px; border: 1px solid #1a1a1a; display: block; margin: 10px 0; }
+        .guide-section img { max-width: 100%; border-radius: 8px; border: 1px solid #e0e0e0; display: block; margin: 10px 0; }
 
         /* ===== Библиотека ===== */
         .lib-title { font-size: 26px; margin: 50px 0 20px; }
 
         /* ===== Замок платной страницы ===== */
-        .pay-lock { text-align: center; border: 1px solid #ffffff; border-radius: 12px; padding: 50px 30px; background: #0a0a0a; max-width: 560px; }
+        .pay-lock { text-align: center; border: 1px solid #e0e0e0; border-radius: 12px; padding: 50px 30px; background: #ffffff; max-width: 560px; }
         .pay-lock .lock-icon { font-size: 44px; margin-bottom: 15px; }
         .pay-lock h2 { font-size: 22px; margin-bottom: 8px; }
         .pay-lock > p { color: #888; font-size: 14px; margin-bottom: 20px; }
         #unlock-form { display: flex; gap: 10px; justify-content: center; }
-        #code-input { background: #000; border: 1px solid #333; color: #fff; padding: 12px 16px; border-radius: 6px; font-size: 16px; letter-spacing: 2px; text-transform: uppercase; width: 180px; text-align: center; outline: none; }
-        #code-input:focus { border-color: #fff; }
+        #code-input { background: #f8f8f8; border: 1px solid #d5d5d5; color: #2b2b2b; padding: 12px 16px; border-radius: 6px; font-size: 16px; letter-spacing: 2px; text-transform: uppercase; width: 180px; text-align: center; outline: none; }
+        #code-input:focus { border-color: #2b2b2b; }
         #unlock-msg { margin-top: 15px; font-size: 14px; min-height: 20px; }
         #unlock-msg.ok { color: #7ee787; }
         #unlock-msg.err { color: #ff7b72; }
         .paid-content { display: none; }
         .paid-open .pay-lock { display: none; }
         .paid-open .paid-content { display: block; }
-        .unlocked-badge { display: inline-block; background: #ffffff; color: #000; font-size: 12px; font-weight: 700; padding: 3px 14px; border-radius: 20px; margin-bottom: 20px; }
+        .unlocked-badge { display: inline-block; background: #2b2b2b; color: #ffffff; font-size: 12px; font-weight: 700; padding: 3px 14px; border-radius: 20px; margin-bottom: 20px; }
         .card .card-price { margin: 10px 0 15px; }
 
         /* ===== ELITE FX PACK ===== */
@@ -659,17 +694,17 @@
             border-radius: 50%;
             pointer-events: none;
             z-index: 1;
-            mix-blend-mode: screen;
+            mix-blend-mode: multiply;
             filter: blur(90px);
         }
         .orb-1 { width: 46vw; height: 46vw; left: -12vw; top: -14vh;
-                 background: radial-gradient(circle, rgba(255,255,255,0.10), transparent 65%);
+                 background: radial-gradient(circle, rgba(0,0,0,0.045), transparent 65%);
                  animation: orbFloat1 26s ease-in-out infinite alternate; }
         .orb-2 { width: 38vw; height: 38vw; right: -10vw; top: 34vh;
-                 background: radial-gradient(circle, rgba(255,255,255,0.07), transparent 65%);
+                 background: radial-gradient(circle, rgba(0,0,0,0.035), transparent 65%);
                  animation: orbFloat2 32s ease-in-out infinite alternate; }
         .orb-3 { width: 42vw; height: 42vw; left: 22vw; bottom: -22vh;
-                 background: radial-gradient(circle, rgba(255,255,255,0.06), transparent 65%);
+                 background: radial-gradient(circle, rgba(0,0,0,0.03), transparent 65%);
                  animation: orbFloat3 38s ease-in-out infinite alternate; }
         @keyframes orbFloat1 { from { transform: translate(0,0) scale(1); } to { transform: translate(9vw, 7vh) scale(1.15); } }
         @keyframes orbFloat2 { from { transform: translate(0,0) scale(1.1); } to { transform: translate(-8vw, -6vh) scale(0.95); } }
@@ -685,8 +720,8 @@
             z-index: 2;
             opacity: 0;
             transition: opacity 0.8s ease;
-            background: radial-gradient(circle, rgba(255,255,255,0.055), rgba(255,255,255,0.02) 40%, transparent 68%);
-            mix-blend-mode: screen;
+            background: radial-gradient(circle, rgba(0,0,0,0.035), rgba(0,0,0,0.015) 40%, transparent 68%);
+            mix-blend-mode: multiply;
             will-change: transform;
         }
 </style>
@@ -712,7 +747,7 @@
                 <a href="index.html#bundles">Обучение</a>
                 <a href="index.html#extra">Доп. наборы</a>
                 <a href="biblioteka.html">Библиотека</a>
-                <a href="index.html#verified" style="color: #fff; font-weight: 600;">✓ Verified</a>
+                <a href="index.html#verified" style="color: #2b2b2b; font-weight: 600;">✓ Verified</a>
                 <a href="index.html#contact">Контакты</a>
             </nav>
         </div>
@@ -723,7 +758,7 @@
     <div class="container">
         <a href="../biblioteka.html" class="back-link">← Библиотека гайдов</a>
         <h1>✓ Verified подписка</h1>
-        <p class="guide-sub">Boosty с наработками, мой личный Discord, личное обучение «Мастер», всё «с Мастером»</p>
+        <p class="guide-sub">Boosty с наработками, мой личный Telegram, личное обучение «Мастер», всё «с Мастером»</p>
 
         <div class="pay-lock">
             <div class="lock-icon">🔒</div>
@@ -754,7 +789,7 @@
 </section>
 <footer>
     <div class="container">
-        <p>© 2024 RKE — The Restored Knowledge of Electricity</p>
+        <p>© 2026 RKE — The Restored Knowledge of Electricity</p>
         <div class="footer-links">
             <a href="#">Discord</a>
             <a href="#">Boosty</a>
