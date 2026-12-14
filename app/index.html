@@ -1,0 +1,1983 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAYAAAD0eNT6AAAsfklEQVR4nO3deZQV5Z3G8aeBZg2LoJJEzRjEBSRhFHVMjI5XwIWooLgLKHFHkFUkLCoCYmgRFBGCiYqyhEgiGqOQFuzWo+Y4RhPHBWYcQWWiZALBhYBId88fpjtgd19u31tVv/et9/s5x5M5OcmZJ11v1e+pt+reKwEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFcUWQcAUJiqqqoqq//fRUVFXEMAT3HyAo6xHOhxozAA7uBkBBKW5gFfKAoCkBxONiAmDProUAyA6HFSAQVi0NuhGAD54+QBGoiB7y4KAZA7ThYgC4a9/ygFQN04MYDdMPDTj0IAfIkTAUFj4INCgFCx8BEchj7qQxlASFjsSD0GPvJFIUCasbiRSgx9RI0ygLRhQSM1GPpICmUAacAihtcY+rBGGYCvWLjwDkMfrqIMwCcsVniBoQ/fUAbgOhYonMbgh+8oAnAVCxPOYegjrSgDcAmLEc5g8OfHcqZwyPJDEYALWIQwxdCvWxrnA4e6bpQBWGHhwQSDP51DPl8sB4oAkseCQ2JCHPpc0wsX4LKhDCARLDLELpTBzzU7OYEsKYoAYsXiQmzSPPi5LrsnxcuNIoBYsKgQuTQOfq6//knhMqQIIFIsJkQmTYOf62z6pGh5UgQQCRYRCpaGwc/1NDwpWLYUARSExYO8+T74uXaimudLmSKAvLBo0GA+D36uk9gbj5c3RQANwmJBznwd/FwTkS9PlzxFADlhkWCvfBz8XP8QNQ9PA4oAsmJxICufhj/XOiTFo9OCEoB6sTBQJ18GP9c2WPPkVKEIoBYWBPbgw+DnOgZXeXD6UARQg4UASQx+IEoenE4UAVAA4Pbw5xoF3zl8elECAsfBDxiDH0iOw6cbRSBQHPQAMfgBOw6ffhSBwHCwA+Pi8Oeag1A5eDpSAgLCgQ4Egx9wl4OnJ0UgABzgALg2/LmuAHVz7FSlBKQcBzfFGPyAnxw7dSkCKcVBTSmXhj/XDiA/Dp3GlIAU4oCmDIMfSB+HTmuKQIpwIFPEleHP9QGIhyOnOCUgJTiIKcDgB8LiyClPEfAcB89zLgx/rgGADQdOf0qAxxpZB0D+GP5A2Fw4/1y4DiE/9qsHDebCCefChQfAPzlwWWA3wDMcLM9YD3/Ob8Bt1kWAEuAPDpRHLIc/5zTgF8siQAnwAwfJA9z1A8gHuwHIhoPjOO76ARSK3QDUhQPjMKvhz/kKpJNVEaAEuImD4iDu+gHEhd0AVONgOIa7fgBJYDcAfBGQQxj+AJJidd5bv9SMf+LK7wiLk4LBD0Cy2Q1gJ8AeOwAOYPgDsGRxPWAnwB5TwBCDH4Br2A0IBzsARhj+AFzEbkA4KAAGGP4AXEYJCANTIWFJL3IGP4BCJD2XeRyQHHYAEsTwB+CbpK8j7AQkhwKQEIY/AF9RAtKJKZGAJBczgx9AnJKczTwOiBd/3Bhx1w8gjXgvIB14BBAThj+AtOKRQDowNWLAlj+AUPBIwF/sAESM4Q8gJEleh9gJiBYFIEIMfwAhogT4iQIQEYY/gJBRAvzDJIlAUouRwQ/AB0nNZ94JKAw7AAVi+APAnpK6XrETUBgKQAEY/gBQN0qA+ygAeWL4A0B2lAC3UQDywPAHgNxQAtxFAWgghj8ANAwlwE0UgAZg+ANAfigB7qEA5IjhDwCFoQS4pYl1AHyJwQ8gBNXXOma0PXYAchB3m2T4AwhN3Nc9dgH2jgKwFwx/AIgHJcAWBSALhj8AxIsSYIcCUA+GPwAkgxJggwJQB4Y/ACSLEpA8CsBXMPwBwAYlIFkUgN0w/AHAFiUgORSAhDD8ASA3XC+TQQH4hzhbIYsZABomzusmuwBfogCI4Q8ALqIExCv4AsAiAIAwhX79D7oA8NIfALiNlwLjE2wBYPgDgB8oAfEItgDEieEPANHiuhq9IAsAL/0BgH94KTBawRUAhj8A+IsSEJ2gCgDDHwD8RwmIRlAFIC4MfwBIFtfdwgVTAOJqdSxCALAR1/U3lF2AIApAKAcTABCNEOZG6gsAz/0BIL14HyB/qS8AcWH4A4AbuB7nJ9UFgOf+ABAG3gdouNQWAIY/AISFEtAwqSwAaT1YAAAbaZwrqSwAceHuHwDcxnU6d6krAGz9A0DYeBSQm1QVAIY/AECiBOQiVQUAAADkJjUFgLt/AMDu2AXILhUFgOEPAKgLJaB+qSgAcWD4A0A6cD2vm/cFIA0tDADgH9/nj9cFgK1/AEAueBRQm9cFIA4MfwBIJ67ve/K2AMTRulgcAJBucVznfd0F8LIA+PrHBgCkk49zycsCEAfu/gEgDFzvv+RdAWDrHwBQKB4FeFgAAABA4bwqANz9AwCiEvougDcFgOEPAIhayCXAmwIAAACi40UB4O4fABCXUHcBvCgAUWP4AwB2F+JccL4A+NCiAAD4Ktfnl/MFIGohtjwAwN6FNh+cLgCutycAALJxeY45WwB48Q8AkLSQXgh0tgBEjeEPAMhFKPPCyQLgalsCACAfLs41JwtA1EJpcwCAaIQwN5wrAC62JAAACuXafHOuAEQthBYHAIhe2ueHUwXAtXYEAECUXJpzThWAqKW9vQEA4pXmOeJMAYi6FaX5oAEAkhP1PHFlF8CZAgAAAJLjRAHg7h8A4LI07gI4UQAAAECyzAsAd/8AAB+kbRfAvAAAAIDkmRYA7v4BAD5J0y4AOwAAAATIrABw9w8A8FFadgHYAQAAIEAmBYC7fwCAz9KwC8AOAAAAAfK+AHD3DwCw4Pv8SbwAWH/xAQAALkp6Pnq9A+B7+wIA+M3nOZRoAeDuHwCA+iU5J73dAfC5dQEA0sPXeeRtAQAAAPlLrACw/Q8AwN4lNS+93AHwdbsFAJBOPs6lRAoAd/8AAOQuibnp3Q6Ajy0LAJB+vs0n7woAAAAoXOwFIMptDN/aFQAgLFHOqbgfA7ADAABAgGItALz8BwBA/uKco97sALD9DwDwgS/zypsCAAAAohNbAeDlPwBAqHx4GZAdAAAAAkQBAAAgQLEUALb/AQChc/0xADsAAAAEqIl1ACuzZ8/W8OHDrWPEorKyUjt37tTOnTv1xRdf1Pzr559/ro8//lhbtmyp9c/GjRu1YcMGbdiwQf/3f/9n/T/BG66toy5dumjt2rXWMQrWrl07rVq1Sscdd5x1lKx+/vOf66qrrlIUN2euraXQvPnmm+rWrZt1jERFXgDY/rfXqFEjNW/eXM2bN8/rv79t2zZt2LBB7777rv70pz/ptdde02uvvab169dHnBSobZ999lFpaal69OhhHSWrBQsW6Nprr41k+CO9ioqKIlsjVVVVVUURDsZgdwBQv1atWunII4/UkUceqbPOOqvm39+6datee+01lZWVqbS0VC+//LIqKioMkyJtOnTooNLSUh111FHWUbK67777NHToUIY/vMY7AMhZu3btlMlkNHnyZL344ovavHmzHnvsMV1zzTXq0KGDdTx4bt9999Xq1audH/733nuvrr/+eoY/vBdpAWD7Pyxt27ZVv379NH/+fH344YdasWKF+vfvr2bNmllHg2f2339/Pfvss+revbt1lKxmz56tYcOGWceAZ1z9NAA7AIhEcXGx+vbtq+XLl+vDDz/U1KlTte+++1rHggc6duyoZ5991vkXsGbOnKmRI0daxwAiQwFA5PbZZx9NmDBB7733nmbNmqUDDjjAOhIc9Y1vfENlZWXq2rWrdZSsZsyYoTFjxljHACIVWQFg+x9f1bJlS40YMULvvPOOxo8fr+LiYutIcMgBBxygsrIyHXHEEdZRspo+fbpuuukm6xjwnIuPAdgBQOyaN2+uadOm6bXXXtMJJ5xgHQcOOPDAA1VWVqbDDjvMOkpWU6ZM0fjx461jALGgACAxRx55pJ5//nlNmzaNXZ6Afetb31J5ebk6d+5sHSWryZMn6+abb7aOAcTGuQLAYEi3oqIijR8/XitWrFDr1q2t4yBhBx98sMrLy9WpUyfrKFlNmjRJt956q3UMpIxr8y2SAhDXbxUjvc4++2y9+OKLOvDAA62jICGdOnVSeXm5Dj74YOsoWY0fP15Tp061jgFkFcXcdW4HAOHo1q2bSktL+bhgADp37qzy8nJ961vfso6S1dixYzV9+nTrGEAinCoArm2PIH5HHHGEVq5cqTZt2lhHQUwOO+wwlZeXO7/bM3r0aJWUlFjHQMq5NOcKLgBs/6NQPXr00K9//Ws1auRUH0UEjjjiCJWXl+ub3/ymdZSsRowYobvuuss6BtAghc5frrhwQs+ePXXjjTdax0CEjjzySJWVlenrX/+6dZSshg4dqrvvvts6BpA4ZwqAS9sisHHbbbc5/0MwyM13vvMdPfvss+rYsaN1lHpVVVVpyJAhmjt3rnUUBMaVeedMAQCaNm2qRYsWqUkTfqXaZ927d9eaNWu03377WUepV1VVla699lrNmzfPOgpgpqACwPN/RK1r164aPHiwdQzk6eijj9aaNWuc/mRHZWWlrrzySi1YsMA6ClCwQuYwOwBwzqRJk/hJYQ8dc8wxeuaZZ9S+fXvrKPWqrKzUFVdcoQceeMA6CmDOiQLgyvMQuOGggw7SddddZx0DDfBv//ZveuaZZ7TPPvtYR6lXZWWlLr/8cj300EPWUQAn5p4TBQD4quHDhztxgmDvvve97+l3v/ud2rZtax2lXhUVFRo4cKAeeeQR6yiAM/IuADz/R5wOPvhgnXTSSdYxsBc/+MEPtGrVKqe/yGnXrl269NJLtWTJEusoQCzyncfsAMBZgwYNso6ALE466SQ9/fTTTv+o065du3TxxRdr2bJl1lEA55gXALZ5UZ/zzjtPzZs3t46BOmQyGT399NP62te+Zh2lXl988YUuvPBCLV++3DoKUCfr+ccHrh3RpUsXrV27Nq//bqNGjdSsWTMVFxerXbt26tChg/bff3917txZnTt31tFHH60ePXqoVatWEaeOV5s2bfT9739fa9assY6C3fTq1UtPPPGEWrRoYR2lXjt37tQFF1ygxx9/3DoK4CwKQApUVlZq+/bt2r59uz755BO9//77kqRVq1bV/GcaN26sE044QX379tWAAQO0//77W8VtkJNOOokC4JDTTjtNK1ascHpnZufOnerfv7+efPJJ6yiA0/J6BMALgP6pqKjQc889p9GjR+uggw7S5ZdfXlMUXMaLgO7o06ePHn/8caeH/+eff65zzjmH4R+BLl26qKioKJh/unXrZv0nL0g+c9n0HQDr5x+h2rlzpxYuXKjDDz9c99xzj3WcrI4//ngVFxdbxwjeWWedpccee8zpL2jasWOH+vbtq6eeeso6CpAzyzlo/hIg7OzYsUPDhw/XZZddpoqKCus4dWrRooUOOeQQ6xhB69u3r5YvX66mTZtaR6nX9u3bdfbZZ+/x2AtAdhQA6OGHH9aQIUOsY9SrU6dO1hGCde655+rRRx91evj//e9/15lnnqnS0lLrKIBXGlwAeP6fTgsWLNDixYutY9SJHQAbF1xwgZYtW+b0I5ht27bphz/8IS+KAmr4fGYHADVGjx6tTz/91DpGLewAJO/iiy/WkiVLnP5p5s8++0xnnHGGysrKrKMAXjIrALwA6J5NmzZp/vz51jFqOeigg6wjBGXAgAF65JFH1LhxY+so9fr00091+umn6/nnn7eOAhTMah6yA4A9zJs3zzpCLS5/21zaXHbZZVq4cKHTw/+TTz7RaaedphdeeME6CuA1CgD2sH79ev3xj3+0jrEH377B0FdXXHGFHnjgATVq5O5l4eOPP1bv3r310ksvWUcBvOfumQ4zK1eutI6wBwpA/K6++mrdf//9Tg//rVu3qlevXnr55ZetowCp0KCznU8AhOGVV16xjrAHCkC8hgwZovnz5zv9Xs6WLVvUs2dP59Ym4JqGzGmTuu/yhQbS66+/bh1hDy4/j/bdsGHDNHfuXKfPyc2bN6tnz5569dVXraMAsbE4B93d74OZDz74wDrCHnbs2GEdIZVGjBjh/FdB//Wvf9Upp5zi3HspQBpQAFDLjh07tHXrVusYNSgA0RszZoxmzZplHSOrv/zlL8pkMs7tSAFpQQFAnbZt22YdoYZLWdJg3LhxKikpsY6R1aZNm5TJZPTGG29YRwFSiwKAOm3fvt06Qo2PPvrIOkJqTJw4UdOnT7eOkdWHH36ok08+WW+99ZZ1FCDVci4AfAIgLC69ePfhhx9aR0iFW265RVOmTLGOkdWf//xnnXzyyVq7dq11FMBbuc5rd7/oG6aaN29uHaHGn//8Z+sI3psyZYomTpxoHSOrjRs3KpPJ6J133rGOAgQh8QLg8seN8E9t2rSxjlCDu8HCTJ8+XePGjbOOkdUHH3ygTCaj//mf/7GOApgpKipSkpvt7ACglrZt2zr15TtvvvmmdQRvlZSUaMyYMdYxsnrvvfeUyWS0fv166yhAUCgAqOVf/uVfrCPU2LZtG4MhT7NmzdKIESOsY2S1fv16ZTIZvffee9ZRgOBQAFDLv/7rv1pHqPHiiy+qsrLSOoZ37rnnHg0bNsw6RlbvvvuuMpmM3n//fesoQJAoAKjluOOOs45Qo6yszDqCV4qKijR37lwNGTLEOkpW77zzjjKZjDZu3GgdBQgWBQC1nH766dYRaqxevdo6glfuvvtu9e7d2zpGVv/1X/+lTCbDpzsAYzl9DwDfARCOo48+Wocccoh1DElfvhnOT782jOvDf+3atTr55JMZ/kDMcpnbiX4TIB8BdJ9LW8e//OUvE/1IDOL11ltv6eSTT+aLnYAskpyTfBUwahx66KEaNGiQdYwaDz/8sHUEROSNN95QJpPRpk2brKMgR2+//baqqqpS/c/xxx9v/Wc2RQGApC9b55w5c1RcXGwdRZK0Zs0afgUuJV5//XVlMhn95S9/sY4CYDcUAEj68kdiTjvtNOsYNVz/qVrk5o9//KNOOeUU/fWvf7WOAuArKADQqFGjdNttt1nHqPH73/9eTz75pHUMFOjVV19Vz549tXnzZusoAOrAxwAD1rp1a917771OPfeXpNGjR1tHQIFeeeUVnXrqqfrb3/5mHQVAPdgBCFCLFi103XXX6b//+7+dG/6LFy/Wiy++aB0DBXj55ZfVq1cvhj/gOHYAAlFcXKwTTzxR/fr106WXXqr27dtbR6rlf//3f53/+lpk99JLL+n000/XJ598Yh0FwF5QAFKgqKhITZs2VdOmTdW2bVvtu+++6tixow455BAdeuihOuaYY9SjRw+1aNHCOmq9KisrNXjwYO4aPfbCCy/ojDPO0KeffmodBUAOKACOePvtt60jmLrppptUWlpqHQN5ev7559WnTx999tln1lEA5Ih3AGDuwQcf1J133mkdA3kqLy/XGWecwfAHPLPXAhDV7wDwNcCoy9KlS3XVVVdZx0Ce1qxZoz59+mjbtm3WUYDUiGpe7m1+swMAM4sWLdLAgQNVUVFhHQV5KC0t1Zlnnqm///3v1lEA5IECABO33XabBg0axPD3VHl5uc4++2xt377dOgqAPFEAkKhPP/1UF110kW655RZ+6c9jXbt21aGHHmodA0ABKABIzAsvvKDu3btr2bJl1lFQoP32209r1qzRd7/7XesoAPJEAUDsPvnkE40cOVL//u//rvXr11vHQUT23XdfrV69Wt27d7eOAiAPFADEprKyUg899JAOO+wwzZ49m+f9KUQJAPxFAUDkKioqtHjxYnXt2lWDBw/Wpk2brCMhRh06dNCaNWt01FFHWUcB0AAUAETmb3/7m2bNmqXDDz9cAwYM0Lp166wjISHt27fXM888QwkAPMJXAaMgFRUVevbZZ7V48WItW7aMj4UFrH379lq9erV69eqlV1991ToOgL2gACBvb7zxhq6//no999xz1lHgiH322UfPPPOMevfurT/84Q/WcQBkwSMA5K1bt24qLy/XunXrdPPNN+ub3/ymdSQ4oLoEHHPMMdZRAGRBAUDBDjvsME2ePFkbNmzQwoUL9e1vf9s6Eoy1a9dOpaWlOvbYY62jAKgHBQCRKS4u1qBBg7Ru3TqVlJSoZcuW1pFgqLoEHHfccdZRANSBAoDIFRcXa8yYMXrjjTd0/PHHW8eBobZt2+p3v/sdJQBwEAUAsfn2t7+t559/XqNGjbKOAkNt27ZVaWkpZRBwDAUAsWrSpIlmzpypBQsWqHHjxtZxYKRNmzZatWoVJQBwCAUAibjqqqv0i1/8QsXFxdZRYKS6BHzve9+zjoIcdOnSRUVFRan+5/e//731n9kUBQCJOe+887R06VI1asSyC1V1Cfj+979vHQUIHldiJKp///6aN2+edQwYat26tVauXKkTTjjBOgoQNAoAEnf11Vdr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">
+    <title>RKE — The Restored Knowledge of Electricity</title><!-- v7 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Manrope', 'Segoe UI', system-ui, sans-serif;
+            background: #ffffff;
+            color: #4a4a4a;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, .logo, .section-title, .card-price, .lock-panel h2 {
+            font-family: 'Unbounded', 'Manrope', sans-serif;
+        }
+
+        /* Header: тонкая стеклянная шапка без названия */
+        header {
+            background: transparent;
+            padding: 18px 0;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        nav a {
+            color: #2b2b2b;
+            text-decoration: none;
+            margin: 0 14px;
+            transition: color 0.3s;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #2b2b2b;
+        }
+
+        /* Hero */
+        .hero {
+            position: relative;
+            background: #ffffff;
+            background-size: cover;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        /* Анимированная сетка */
+        .hero::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-image:
+                linear-gradient(rgba(0,0,0,0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0,0,0,0.05) 1px, transparent 1px);
+            background-size: 40px 40px;
+            animation: gridMove 20s linear infinite;
+        }
+
+        @keyframes gridMove {
+            0% { background-position: 0 0; }
+            100% { background-position: 40px 40px; }
+        }
+
+        /* Свечение за заголовком */
+        .hero::after {
+            content: "";
+            position: absolute;
+            top: 50%; left: 50%;
+            width: 600px; height: 600px;
+            transform: translate(-50%, -50%);
+            background: radial-gradient(circle, rgba(0,0,0,0.05) 0%, transparent 70%);
+            animation: glowPulse 4s ease-in-out infinite;
+            pointer-events: none;
+        }
+
+        @keyframes glowPulse {
+            0%, 100% { opacity: 0.5; transform: translate(-50%, -50%) scale(1); }
+            50% { opacity: 1; transform: translate(-50%, -50%) scale(1.15); }
+        }
+
+        /* Плавающие частицы */
+        .particle {
+            position: absolute;
+            background: #9a9a9a;
+            border-radius: 50%;
+            opacity: 0;
+            animation: floatUp linear infinite;
+        }
+
+        @keyframes floatUp {
+            0% { opacity: 0; transform: translateY(0) scale(0); }
+            10% { opacity: 0.6; transform: translateY(-30px) scale(1); }
+            90% { opacity: 0.3; }
+            100% { opacity: 0; transform: translateY(-500px) scale(0.5); }
+        }
+
+        /* Сканирующая линия (transform вместо top — не дёргается) */
+        .scanline {
+            position: absolute;
+            left: 0; right: 0;
+            top: 0;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, rgba(0,0,0,0.22), transparent);
+            animation: scan 6s linear infinite;
+            pointer-events: none;
+        }
+
+        @keyframes scan {
+            0% { transform: translateY(0); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translateY(100vh); opacity: 0; }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Элитная плашка над заголовком */
+        .hero-badge {
+            display: inline-block;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            letter-spacing: 4px;
+            color: #8a8a8a;
+            border: 1px solid #d5d5d5;
+            padding: 8px 18px;
+            border-radius: 30px;
+            margin-bottom: 25px;
+            background: rgba(0, 0, 0, 0.02);
+            text-shadow: 0 0 12px rgba(0,0,0,0.1);
+            animation: badgeGlow 4s ease-in-out infinite;
+        }
+        @keyframes badgeGlow {
+            0%, 100% { border-color: #d5d5d5; box-shadow: 0 0 0 rgba(0,0,0,0); }
+            50% { border-color: #7a7a7a; box-shadow: 0 0 18px rgba(0,0,0,0.08); }
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            color: #2b2b2b;
+            letter-spacing: 1px;
+            text-shadow: 0 0 30px rgba(0,0,0,0.08), 0 0 80px rgba(0,0,0,0.03);
+            animation: fadeInDown 1s ease-out;
+        }
+
+        .hero h1 span {
+            color: #6a6a6a;
+            text-shadow: 0 0 20px rgba(0,0,0,0.12);
+            animation: flicker 3s linear infinite;
+        }
+
+        /* Лёгкое мерцание акцента */
+        @keyframes flicker {
+            0%, 100% { text-shadow: 0 0 20px rgba(0,0,0,0.12); }
+            50% { text-shadow: 0 0 35px rgba(0,0,0,0.18), 0 0 60px rgba(0,0,0,0.08); }
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: #7a7a7a;
+            max-width: 600px;
+            margin: 0 auto 30px;
+            text-shadow: none;
+            animation: fadeInUp 1s ease-out 0.3s both;
+        }
+
+        .hero .btn {
+            animation: fadeInUp 1s ease-out 0.6s both;
+        }
+
+        .hero .btn-outline {
+            animation: fadeInUp 1s ease-out 0.8s both;
+        }
+
+        @keyframes fadeInDown {
+            0% { opacity: 0; transform: translateY(-30px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            0% { opacity: 0; transform: translateY(30px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background: rgba(43, 43, 43, 0.07);
+            border: 1px solid rgba(43, 43, 43, 0.16);
+            color: #555555;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 16px;
+            transition: all 0.3s;
+            margin: 0 10px;
+        }
+
+        .btn:hover {
+            background: rgba(43, 43, 43, 0.13);
+            color: #333333;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid rgba(43, 43, 43, 0.22);
+            color: #555555;
+        }
+
+        .btn-outline:hover {
+            background: rgba(43, 43, 43, 0.08);
+            color: #333333;
+        }
+
+        /* Sections */
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 15px;
+            color: #2b2b2b;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #6f6f6f;
+            margin-bottom: 50px;
+            font-size: 17px;
+        }
+
+        /* Cards */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 12px;
+            padding: 30px;
+            transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+                        border-color 0.55s ease,
+                        box-shadow 0.55s ease;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            border-color: #2b2b2b;
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        .card-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .badge-free {
+            background: #2d5a3d;
+            color: #7ddba3;
+        }
+
+        .badge-paid {
+            background: #5a3d2d;
+            color: #ffaa7d;
+        }
+
+        .card-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #555555, #2b2b2b);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            font-size: 22px;
+            margin-bottom: 10px;
+            color: #2b2b2b;
+        }
+
+        .card p {
+            color: #6f6f6f;
+            font-size: 15px;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        .card-price {
+            font-size: 28px;
+            font-weight: 700;
+            color: #2b2b2b;
+            margin-bottom: 15px;
+        }
+
+        .card-price span {
+            font-size: 14px;
+            color: #555555;
+            font-weight: 400;
+        }
+
+        .card-features {
+            list-style: none;
+            margin-bottom: 25px;
+        }
+
+        .card-features li {
+            padding: 8px 0;
+            color: #7a7a7a;
+            font-size: 14px;
+            border-bottom: 1px solid #e8e8e8;
+        }
+
+        .card-features li:before {
+            content: "✓ ";
+            color: #6a6a6a;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+
+        .card-btn {
+            display: block;
+            text-align: center;
+            padding: 12px;
+            background: rgba(43, 43, 43, 0.07);
+            border: 1px solid rgba(43, 43, 43, 0.13);
+            color: #4a4a4a;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: all 0.3s;
+            margin-top: auto;
+        }
+
+        .old-price {
+            font-size: 16px;
+            color: #666666;
+            text-decoration: line-through;
+            font-weight: 400;
+            margin-right: 8px;
+        }
+
+        .card-btn:hover {
+            background: rgba(43, 43, 43, 0.13);
+            color: #333333;
+        }
+
+        .card-btn.primary {
+            background: rgba(43, 43, 43, 0.1);
+            border-color: rgba(43, 43, 43, 0.2);
+            color: #3a3a3a;
+        }
+
+        .card-btn.primary:hover {
+            background: rgba(43, 43, 43, 0.16);
+            color: #2b2b2b;
+        }
+
+        /* ===== Свечение Verified ===== */
+        .verified-card {
+            border: 2px solid #2b2b2b !important;
+            box-shadow: 0 0 60px rgba(0, 0, 0, 0.05), 0 12px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .verified-icon {
+            animation: iconPulse 3.5s ease-in-out infinite;
+        }
+
+        @keyframes iconPulse {
+            0%, 100% { box-shadow: 0 0 20px rgba(0, 0, 0, 0.1); }
+            50% { box-shadow: 0 0 45px rgba(0, 0, 0, 0.2); }
+        }
+
+        .glow-text {
+            color: #2b2b2b;
+            font-weight: 700;
+            animation: textGlow 3s ease-in-out infinite;
+        }
+
+        @keyframes textGlow {
+            0%, 100% { text-shadow: 0 0 6px rgba(0, 0, 0, 0.15), 0 0 14px rgba(0, 0, 0, 0.06); }
+            50% { text-shadow: 0 0 10px rgba(0, 0, 0, 0.25), 0 0 28px rgba(0, 0, 0, 0.1); }
+        }
+
+        /* Bundles */
+        .bundle-section {
+            background: #f6f6f6;
+        }
+
+        .bundle-card {
+            background: linear-gradient(145deg, #ffffff, #f2f2f2);
+            border: 2px solid #e0e0e0;
+        }
+
+        .bundle-card.featured {
+            border-color: #2b2b2b;
+            position: relative;
+        }
+
+        .bundle-card.featured:before {
+            content: "ПОПУЛЯРНЫЙ";
+            position: absolute;
+            top: 15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #2b2b2b;
+            color: #2b2b2b;
+            padding: 4px 20px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        /* Free guides */
+        .guide-card {
+            display: flex;
+            gap: 20px;
+            background: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 20px;
+            transition: all 0.3s;
+        }
+
+        .guide-card:hover {
+            border-color: #7a7a7a;
+        }
+
+        .guide-number {
+            width: 60px;
+            height: 60px;
+            background: #ececec;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: 700;
+            color: #555555;
+            flex-shrink: 0;
+        }
+
+        .guide-content h3 {
+            color: #2b2b2b;
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+
+        .guide-content p {
+            color: #6f6f6f;
+            font-size: 15px;
+        }
+
+        .guide-tag {
+            display: inline-block;
+            padding: 4px 12px;
+            background: #f0f0f0;
+            border-radius: 4px;
+            font-size: 12px;
+            color: #8a8a8a;
+            margin-top: 10px;
+            margin-right: 8px;
+        }
+
+        /* CTA */
+        .cta-section {
+            background: linear-gradient(135deg, #ffffff 0%, #cccccc 100%);
+            text-align: center;
+            padding: 80px 0;
+        }
+
+        .cta-section h2 {
+            color: #2b2b2b;
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .cta-section p {
+            color: rgba(0,0,0,0.55);
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .btn-white {
+            background: rgba(43, 43, 43, 0.08);
+            border: 1px solid rgba(43, 43, 43, 0.16);
+            color: #555555;
+        }
+
+        .btn-white:hover {
+            background: rgba(43, 43, 43, 0.14);
+            color: #333333;
+        }
+
+        .btn-dark-outline {
+            background: transparent;
+            border: 2px solid rgba(43, 43, 43, 0.22);
+            color: #555555;
+        }
+
+        .btn-dark-outline:hover {
+            background: rgba(43, 43, 43, 0.08);
+            color: #333333;
+        }
+
+                /* Ячейка «Тоже хочешь сайт?» */
+        .site-order {
+            padding: 70px 0;
+            background: #f6f6f6;
+            border-top: 1px solid #e0e0e0;
+        }
+        .site-order-box {
+            max-width: 720px;
+            margin: 0 auto;
+            background: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 14px;
+            padding: 44px 40px;
+            text-align: center;
+        }
+        .site-order-box h2 {
+            color: #2b2b2b;
+            font-size: 28px;
+            margin-bottom: 12px;
+        }
+        .site-order-box p {
+            color: #7a7a7a;
+            font-size: 16px;
+            line-height: 1.7;
+            margin-bottom: 26px;
+        }
+        @media (max-width: 600px) {
+            .site-order-box { padding: 34px 22px; }
+            .site-order-box h2 { font-size: 23px; }
+        }
+
+        /* Footer */
+        footer {
+            background: #fafafa;
+            padding: 40px 0;
+            border-top: 1px solid #e0e0e0;
+            text-align: center;
+            color: #8a8a8a;
+            font-size: 14px;
+        }
+
+        .footer-links {
+            margin-top: 20px;
+        }
+
+        .footer-links a {
+            color: #6f6f6f;
+            text-decoration: none;
+            margin: 0 15px;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: #2b2b2b;
+        }
+
+        /* Плавное появление при прокрутке */
+        .reveal {
+            opacity: 0;
+            transform: translateY(60px);
+            transition: opacity 1.2s cubic-bezier(0.22, 1, 0.36, 1), transform 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+            pointer-events: none;   /* hover игнорируется, пока блок появляется */
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+            pointer-events: none;   /* включается только после завершения появления */
+        }
+
+        /* Hover-эффект карточек после появления */
+        .card.reveal.visible:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 24px 48px rgba(0,0,0,0.14);
+        }
+
+        @media (max-width: 768px) {
+            nav a { letter-spacing: 0.3px; font-size: 10px; margin: 0 6px; }
+            .hero h1 { font-size: 25px; letter-spacing: 0; }
+            .section-title { font-size: 28px; }
+            .header-content { flex-direction: column; gap: 15px; }
+            nav a { margin: 0 10px; }
+            .guide-card { flex-direction: column; }
+            .custom-steps { grid-template-columns: 1fr !important; }
+        }
+
+        /* ===== 3D / АНИМАЦИИ v2 ===== */
+        html { scroll-behavior: smooth; }
+        section[id], header { scroll-margin-top: 90px; }
+
+        ::selection { background: #2b2b2b; color: #2b2b2b; }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #f0f0f0; }
+        ::-webkit-scrollbar-thumb { background: #c2c2c2; border-radius: 3px; }
+        ::-webkit-scrollbar-thumb:hover { background: #8a8a8a; }
+
+        /* Прогресс прокрутки */
+        #progress {
+            position: fixed; top: 0; left: 0; height: 2px; width: 0%;
+            background: #2b2b2b; z-index: 300;
+            box-shadow: 0 0 12px rgba(0,0,0,0.25);
+        }
+
+        /* Шапка: переход в «стекло» при прокрутке */
+        header { transition: background 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s, backdrop-filter 0.4s; }
+        header.scrolled {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+
+        /* Подчёркивание пунктов меню */
+        nav a { position: relative; transition: color 0.3s; }
+        nav a::after {
+            content: "";
+            position: absolute; left: 0; bottom: -6px;
+            width: 100%; height: 1px;
+            background: #2b2b2b;
+            transform: scaleX(0);
+            transform-origin: right;
+            transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        nav a:hover::after { transform: scaleX(1); transform-origin: left; }
+
+        /* 3D-сцена в хиро */
+        #bg3d {
+            position: absolute; inset: 0;
+            width: 100%; height: 100%;
+            z-index: 1;
+        }
+
+        /* Индикатор «листай вниз» */
+        .scroll-hint {
+            position: absolute; bottom: 30px; left: 50%;
+            transform: translateX(-50%);
+            z-index: 3;
+            display: flex; flex-direction: column; align-items: center; gap: 8px;
+            color: #666; font-size: 11px; letter-spacing: 3px; text-transform: uppercase;
+            animation: hintFade 2s ease-out 1.5s both;
+        }
+        .scroll-hint svg { animation: hintBounce 1.8s ease-in-out infinite; }
+        @keyframes hintBounce {
+            0%, 100% { transform: translateY(0); opacity: 0.5; }
+            50% { transform: translateY(8px); opacity: 1; }
+        }
+        @keyframes hintFade { from { opacity: 0; } to { opacity: 1; } }
+
+        /* Бегущая строка */
+        .ticker-wrap {
+            border-top: 1px solid #e0e0e0;
+            border-bottom: 1px solid #e0e0e0;
+            background: #f6f6f6;
+            overflow: hidden;
+            position: relative;
+            z-index: 5;
+        }
+        .ticker {
+            display: flex;
+            width: max-content;
+            animation: tickerScroll 30s linear infinite;
+        }
+        .ticker-wrap:hover .ticker { animation-play-state: paused; }
+        .ticker span {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #8a8a8a;
+            padding: 14px 0;
+            white-space: nowrap;
+        }
+        .ticker b { color: #2b2b2b; font-weight: 600; }
+        @keyframes tickerScroll {
+            from { transform: translateX(0); }
+            to { transform: translateX(-50%); }
+        }
+
+        /* Кнопки: световая волна при наведении */
+        .btn { position: relative; overflow: hidden; }
+        .btn::before {
+            content: "";
+            position: absolute; top: 0; left: -80%;
+            width: 50%; height: 100%;
+            background: linear-gradient(105deg, transparent, rgba(43,43,43,0.1), transparent);
+            transform: skewX(-20deg);
+            transition: none;
+            pointer-events: none;
+        }
+        .btn-outline::before { background: linear-gradient(105deg, transparent, rgba(43,43,43,0.06), transparent); }
+
+        /* Автоматическая бегущая линия на кнопках */
+        .card-btn { position: relative; overflow: hidden; }
+        .btn::after, .card-btn::after {
+            content: "";
+            position: absolute;
+            top: -60%;
+            left: -45%;
+            width: 16%;
+            height: 220%;
+            background: linear-gradient(105deg, transparent, rgba(43, 43, 43, 0.27), transparent);
+            transform: skewX(-20deg);
+            animation: btnLine 3.4s ease-in-out infinite;
+            pointer-events: none;
+        }
+        @keyframes btnLine {
+            0% { left: -45%; }
+            55% { left: 125%; }
+            100% { left: 125%; }
+        }
+
+        /* Нажатие: кнопка заливается серым */
+        .btn:active, .card-btn:active {
+            background: rgba(43, 43, 43, 0.26);
+            color: #1f1f1f;
+            transform: scale(0.97);
+        }
+        .btn-outline:active, .btn-dark-outline:active {
+            background: rgba(43, 43, 43, 0.18);
+            color: #1f1f1f;
+        }
+
+        .btn:hover::before { animation: shine 0.8s ease; }
+        @keyframes shine {
+            from { left: -80%; }
+            to { left: 130%; }
+        }
+        .btn { transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1); }
+
+        /* Карточки: 3D-наклон + блик */
+        .card { transform-style: preserve-3d; will-change: transform; }
+        .card-glare {
+            position: absolute; inset: 0;
+            background: radial-gradient(circle at var(--gx, 50%) var(--gy, 50%), rgba(0,0,0,0.05), transparent 60%);
+            opacity: 0;
+            transition: opacity 0.4s;
+            pointer-events: none;
+            border-radius: inherit;
+        }
+        .card.tilting .card-glare { opacity: 1; }
+        .card.tilting { border-color: #7a7a7a; }
+        .card.reveal.visible { transition: opacity 1.2s cubic-bezier(0.22,1,0.36,1), transform 0.18s ease-out, border-color 0.55s ease, box-shadow 0.55s ease; }
+
+        /* Иконки карточек: лёгкий парящий поворот */
+        .card:hover .card-icon { transform: rotate(-6deg) scale(1.08); }
+        .card-icon { transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1); }
+
+        /* Рамка featured-тарифа: бегущий градиент */
+        .bundle-card.featured {
+            border: 2px solid transparent !important;
+            background:
+                linear-gradient(145deg, #ffffff, #f2f2f2) padding-box,
+                linear-gradient(120deg, #8a8a8a, #d8d8d8, #8a8a8a, #c2c2c2) border-box !important;
+            background-size: 100% 100%, 300% 300% !important;
+            animation: borderFlow 6s linear infinite !important;
+        }
+        @keyframes borderFlow {
+            from { background-position: 0 0, 0% 50%; }
+            to { background-position: 0 0, 300% 50%; }
+        }
+
+        /* Заголовки секций: тонкая линия-акцент */
+        .section-title { position: relative; padding-bottom: 16px; }
+        .section-title::after {
+            content: "";
+            position: absolute; bottom: 0; left: 50%;
+            width: 60px; height: 2px;
+            background: #7a7a7a;
+            transform: translateX(-50%);
+            box-shadow: 0 0 10px rgba(0,0,0,0.12);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            .ticker { animation-duration: 120s; }
+            #bg3d { display: none; }
+            * { animation-duration: 0.01s !important; animation-iteration-count: 1 !important; }
+        }
+
+
+        /* ===== ЭЛИТНЫЙ СТИЛЬ v3 ===== */
+        /* Плашки-бейджи: белые, со свечением */
+        .card-badge {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            letter-spacing: 2px;
+            padding: 6px 14px;
+            border: none;
+        }
+        .badge-free, .badge-paid {
+            background: #2b2b2b;
+            color: #2b2b2b;
+            box-shadow: 0 0 14px rgba(0, 0, 0, 0.15), 0 0 3px rgba(0, 0, 0, 0.3);
+        }
+        .badge-paid { animation: badgeGlow 2.6s ease-in-out infinite; }
+        @keyframes badgeGlow {
+            0%, 100% { box-shadow: 0 0 10px rgba(0, 0, 0, 0.1), 0 0 2px rgba(0,0,0,0.2); }
+            50% { box-shadow: 0 0 24px rgba(0, 0, 0, 0.22), 0 0 4px #555555; }
+        }
+        .bundle-card.featured:before {
+            box-shadow: 0 0 18px rgba(0, 0, 0, 0.2);
+            font-family: 'JetBrains Mono', monospace;
+            letter-spacing: 2px;
+            font-size: 11px;
+        }
+
+        /* Tilt: быстрое следование за мышью (устраняет «вязкость») */
+        .card.tilting {
+            transition: transform 0.12s ease-out, border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        /* Элитная типографика: меню — моноширинный кернинг, свечение при наведении */
+        nav a {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 10.5px;
+            text-transform: uppercase;
+            letter-spacing: 2.2px;
+            color: #8a8a8a;
+            white-space: nowrap;
+        }
+        nav a:hover {
+            color: #2b2b2b;
+            text-shadow: 0 0 12px rgba(0, 0, 0, 0.15);
+        }
+        nav a.acc-link { color: #6f6f6f; }
+        nav { display: flex; flex-wrap: wrap; justify-content: center; row-gap: 8px; }
+        .section-subtitle {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #666666;
+        }
+        .card-price { font-family: 'JetBrains Mono', monospace; letter-spacing: -1px; }
+        .card p { line-height: 1.65; }
+
+        /* Заголовок секции: шире, с градиентом */
+        .section-title::after {
+            width: 90px;
+            background: linear-gradient(90deg, transparent, #7a7a7a, transparent);
+            box-shadow: 0 0 14px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Карточки: элитное свечение при наведении */
+        .card:hover {
+            border-color: #7a7a7a;
+            box-shadow: 0 0 0 1px rgba(0,0,0,0.06), 0 24px 60px rgba(0,0,0,0.12), 0 0 45px rgba(0,0,0,0.03);
+        }
+
+        /* Хиро: верхняя sheen-полоса на карточках */
+        .card::after {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(0,0,0,0.08), transparent);
+            pointer-events: none;
+        }
+
+        /* ===== Мини-хиро Verified ===== */
+        .v-hero {
+            position: relative;
+            height: 170px;
+            margin: -30px -30px 25px;
+            overflow: hidden;
+            background: #f0f0f0;
+            border-radius: 12px 12px 0 0;
+            border-bottom: 1px solid #d8d8d8;
+            cursor: crosshair;
+        }
+        .v-hero::before {
+            content: "";
+            position: absolute; inset: 0;
+            background-image:
+                linear-gradient(rgba(0,0,0,0.06) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0,0,0,0.06) 1px, transparent 1px);
+            background-size: 30px 30px;
+            animation: gridMove 20s linear infinite;
+        }
+        .v-hero::after {
+            content: "";
+            position: absolute;
+            top: 50%; left: 50%;
+            width: 340px; height: 340px;
+            transform: translate(-50%, -50%);
+            background: radial-gradient(circle, rgba(0,0,0,0.05) 0%, transparent 70%);
+            animation: glowPulse 4s ease-in-out infinite;
+            pointer-events: none;
+        }
+        #vhero-canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+        .v-hero-title {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            line-height: 170px;
+            font-family: 'Unbounded', sans-serif;
+            font-size: 34px;
+            font-weight: 800;
+            letter-spacing: 14px;
+            color: #555555;
+            text-shadow: 0 0 20px rgba(0,0,0,0.12), 0 0 60px rgba(0,0,0,0.05);
+            animation: flicker 3s linear infinite;
+            user-select: none;
+        }
+        .v-note {
+            position: absolute;
+            bottom: -24px;
+            color: #6f6f6f;
+            pointer-events: none;
+            z-index: 3;
+            text-shadow: 0 0 10px rgba(255,255,255,0.9);
+            animation: noteFloat linear forwards;
+        }
+        @keyframes noteFloat {
+            0%   { transform: translateY(0) rotate(0deg) scale(0.7); opacity: 0; }
+            12%  { opacity: 0.95; }
+            70%  { opacity: 0.7; }
+            100% { transform: translateY(-170px) translateX(var(--drift, 0px)) rotate(18deg) scale(1.1); opacity: 0; }
+        }
+
+            .card-icon svg, .verified-icon svg { width: 44px; height: 44px; stroke: #ffffff; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+        .verified-icon svg { width: 36px; height: 36px; stroke: #ffffff; }
+
+        /* ===== ELITE FX PACK ===== */
+        @property --ang { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+
+        /* Плёночное зерно поверх всего */
+        .noise-overlay {
+            position: fixed; inset: 0;
+            z-index: 9990;
+            pointer-events: none;
+            opacity: 0.05;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='280'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+            animation: grain 0.9s steps(6) infinite;
+        }
+        @keyframes grain {
+            0%, 100% { background-position: 0 0; }
+            20% { background-position: -60px 40px; }
+            40% { background-position: 40px -70px; }
+            60% { background-position: -50px -30px; }
+            80% { background-position: 70px 50px; }
+        }
+
+        /* Дрейфующие свечения */
+        .glow-orb {
+            position: fixed;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 1;
+            mix-blend-mode: multiply;
+            filter: blur(90px);
+        }
+        .orb-1 { width: 46vw; height: 46vw; left: -12vw; top: -14vh;
+                 background: radial-gradient(circle, rgba(0,0,0,0.045), transparent 65%);
+                 animation: orbFloat1 26s ease-in-out infinite alternate; }
+        .orb-2 { width: 38vw; height: 38vw; right: -10vw; top: 34vh;
+                 background: radial-gradient(circle, rgba(0,0,0,0.035), transparent 65%);
+                 animation: orbFloat2 32s ease-in-out infinite alternate; }
+        .orb-3 { width: 42vw; height: 42vw; left: 22vw; bottom: -22vh;
+                 background: radial-gradient(circle, rgba(0,0,0,0.03), transparent 65%);
+                 animation: orbFloat3 38s ease-in-out infinite alternate; }
+        @keyframes orbFloat1 { from { transform: translate(0,0) scale(1); } to { transform: translate(9vw, 7vh) scale(1.15); } }
+        @keyframes orbFloat2 { from { transform: translate(0,0) scale(1.1); } to { transform: translate(-8vw, -6vh) scale(0.95); } }
+        @keyframes orbFloat3 { from { transform: translate(0,0) scale(1); } to { transform: translate(6vw, -8vh) scale(1.12); } }
+
+        /* Прожектор за курсором */
+        .spotlight {
+            position: fixed; left: 0; top: 0;
+            width: 600px; height: 600px;
+            margin: -300px 0 0 -300px;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 2;
+            opacity: 0;
+            transition: opacity 0.8s ease;
+            background: radial-gradient(circle, rgba(0,0,0,0.035), rgba(0,0,0,0.015) 40%, transparent 68%);
+            mix-blend-mode: multiply;
+            will-change: transform;
+        }
+
+        /* Карточки: вращающееся свечение рамки */
+        .card {
+            border: 1px solid transparent;
+            background:
+                linear-gradient(#ffffff, #ffffff) padding-box,
+                linear-gradient(#e0e0e0, #e0e0e0) border-box;
+        }
+        .card:hover, .card.tilting {
+            background:
+                linear-gradient(#ffffff, #ffffff) padding-box,
+                conic-gradient(from var(--ang), #d5d5d5 0deg, #6a6a6a 80deg, #d5d5d5 160deg, #b5b5b5 240deg, #6a6a6a 320deg, #d5d5d5 360deg) border-box;
+            animation: cardAng 3.2s linear infinite;
+        }
+        @keyframes cardAng { to { --ang: 360deg; } }
+
+        /* Заголовки секций: проблеск при появлении */
+        .section-title {
+            background: linear-gradient(110deg, #2b2b2b 42%, #b5b5b5 50%, #2b2b2b 58%);
+            background-size: 230% 100%;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .section-title.visible { animation: titleShine 2.4s cubic-bezier(0.4, 0, 0.2, 1) 0.15s both; }
+        @keyframes titleShine {
+            from { background-position: 118% 0; }
+            to   { background-position: -18% 0; }
+        }
+
+        /* ===== FAQ ===== */
+        .faq-list { max-width: 760px; margin: 40px auto 0; }
+        .faq-item {
+            border: 1px solid #e0e0e0;
+            border-radius: 12px;
+            background: linear-gradient(#ffffff, #ffffff) padding-box,
+                        linear-gradient(#e0e0e0, #e0e0e0) border-box;
+            margin-bottom: 14px;
+            overflow: hidden;
+            transition: border-color 0.35s, box-shadow 0.35s;
+        }
+        .faq-item[open] {
+            border-color: rgba(0,0,0,0.28);
+            box-shadow: 0 0 30px rgba(0,0,0,0.04);
+        }
+        .faq-item summary {
+            list-style: none;
+            cursor: pointer;
+            padding: 20px 55px 20px 24px;
+            font-family: 'Unbounded', sans-serif;
+            font-size: 15px;
+            color: #2b2b2b;
+            position: relative;
+            transition: color 0.3s;
+            user-select: none;
+        }
+        .faq-item summary::-webkit-details-marker { display: none; }
+        .faq-item summary::after {
+            content: "+";
+            position: absolute; right: 22px; top: 50%;
+            transform: translateY(-50%);
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 20px; color: #8a8a8a;
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .faq-item[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+        .faq-item summary:hover { color: #555555; }
+        .faq-item summary:focus-visible { outline: 1px solid #7a7a7a; outline-offset: -1px; border-radius: 12px; }
+        .faq-body { padding: 0 24px 22px; color: #7a7a7a; font-size: 14.5px; line-height: 1.8; }
+        .faq-body b { color: #2b2b2b; font-weight: 600; }
+
+        /* ===== Подсветка активного пункта меню ===== */
+        nav a.active { color: #2b2b2b; text-shadow: 0 0 12px rgba(0,0,0,0.15); }
+        nav a.active::after { transform: scaleX(1); transform-origin: left; background: #2b2b2b; }
+
+        /* ===== Кнопка «наверх» ===== */
+        .to-top {
+            position: fixed; right: 26px; bottom: 26px;
+            width: 46px; height: 46px;
+            border-radius: 50%;
+            border: 1px solid rgba(0,0,0,0.18);
+            background: rgba(255,255,255,0.9);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            color: #2b2b2b;
+            cursor: pointer;
+            z-index: 200;
+            display: flex; align-items: center; justify-content: center;
+            opacity: 0; transform: translateY(14px);
+            pointer-events: none;
+            transition: opacity 0.4s, transform 0.4s, box-shadow 0.3s, background 0.3s;
+        }
+        .to-top.show { opacity: 1; transform: translateY(0); pointer-events: auto; }
+        .to-top:hover { background: #2b2b2b; color: #2b2b2b; box-shadow: 0 0 26px rgba(0,0,0,0.2); }
+
+        /* ===== ПРОИЗВОДИТЕЛЬНОСТЬ НА ТЕЛЕФОНЕ ===== */
+        @media (hover: none), (max-width: 768px) {
+            /* тяжёлые полноэкранные слои выключены */
+            .glow-orb { display: none; }
+            .spotlight { display: none; }
+            /* зерно статичное — без перерисовки каждый кадр */
+            .noise-overlay { animation: none; opacity: 0.04; }
+            /* анимации фона сетки выключены */
+            .hero::before, .v-hero::before { animation: none; }
+            /* бесконечные анимации свечения выключены */
+            .hero h1 span, .hero-badge, .v-hero-title,
+            .verified-icon, .glow-text, .badge-paid { animation: none; }
+            /* рамка карточек при нажатии — статичная тёплая, без бегущей дуги */
+            .card:hover, .card.tilting {
+                background: linear-gradient(#ffffff, #ffffff) padding-box,
+                            linear-gradient(135deg, #c8c8c8, #7a7a7a) border-box;
+                animation: none;
+            }
+            /* бегущий градиент featured-тарифа остановлен */
+            .bundle-card.featured { animation: none !important; }
+        }
+</style>
+
+</head>
+<body>
+
+<div id="progress"></div>
+
+<div class="glow-orb orb-1"></div>
+<div class="glow-orb orb-2"></div>
+<div class="glow-orb orb-3"></div>
+<div class="spotlight" id="spotlight"></div>
+<div class="noise-overlay"></div>
+
+<header>
+    <div class="container">
+        <div class="header-content">
+            <nav>
+                <a href="#custom">Личная схема</a>
+                <a href="biblioteka.html">Гайды</a>
+                <a href="#bundles">Обучение</a>
+                <a href="#extra">Доп. наборы</a>
+                <a href="#faq">FAQ</a>
+                <a href="biblioteka.html">Библиотека</a>
+                <a href="#verified" style="color: #2b2b2b; font-weight: 600;">✓ Verified</a>
+                <a href="otzyvy.html">Отзывы</a>
+                <a href="account.html" class="acc-link"><svg viewBox="0 0 24 24" style="width:13px;height:13px;stroke: currentColor; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; vertical-align: -1.5px; margin-right: 5px;"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-6 8-6s8 2 8 6"/></svg>Аккаунт</a>
+                <a href="#contact">Контакты</a>
+            </nav>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <canvas id="bg3d"></canvas>
+    <div class="container">
+        <div class="hero-content">
+            <div class="hero-badge">RKE · THE RESTORED KNOWLEDGE OF ELECTRICITY</div>
+            <h1>Профессиональная <span>электрика</span></h1>
+            <p>Опиши задачу — я спроектирую и соберу работающую схему под твою базу. Гайды, обучение и наборы — дополнение к заказу.</p>
+            <a href="#custom" class="btn btn-outline">Заказать схему</a>
+            <a href="biblioteka.html" class="btn btn-outline">Смотреть бесплатно</a>
+        </div>
+        <div class="scanline"></div>
+    </div>
+    <div class="scroll-hint">
+        листай вниз
+        <svg viewBox="0 0 24 24" style="width:20px;height:20px;stroke:#888;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;"><polyline points="6 9 12 15 18 9"/></svg>
+    </div>
+</section>
+
+<div class="ticker-wrap" aria-hidden="true">
+    <div class="ticker">
+        <span>&nbsp;RKE — <b>The Restored Knowledge of Electricity</b>&nbsp;&nbsp;◆&nbsp;&nbsp;Личные схемы под заказ&nbsp;&nbsp;◆&nbsp;&nbsp;Обучение в игре&nbsp;&nbsp;◆&nbsp;&nbsp;Автоплавка · Турели · Индустриал&nbsp;&nbsp;◆&nbsp;&nbsp;<b>Новогодняя скидка −50% до 10 января</b>&nbsp;&nbsp;◆&nbsp;&nbsp;</span>
+        <span>&nbsp;RKE — <b>The Restored Knowledge of Electricity</b>&nbsp;&nbsp;◆&nbsp;&nbsp;Личные схемы под заказ&nbsp;&nbsp;◆&nbsp;&nbsp;Обучение в игре&nbsp;&nbsp;◆&nbsp;&nbsp;Автоплавка · Турели · Индустриал&nbsp;&nbsp;◆&nbsp;&nbsp;<b>Новогодняя скидка −50% до 10 января</b>&nbsp;&nbsp;◆&nbsp;&nbsp;</span>
+    </div>
+</div>
+
+<section id="custom" style="padding: 80px 0; background: #f6f6f6;">
+    <div class="container">
+        <div class="verified-card card" style="max-width: 760px; margin: 0 auto; border-radius: 16px; padding: 45px; background: #ffffff;">
+            <div style="text-align: center; margin-bottom: 30px;">
+                <div class="card-icon" style="margin: 0 auto 15px; font-size: 52px; width: 90px; height: 90px;"><svg viewBox="0 0 24 24"><path d="M17 3l4 4L8 20l-5 1 1-5L17 3z"/><path d="M14 6l4 4"/></svg></div>
+                <h2 class="section-title" style="margin-bottom: 8px;">Личная схема</h2>
+                <p class="section-subtitle" style="margin-bottom: 0;">Главное на этом сайте — заказ меня как электрика</p>
+            </div>
+            <p style="color: #7a7a7a; line-height: 1.8; margin-bottom: 25px; text-align: center;">Не готовые шаблоны, а схема под твою конкретную задачу: твоя база, твои ресурсы, твои условия. Я проектирую, проверяю и отдаю готовую работающую схему с объяснением каждого элемента.</p>
+
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin-bottom: 30px;" class="custom-steps">
+                <div style="background: #f8f8f8; border: 1px solid #e0e0e0; border-radius: 10px; padding: 20px; text-align: center;">
+                    <div style="margin-bottom: 10px;"><svg viewBox="0 0 24 24" style="width:28px;height:28px;stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg></div>
+                    <h3 style="font-size: 15px; margin-bottom: 6px;">1. Опиши задачу</h3>
+                    <p style="color: #777; font-size: 13px; line-height: 1.6;">Напиши в Telegram, что нужно: защита, автоплавка, турели — что угодно</p>
+                </div>
+                <div style="background: #f8f8f8; border: 1px solid #e0e0e0; border-radius: 10px; padding: 20px; text-align: center;">
+                    <div style="margin-bottom: 10px;"><svg viewBox="0 0 24 24" style="width:28px;height:28px;stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+                    <h3 style="font-size: 15px; margin-bottom: 6px;">2. Я делаю схему</h3>
+                    <p style="color: #777; font-size: 13px; line-height: 1.6;">Проектирую, считаю ресурсы, проверяю в игре — схема гарантированно работает</p>
+                </div>
+                <div style="background: #f8f8f8; border: 1px solid #e0e0e0; border-radius: 10px; padding: 20px; text-align: center;">
+                    <div style="margin-bottom: 10px;"><svg viewBox="0 0 24 24" style="width:28px;height:28px;stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;"><circle cx="12" cy="12" r="9"/><polyline points="8.5 12.5 11 15 15.5 9.5"/></svg></div>
+                    <h3 style="font-size: 15px; margin-bottom: 6px;">3. Получаешь готовое</h3>
+                    <p style="color: #777; font-size: 13px; line-height: 1.6;">Схема + пошаговая инструкция сборки + ответы на вопросы</p>
+                </div>
+            </div>
+
+            <div class="card-price" style="text-align: center; font-size: 36px; margin-bottom: 25px;"><span class="old-price" style="font-size: 20px;">от 149 ₽</span> от 69 ₽</div>
+            <div style="text-align: center;">
+                <a href="#" class="card-btn bot-link" data-start="zayavka" style="max-width: 320px; margin: 0 auto;">Обсудить заказ в бота</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="bundles" class="bundle-section">
+    <div class="container">
+        <h2 class="section-title">Обучение</h2>
+        <p class="section-subtitle">Личное обучение — я сам учу тебя в Rust, показываю и объясняю схемы в игре · новогодняя скидка −50% до 10 января</p>
+
+        <div class="cards-grid">
+            <div class="card bundle-card">
+                <span class="card-badge badge-free">Бесплатно</span>
+                <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v9"/></svg></div>
+                <h3>Основное</h3>
+                <p>Бесплатное знакомство с электрикой</p>
+                <div class="card-price">0 ₽</div>
+                <ul class="card-features">
+                    <li>4 бесплатных гайда на сайте</li>
+                    <li>Ответы на вопросы в Telegram</li>
+                    <li>Обновления под патчи</li>
+                </ul>
+                <a href="#" class="card-btn bot-link" data-start="zayavka">Записаться</a>
+            </div>
+
+            <div class="card bundle-card">
+                <span class="card-badge badge-paid">Платный</span>
+                <div class="card-icon"><svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+                <h3>Начинающий электрик</h3>
+                <p>Личное занятие: основы электрики</p>
+                <div class="card-price"><span class="old-price">99 ₽</span>49 ₽</div>
+                <ul class="card-features">
+                    <li>Личное обучение со мной в Rust</li>
+                    <li>Автоплавка и простые схемы</li>
+                    <li>Разбор твоих вопросов</li>
+                    <li>Удобное время</li>
+                </ul>
+                <a href="#payment" class="card-btn primary">Купить</a>
+            </div>
+
+            <div class="card bundle-card featured">
+                <span class="card-badge badge-paid">Платный</span>
+                <div class="card-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 11v2"/><rect x="6" y="10.5" width="7" height="3" fill="#ffffff" stroke="none"/></svg></div>
+                <h3>Электрик</h3>
+                <p>Личное занятие: условия и автоматизация</p>
+                <div class="card-price"><span class="old-price">199 ₽</span>99 ₽</div>
+                <ul class="card-features">
+                    <li>Всё из "Начинающий"</li>
+                    <li>Сложные схемы с условиями</li>
+                    <li>Индустриальная автоматизация</li>
+                    <li>Турели и защита</li>
+                </ul>
+                <a href="#payment" class="card-btn primary">Купить</a>
+            </div>
+
+            <div class="card bundle-card">
+                <span class="card-badge badge-paid">Платный</span>
+                <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M8 21h8M12 17v4"/><path d="M7 4h10v6a5 5 0 0 1-10 0V4z"/><path d="M7 6H4a2 2 0 0 0 0 4h3M17 6h3a2 2 0 0 1 0 4h-3"/></svg></div>
+                <h3>Мастер</h3>
+                <p>Личное занятие: всё, вплоть до счётчиков</p>
+                <div class="card-price"><span class="old-price">449 ₽</span>199 ₽</div>
+                <ul class="card-features">
+                    <li>Всё из "Электрик"</li>
+                    <li>Самые сложные схемы</li>
+                    <li>Индивидуальные консультации</li>
+                    <li>Помощь с твоей базой</li>
+                    <li>Ранний доступ к новым схемам</li>
+                </ul>
+                <a href="#payment" class="card-btn primary">Купить</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="extra">
+    <div class="container">
+        <h2 class="section-title" style="display: flex; align-items: center; justify-content: center; gap: 10px;"><svg viewBox="0 0 24 24" style="width:24px;height:24px;stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg>В разработке</h2>
+        <p class="section-subtitle">Готовлю материалы — всё появится на этой неделе</p>
+
+        <div class="cards-grid">
+            <div class="card">
+                <span class="card-badge" style="background: #e0e0e0; color: #777;">В разработке</span>
+                <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.6-8 10-4.5-1.4-8-5-8-10V6l8-4z"/></svg></div>
+                <h3>Защита базы (примитивное)</h3>
+                <p>Включает в себя набор «Ночная защита от рейда» + автоматизация условий (примитивно)</p>
+                <span class="card-btn" style="opacity: 0.45; cursor: default;"><svg viewBox="0 0 24 24" style="width:14px;height:14px;stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; vertical-align: -2px; margin-right: 4px;"><path d="M6 2h12M6 22h12M7 2v4.5l5 5.5 5-5.5V2M7 22v-4.5l5-5.5 5 5.5V22"/></svg>Скоро</span>
+            </div>
+
+            <div class="card">
+                <span class="card-badge" style="background: #e0e0e0; color: #777;">В разработке</span>
+                <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.6-8 10-4.5-1.4-8-5-8-10V6l8-4z"/><polygon points="13 7 9.5 12.5 12 12.5 11 17 14.5 11.5 12 11.5 13 7" fill="#ffffff" stroke="none"/></svg></div>
+                <h3>Защита базы (мастер)</h3>
+                <p>Электрические схемы с «Условиями», производительная часть</p>
+                <span class="card-btn" style="opacity: 0.45; cursor: default;"><svg viewBox="0 0 24 24" style="width:14px;height:14px;stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; vertical-align: -2px; margin-right: 4px;"><path d="M6 2h12M6 22h12M7 2v4.5l5 5.5 5-5.5V2M7 22v-4.5l5-5.5 5 5.5V22"/></svg>Скоро</span>
+            </div>
+
+            <div class="card">
+                <span class="card-badge" style="background: #e0e0e0; color: #777;">В разработке</span>
+                <div class="card-icon"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+                <h3>Турели (полностью)</h3>
+                <p>Полный разбор турелей + условия + счётчик</p>
+                
+                <span class="card-btn" style="opacity: 0.45; cursor: default;"><svg viewBox="0 0 24 24" style="width:14px;height:14px;stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; vertical-align: -2px; margin-right: 4px;"><path d="M6 2h12M6 22h12M7 2v4.5l5 5.5 5-5.5V2M7 22v-4.5l5-5.5 5 5.5V22"/></svg>Скоро</span>
+            </div>
+
+            <div class="card">
+                <span class="card-badge" style="background: #e0e0e0; color: #777;">В разработке</span>
+                <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M3 21V10l6 4v-4l6 4V7l6-3.5V21H3z"/><path d="M8 17v.01M12 17v.01M16 17v.01"/></svg></div>
+                <h3>Индустриал (основа)</h3>
+                <p>Базовые промышленные схемы и автоматизация</p>
+                <span class="card-btn" style="opacity: 0.45; cursor: default;"><svg viewBox="0 0 24 24" style="width:14px;height:14px;stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; vertical-align: -2px; margin-right: 4px;"><path d="M6 2h12M6 22h12M7 2v4.5l5 5.5 5-5.5V2M7 22v-4.5l5-5.5 5 5.5V22"/></svg>Скоро</span>
+            </div>
+
+            <div class="card">
+                <span class="card-badge" style="background: #e0e0e0; color: #777;">В разработке</span>
+                <div class="card-icon"><svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+                <h3>Индустриал + Электрика</h3>
+                <p>Связка промышленности с электрическими системами</p>
+                <span class="card-btn" style="opacity: 0.45; cursor: default;"><svg viewBox="0 0 24 24" style="width:14px;height:14px;stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; vertical-align: -2px; margin-right: 4px;"><path d="M6 2h12M6 22h12M7 2v4.5l5 5.5 5-5.5V2M7 22v-4.5l5-5.5 5 5.5V22"/></svg>Скоро</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="verified" style="background: #f6f6f6; padding: 80px 0;">
+    <div class="container">
+        <h2 class="section-title" style="color: #2b2b2b;">✓ Verified</h2>
+        <p class="section-subtitle">Эксклюзивный доступ к сложным схемам и личной связи</p>
+
+        <div style="max-width: 600px; margin: 0 auto;">
+            <div class="card verified-card" style="text-align: center; overflow: hidden;">
+                <div class="v-hero" id="vhero">
+                    <canvas id="vhero-canvas"></canvas>
+                    <div class="v-hero-title">VERIFIED</div>
+                </div>
+                <div class="verified-icon" style="margin: 0 auto 20px; background: linear-gradient(135deg, #555555, #2b2b2b); color: #000; font-size: 32px; width: 70px; height: 70px; border-radius: 50%; display: flex; align-items: center; justify-content: center;"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+                <h3 style="font-size: 28px; margin-bottom: 10px;">Verified подписка</h3>
+                <p style="color: #7a7a7a; margin-bottom: 20px;">Максимум возможностей и прямой контакт</p>
+
+                <div class="card-price" style="font-size: 42px; margin-bottom: 25px;"><span class="old-price" style="font-size: 20px;">599 ₽</span>299 ₽<span style="display: block; font-size: 14px; color: #666; margin-top: 5px;">единоразово</span></div>
+
+                <ul class="card-features" style="text-align: left; max-width: 400px; margin: 0 auto 30px;">
+                    <li>Доступ к Boosty с моими наработками (Boosty пока в разработке)</li>
+                    <li>Все наборы, требующие "Мастер"</li>
+                    <li>Личные сообщения со мной</li>
+                    <li>Мой личный Telegram</li>
+                    <li>Приоритетная поддержка</li>
+                    <li>Новые функции — скоро</li>
+                </ul>
+
+                <a href="#payment" class="card-btn primary" style="max-width: 300px; margin: 0 auto;">Оформить Verified</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section id="faq" style="background: #f6f6f6; padding: 80px 0;">
+    <div class="container">
+        <h2 class="section-title">Частые вопросы</h2>
+        <p class="section-subtitle">Коротко о том, что спрашивают чаще всего</p>
+
+        <div class="faq-list">
+            <details class="faq-item">
+                <summary>Сколько ждать свою схему?</summary>
+                <div class="faq-body">Зависит от сложности: простые схемы — <b>в день обращения</b>, сложные с автоматизацией — 1–2 дня. Точный срок назову сразу, как увижу твою задачу.</div>
+            </details>
+            <details class="faq-item">
+                <summary>Как проходит оплата? Есть ли предоплата?</summary>
+                <div class="faq-body">Сначала обсуждаем задачу и цену — только потом оплата <b>через СБП</b>. До согласования ничего платить не нужно.</div>
+            </details>
+            <details class="faq-item">
+                <summary>Что, если схема не заработает?</summary>
+                <div class="faq-body">Разберём вместе: проверим сборку, я подскажу, где что подключить. Если проблема окажется в моём проекте — <b>переделаю бесплатно</b>.</div>
+            </details>
+            <details class="faq-item">
+                <summary>Я полный ноль в электрике. Подойдёт?</summary>
+                <div class="faq-body">Да. Для новичков я готовлю <b>бесплатный путь «с нуля»</b> — четыре гайда от первой печки до ночной защиты, скоро в библиотеке. Хочешь быстрее — запишись на личное обучение, покажу всё в игре.</div>
+            </details>
+            <details class="faq-item">
+                <summary>Как понять, что тебе можно доверять?</summary>
+                <div class="faq-body">Начни с бесплатных материалов — они полноценные. Все отзывы на сайте публикуются <b>только после проверки покупки</b>, а оплата идёт после согласования, а не до.</div>
+            </details>
+        </div>
+    </div>
+</section>
+
+<section id="payment" style="background: #ffffff; padding: 60px 0; border-top: 1px solid #e0e0e0;">
+    <div class="container" style="text-align: center;">
+        <h2 style="font-size: 28px; margin-bottom: 15px; color: #2b2b2b;">Оставить заявку</h2>
+        <p style="color: #888; margin-bottom: 30px; max-width: 520px; margin-left: auto; margin-right: auto;">Нажми кнопку — откроется Telegram-бот. Он спросит, на что заявка, и передаст её мне вместе с твоим ником. Я лично отвечу, всё согласуем — и только потом оплата.</p>
+
+        <a href="#" id="request-btn" class="btn" style="font-size: 18px; padding: 18px 50px;">Оставить заявку в Telegram</a>
+
+        <div style="margin-top: 15px;">
+            <a href="biblioteka.html" class="btn btn-outline"><svg viewBox="0 0 24 24" style="width:18px;height:18px;stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M14 9l2 2"/></svg> У меня есть код — открыть библиотеку</a>
+        </div>
+
+        <div style="max-width: 460px; margin: 35px auto 0; text-align: left; background: #f2f2f2; border: 1px solid #e0e0e0; border-radius: 12px; padding: 25px 30px;">
+            <div style="font-size: 14px; color: #666; margin-bottom: 15px; text-transform: uppercase; letter-spacing: 1px; text-align: center; font-family: 'JetBrains Mono', monospace;">Как это работает</div>
+            <div style="color: #8a8a8a; font-size: 15px; line-height: 2;">
+                <div><span style="color: #2b2b2b; font-weight: 700;">1.</span> Нажми «Оставить заявку» — откроется Telegram-бот</div>
+                <div><span style="color: #2b2b2b; font-weight: 700;">2.</span> Бот спросит «На что хотите оставить заявку?» — опиши, что нужно</div>
+                <div><span style="color: #2b2b2b; font-weight: 700;">3.</span> Я получу уведомление и напишу тебе сам</div>
+                <div><span style="color: #2b2b2b; font-weight: 700;">4.</span> Согласуем детали и цену — оплата через СБП</div>
+                <div><span style="color: #2b2b2b; font-weight: 700;">5.</span> Сразу получаешь код к материалам или начинаем твою схему</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta-section" id="contact">
+    <div class="container">
+        <h2>Готов улучшить свою базу?</h2>
+        <p>Выбери свой путь: от бесплатных гайдов до Verified с личным контактом</p>
+        <a href="#" class="btn btn-white bot-link" data-start="vopros">Написать в бота</a>
+        <a href="#verified" class="btn btn-dark-outline" style="margin-top: 10px;">✓ Стать Verified</a>
+    </div>
+</section>
+
+<button class="to-top" id="to-top" aria-label="Наверх">
+    <svg viewBox="0 0 24 24" style="width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;"><polyline points="6 15 12 9 18 15"/></svg>
+</button>
+
+<section class="site-order">
+    <div class="container">
+        <div class="site-order-box">
+            <h2>Тоже хочешь сайт?</h2>
+            <p>Делаю сайты под заказ: лендинги, страницы услуг, портфолио.<br>Напиши боту — обсудим задачу и сроки.</p>
+            <a href="https://t.me/rke_sites_bot" target="_blank" class="btn btn-dark-outline">ЗАКАЗАТЬ САЙТ</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>© 2024 RKE — The Restored Knowledge of Electricity</p>
+        <div class="footer-links">
+            <a href="#">Telegram</a>
+            <a href="#">Boosty</a>
+            <a href="#">Обновления</a>
+            <a href="#">Поддержка</a>
+        </div>
+    </div>
+</footer>
+
+<script>
+    // ====== НАСТРОЙКИ САЙТА ======
+    // Твой Telegram:
+    const TELEGRAM_LINK = "https://t.me/yxks17";
+    // Ссылка на оплату через СБП (пригодится в личке и боте):
+    const SBP_LINK = "https://c2c.cbrpay.ru/BS1I006K6573N2T69P48LFTQI8GL409A";
+    // Бот заявок / отзывов:
+    const BOT_LINK = "https://t.me/rke_support_bot";
+    const BOT_LINK_ZAYAVKA = "https://t.me/rke_support_bot?start=zayavka";
+    const BOT_LINK_OTZOV = "https://t.me/rke_support_bot?start=otzyv";
+    // ==============================
+
+    // Кнопка «Оставить заявку» → Telegram-бот (сразу в режиме заявки)
+    document.getElementById('request-btn').addEventListener('click', function(e) {
+        e.preventDefault();
+        window.open(BOT_LINK_ZAYAVKA, '_blank');
+    });
+    // Кнопки, ведущие в бота (data-start = режим: заявка/отзыв/вопрос)
+    document.querySelectorAll('.bot-link').forEach(function(btn) {
+        btn.addEventListener('click', function(e) {
+            e.preventDefault();
+            var start = btn.getAttribute('data-start');
+            window.open(start ? BOT_LINK + '?start=' + start : BOT_LINK, '_blank');
+        });
+    });
+
+    // Плавное появление блоков при прокрутке
+    (function() {
+        // Помечаем анимируемые элементы
+        document.querySelectorAll('.section-title, .section-subtitle, .card, .guide-card, .faq-item, .cta-section h2, .cta-section p, #payment h2, #payment .container > p').forEach(function(el) {
+            el.classList.add('reveal');
+        });
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                    // Убираем задержку сразу после завершения появления,
+                    // чтобы hover-эффекты работали без лага
+                    var el = entry.target;
+                    function clearDelay(e) {
+                        if (e && e.propertyName && e.propertyName !== 'transform') return;
+                        el.style.transitionDelay = '0s';
+                        el.style.pointerEvents = 'auto';
+                        el.removeEventListener('transitionend', clearDelay);
+                    }
+                    el.addEventListener('transitionend', clearDelay);
+                    // запасной вариант, если transitionend не сработал
+                    setTimeout(clearDelay, 1600);
+                }
+            });
+        }, { threshold: 0.2 });
+
+        // Анимация включается только после первого пролистывания вниз —
+        // до этого все блоки ниже обложки скрыты
+        function enableReveal() {
+            document.querySelectorAll('.reveal').forEach(function(el, i) {
+                el.style.transitionDelay = (i % 4) * 0.15 + 's';
+                observer.observe(el);
+            });
+        }
+        let revealed = false;
+        window.addEventListener('scroll', function() {
+            if (!revealed && window.scrollY > 30) {
+                revealed = true;
+                enableReveal();
+            }
+        }, { passive: true });
+    })();
+
+
+    // ====== ПРОГРЕСС + ШАПКА ======
+    (function() {
+        var bar = document.getElementById('progress');
+        var header = document.querySelector('header');
+        function onScroll() {
+            var h = document.documentElement;
+            var max = h.scrollHeight - h.clientHeight;
+            bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+            header.classList.toggle('scrolled', window.scrollY > 40);
+        }
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
+    })();
+
+    // ====== 3D-НАКЛОН КАРТОЧЕК ======
+    (function() {
+        if (window.matchMedia('(hover: none)').matches) return;
+        document.querySelectorAll('.card').forEach(function(card) {
+            var glare = document.createElement('div');
+            glare.className = 'card-glare';
+            card.appendChild(glare);
+            var raf = null;
+            card.addEventListener('mousemove', function(e) {
+                var r = card.getBoundingClientRect();
+                var px = (e.clientX - r.left) / r.width;
+                var py = (e.clientY - r.top) / r.height;
+                card.style.setProperty('--gx', (px * 100) + '%');
+                card.style.setProperty('--gy', (py * 100) + '%');
+                if (raf) return;
+                raf = requestAnimationFrame(function() {
+                    card.classList.add('tilting');
+                    card.style.transform =
+                        'perspective(900px) rotateY(' + ((px - 0.5) * 10).toFixed(2) + 'deg)' +
+                        ' rotateX(' + ((0.5 - py) * 8).toFixed(2) + 'deg) translateY(-5px)';
+                    raf = null;
+                });
+            });
+            card.addEventListener('mouseleave', function() {
+                card.classList.remove('tilting');
+                card.style.transform = '';
+            });
+        });
+    })();
+</script>
+<script>
+
+    // ====== МИНИ-ХИРО VERIFIED: частицы + ноты при наведении ======
+    (function() {
+        var hero = document.getElementById('vhero');
+        var canvas = document.getElementById('vhero-canvas');
+        if (!hero || !canvas) return;
+        var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        // Частицы на маленьком канвасе
+        if (!reduced) {
+            var ctx = canvas.getContext('2d');
+            var W, H, parts = [];
+            function resize() {
+                W = canvas.clientWidth; H = canvas.clientHeight;
+                canvas.width = W; canvas.height = H;
+            }
+            window.addEventListener('resize', resize); resize();
+            function make(anywhere) {
+                return { x: Math.random() * W, y: anywhere ? Math.random() * H : H + 6,
+                         r: 0.6 + Math.random() * 1.6, sp: 0.15 + Math.random() * 0.35,
+                         a: 0.15 + Math.random() * 0.5 };
+            }
+            for (var i = 0; i < 40; i++) parts.push(make(true));
+            var arc = null;
+            var running = true, f = 0;
+            if ('IntersectionObserver' in window) {
+                new IntersectionObserver(function(en) { running = en[0].isIntersecting; }, { threshold: 0.05 }).observe(hero);
+            }
+            (function loop() {
+                requestAnimationFrame(loop);
+                if (!running || f++ % 2) return;
+                ctx.clearRect(0, 0, W, H);
+                ctx.fillStyle = '#9a9a9a';
+                for (var j = 0; j < parts.length; j++) {
+                    var p = parts[j];
+                    p.y -= p.sp;
+                    if (p.y < -6) parts[j] = p = make(false);
+                    ctx.globalAlpha = p.a;
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+                ctx.globalAlpha = 1;
+
+                // Электрические разряды
+                if (!arc && Math.random() < 0.04) {
+                    var ax = Math.random() * W;
+                    var ay = Math.random() * H * 0.5;
+                    var seg = 5 + Math.floor(Math.random() * 5);
+                    var pts = [[ax, ay]];
+                    for (var s2 = 1; s2 <= seg; s2++) {
+                        pts.push([ax + (Math.random() - 0.5) * 26, ay + s2 * (H * 0.3 / seg)]);
+                    }
+                    arc = { pts: pts, life: 9 };
+                }
+                if (arc) {
+                    ctx.globalAlpha = (arc.life / 9) * 0.7;
+                    ctx.strokeStyle = '#8a8a8a';
+                    ctx.lineWidth = 1.1;
+                    ctx.shadowColor = '#aaaaaa';
+                    ctx.shadowBlur = 12;
+                    ctx.beginPath();
+                    ctx.moveTo(arc.pts[0][0], arc.pts[0][1]);
+                    for (var q = 1; q < arc.pts.length; q++) ctx.lineTo(arc.pts[q][0], arc.pts[q][1]);
+                    ctx.stroke();
+                    ctx.shadowBlur = 0;
+                    ctx.globalAlpha = 1;
+                    if (--arc.life <= 0) arc = null;
+                }
+            })();
+        }
+
+        // Ноты при наведении
+        if (reduced) return;
+        var glyphs = ['\u266A', '\u266B', '\u2669', '\u266C'];
+        var last = 0;
+        function spawnNote(x, y) {
+            if (hero.querySelectorAll('.v-note').length > 24) return;
+            var r = hero.getBoundingClientRect();
+            var n = document.createElement('span');
+            n.className = 'v-note';
+            n.textContent = glyphs[Math.floor(Math.random() * glyphs.length)];
+            n.style.left = x + 'px';
+            n.style.fontSize = (16 + Math.random() * 18) + 'px';
+            n.style.setProperty('--drift', ((Math.random() - 0.5) * 80).toFixed(0) + 'px');
+            n.style.animationDuration = (1.6 + Math.random()) + 's';
+            hero.appendChild(n);
+            n.addEventListener('animationend', function() { n.remove(); });
+        }
+        // всплеск нот при входе курсора в блок
+        hero.addEventListener('mouseenter', function(e) {
+            var r = hero.getBoundingClientRect();
+            for (var i = 0; i < 4; i++) {
+                spawnNote(e.clientX - r.left + (Math.random() - 0.5) * 60, e.clientY - r.top);
+            }
+        });
+        // ноты при движении (mouse + pointer: тачпады, стилусы)
+        hero.addEventListener('pointermove', function(e) {
+            var now = Date.now();
+            if (now - last < 60) return;
+            last = now;
+            var r = hero.getBoundingClientRect();
+            spawnNote(e.clientX - r.left, e.clientY - r.top);
+        });
+        // и по клику — на случай, если события наведения глушатся
+        hero.addEventListener('click', function(e) {
+            var r = hero.getBoundingClientRect();
+            for (var i = 0; i < 5; i++) {
+                spawnNote(e.clientX - r.left + (Math.random() - 0.5) * 80, e.clientY - r.top);
+            }
+        });
+        // фоновые ноты: всплывают сами, даже без наведения
+        var heroVisible = false;
+        if ('IntersectionObserver' in window) {
+            new IntersectionObserver(function(en) { heroVisible = en[0].isIntersecting; }, { threshold: 0.2 }).observe(hero);
+        } else { heroVisible = true; }
+        setInterval(function() {
+            if (!heroVisible || document.hidden) return;
+            var r = hero.getBoundingClientRect();
+            spawnNote(Math.random() * r.width, r.height);
+        }, 900);
+    })();
+
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+    // ====== 3D-СЦЕНА: ПЛАНЕТА ======
+    // Fallback: если WebGL или CDN недоступны — 2D-версия планеты
+    function startFallback2D(canvas) {
+        var ctx = canvas.getContext('2d');
+        if (!ctx) return;
+        var W, H, DPR = Math.min(window.devicePixelRatio || 1, 2);
+        function resize() {
+            W = canvas.clientWidth; H = canvas.clientHeight;
+            canvas.width = W * DPR; canvas.height = H * DPR;
+            ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+        }
+        window.addEventListener('resize', resize); resize();
+
+        var N = window.innerWidth < 768 ? 260 : 520;
+        var pts = [];
+        for (var i = 0; i < N; i++) {
+            var th = Math.random() * Math.PI * 2;
+            var ph = Math.acos(2 * Math.random() - 1);
+            var r = 0.55 + Math.random() * 0.45;
+            pts.push({ x: r * Math.sin(ph) * Math.cos(th), y: r * Math.cos(ph) * 0.72, z: r * Math.sin(ph) * Math.sin(th), s: 0.6 + Math.random() * 1.4 });
+        }
+        var mx = 0, my = 0, tx = 0, ty = 0, t = 0;
+        window.addEventListener('mousemove', function(e) {
+            mx = (e.clientX / window.innerWidth - 0.5) * 2;
+            my = (e.clientY / window.innerHeight - 0.5) * 2;
+        }, { passive: true });
+
+        var running = true;
+        var heroEl = document.querySelector('.hero');
+        if ('IntersectionObserver' in window) {
+            new IntersectionObserver(function(en) { running = en[0].isIntersecting; }, { threshold: 0.02 }).observe(heroEl);
+        }
+        var CX = 0.5, CY = 0.42, R = 0.5, fCount = 0;
+        function frame() {
+            requestAnimationFrame(frame);
+            if (!running) return;
+            if (fCount++ % 2) return;
+            resize();
+            t += 0.007;
+            tx += (mx - tx) * 0.05; ty += (my - ty) * 0.05;
+            ctx.clearRect(0, 0, W, H);
+            var rot = t, cx = W * (CX + tx * 0.03), cy = H * (CY + ty * 0.03), rad = Math.min(W, H) * R;
+            // ядро: три «широтных» кольца
+            ctx.lineWidth = 1;
+            for (var ring = 0; ring < 3; ring++) {
+                ctx.beginPath();
+                var lat = (ring - 1) * 0.55;
+                var rr = Math.sqrt(Math.max(0.05, 1 - lat * lat));
+                for (var a = 0; a <= 64; a++) {
+                    var ang = (a / 64) * Math.PI * 2 + rot * (ring % 2 ? -1.4 : 1);
+                    var px = Math.cos(ang) * rr, pz = Math.sin(ang) * rr, py = lat;
+                    var X = px * Math.cos(rot) - pz * Math.sin(rot);
+                    var Z = px * Math.sin(rot) + pz * Math.cos(rot);
+                    var sc = 1 / (1.6 - Z * 0.6);
+                    var sx = cx + X * rad * sc, sy = cy + py * rad * sc;
+                    if (a === 0) ctx.moveTo(sx, sy); else ctx.lineTo(sx, sy);
+                }
+                ctx.strokeStyle = 'rgba(130,130,130,' + (0.12 + ring * 0.06) + ')';
+                ctx.stroke();
+            }
+            // частицы
+            for (var i = 0; i < pts.length; i++) {
+                var p = pts[i];
+                var X2 = p.x * Math.cos(rot) - p.z * Math.sin(rot);
+                var Z2 = p.x * Math.sin(rot) + p.z * Math.cos(rot);
+                var sc2 = 1 / (1.6 - Z2 * 0.6);
+                var sxp = cx + X2 * rad * sc2, syp = cy + p.y * rad * sc2;
+                var alpha = Math.max(0.05, Math.min(0.85, 0.28 + Z2 * 0.5));
+                ctx.fillStyle = 'rgba(130,130,130,' + alpha.toFixed(2) + ')';
+                ctx.beginPath();
+                ctx.arc(sxp, syp, p.s * sc2, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+        frame();
+    }
+
+    (function() {
+        var canvas = document.getElementById('bg3d');
+        if (!canvas) return;
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        var isMobile = window.innerWidth < 768;
+        var renderer = null;
+        if (typeof THREE !== 'undefined') {
+            try { renderer = new THREE.WebGLRenderer({ canvas: canvas, alpha: true, antialias: !isMobile }); }
+            catch (e) { renderer = null; }
+        }
+        if (!renderer) { startFallback2D(canvas); return; }
+
+
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, isMobile ? 1.2 : 1.5));
+        var scene = new THREE.Scene();
+        scene.fog = new THREE.FogExp2(0xffffff, 0.012);
+        var camera = new THREE.PerspectiveCamera(60, 2, 0.1, 300);
+        camera.position.set(0, 0, 62);
+
+        // Энергоядро: две вложенные каркасные сферы
+        var core1 = new THREE.Mesh(
+            new THREE.IcosahedronGeometry(16, 1),
+            new THREE.MeshBasicMaterial({ color: 0x9a9a9a, wireframe: true, transparent: true, opacity: 0.35 })
+        );
+        core1.position.set(0, 2, -12);
+        scene.add(core1);
+        var core2 = new THREE.Mesh(
+            new THREE.IcosahedronGeometry(9, 0),
+            new THREE.MeshBasicMaterial({ color: 0x8a8a8a, wireframe: true, transparent: true, opacity: 0.45 })
+        );
+        core2.position.copy(core1.position);
+        scene.add(core2);
+
+        // Вращающееся кольцо частиц
+        var ringGeo = new THREE.BufferGeometry();
+        var rCount = isMobile ? 120 : 260;
+        var rPos = new Float32Array(rCount * 3);
+        for (var j = 0; j < rCount; j++) {
+            var a = (j / rCount) * Math.PI * 2;
+            var rad = 24 + Math.sin(a * 5) * 1.5;
+            rPos[j * 3]     = Math.cos(a) * rad;
+            rPos[j * 3 + 1] = Math.sin(a) * rad * 0.28;
+            rPos[j * 3 + 2] = Math.sin(a * 3) * 3;
+        }
+        ringGeo.setAttribute('position', new THREE.BufferAttribute(rPos, 3));
+        var ring = new THREE.Points(ringGeo, new THREE.PointsMaterial({
+            color: 0xa8a8a8, size: 0.8, transparent: true, opacity: 0.8,
+            blending: THREE.AdditiveBlending, depthWrite: false
+        }));
+        ring.position.copy(core1.position);
+        ring.rotation.x = 0.5;
+        scene.add(ring);
+
+        // Параллакс за мышью
+        var mouseX = 0, mouseY = 0, targetX = 0, targetY = 0;
+        window.addEventListener('mousemove', function(e) {
+            mouseX = (e.clientX / window.innerWidth - 0.5) * 2;
+            mouseY = (e.clientY / window.innerHeight - 0.5) * 2;
+        }, { passive: true });
+
+        function resize() {
+            var w = canvas.clientWidth, h = canvas.clientHeight;
+            if (canvas.width !== w || canvas.height !== h) {
+                renderer.setSize(w, h, false);
+                camera.aspect = w / h;
+                camera.updateProjectionMatrix();
+            }
+        }
+
+        var running = true;
+        var heroEl = document.querySelector('.hero');
+        if ('IntersectionObserver' in window) {
+            new IntersectionObserver(function(entries) {
+                running = entries[0].isIntersecting;
+            }, { threshold: 0.02 }).observe(heroEl);
+        }
+
+        var t = 0, fCount = 0;
+        function tick() {
+            requestAnimationFrame(tick);
+            if (!running) return;
+            if (fCount++ % 2) return;
+            resize();
+            t += 0.008;
+            targetX += (mouseX - targetX) * 0.045;
+            targetY += (mouseY - targetY) * 0.045;
+            camera.position.x = targetX * 5;
+            camera.position.y = -targetY * 3.5;
+            camera.lookAt(0, 0, -12);
+
+            core1.rotation.y += 0.0016; core1.rotation.x += 0.0007;
+            core2.rotation.y -= 0.003; core2.rotation.z += 0.0012;
+            ring.rotation.y += 0.0035;
+            renderer.render(scene, camera);
+        }
+        tick();
+    })();
+
+    // ===== ELITE FX: прожектор + параллакс хиро + магнитные кнопки =====
+    (function() {
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        if (window.matchMedia('(hover: none)').matches) return;
+        var spot = document.getElementById('spotlight');
+        var heroContent = document.querySelector('.hero-content');
+        var mx = window.innerWidth / 2, my = window.innerHeight / 2, sx = mx, sy = my;
+        var px = 0, py = 0;
+        window.addEventListener('mousemove', function(e) {
+            mx = e.clientX; my = e.clientY;
+            if (spot) spot.style.opacity = '1';
+        }, { passive: true });
+        (function loop() {
+            requestAnimationFrame(loop);
+            sx += (mx - sx) * 0.12;
+            sy += (my - sy) * 0.12;
+            if (spot) spot.style.transform = 'translate(' + sx.toFixed(1) + 'px,' + sy.toFixed(1) + 'px)';
+            var tx = mx / window.innerWidth - 0.5;
+            var ty = my / window.innerHeight - 0.5;
+            px += (tx - px) * 0.05;
+            py += (ty - py) * 0.05;
+            if (heroContent) heroContent.style.transform = 'translate3d(' + (px * -10).toFixed(2) + 'px,' + (py * -8).toFixed(2) + 'px,0)';
+        })();
+
+        // Магнитные кнопки
+        document.querySelectorAll('.btn').forEach(function(btn) {
+            btn.addEventListener('mousemove', function(e) {
+                var r = btn.getBoundingClientRect();
+                var dx = e.clientX - (r.left + r.width / 2);
+                var dy = e.clientY - (r.top + r.height / 2);
+                if (Math.sqrt(dx * dx + dy * dy) < 110) {
+                    btn.style.transform = 'translate(' + (dx * 0.22).toFixed(1) + 'px,' + (dy * 0.28).toFixed(1) + 'px)';
+                } else {
+                    btn.style.transform = '';
+                }
+            });
+            btn.addEventListener('mouseleave', function() { btn.style.transform = ''; });
+        });
+    })();
+
+    // ===== SCROLLSPY: подсветка активного пункта меню =====
+    (function() {
+        var links = Array.prototype.slice.call(document.querySelectorAll('nav a[href^="#"]'));
+        if (!links.length || !('IntersectionObserver' in window)) return;
+        var map = {};
+        links.forEach(function(a) { map[a.getAttribute('href').slice(1)] = a; });
+        var sections = Array.prototype.slice.call(document.querySelectorAll('section[id]'))
+            .filter(function(s) { return map[s.id]; });
+        if (!sections.length) return;
+        var current = null;
+        var spy = new IntersectionObserver(function(entries) {
+            entries.forEach(function(en) {
+                if (!en.isIntersecting) return;
+                if (current) current.classList.remove('active');
+                current = map[en.target.id] || null;
+                if (current) current.classList.add('active');
+            });
+        }, { rootMargin: '-40% 0px -55% 0px' });
+        sections.forEach(function(s) { spy.observe(s); });
+    })();
+
+    // ===== КНОПКА «НАВЕРХ» =====
+    (function() {
+        var btn = document.getElementById('to-top');
+        if (!btn) return;
+        window.addEventListener('scroll', function() {
+            btn.classList.toggle('show', window.scrollY > 600);
+        }, { passive: true });
+        btn.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    })();
+</script>
+
+</body>
+</html>
